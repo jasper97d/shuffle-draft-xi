@@ -5,7 +5,9 @@ import { generateSets, seats, PACK_SIZE } from './packs.js';
 import { FORMATIONS } from './positions.js';
 
 export const VERSION = 2;
-export const TIMERS = [0, 30, 60, 90];
+export const TIMERS = [0, 30, 60];
+// Zo staat het startscherm als er nog geen vorige keer is. legs: 0 beker, 1 enkele en 2 dubbele competitie.
+export const DEFAULTS = { team: 'Mijn XI', coach: 'Coach', era: 'nu', difficulty: 'normaal', legs: 2, timer: 60, injuries: false };
 export const KITS = [['#ff5d3a', '#fff4ea'], ['#2f7de1', '#ffffff'], ['#f3c53c', '#1d1d1b'], ['#e9ecef', '#c8102e'], ['#1f9e6b', '#ffffff'], ['#7fc4ea', '#16324f'], ['#8c1d3f', '#f2d9a0'], ['#f08bb4', '#22262b'], ['#f08a24', '#1b1b1b'], ['#5b4bb5', '#ffffff']];
 const RIVALS = [
   ['Mirza Kolar', 'FC Lantaarn', 'kwaliteit', '4-3-3'], ['Edda Brandsma', 'Sporting Duinzicht', 'tacticus', '4-2-3-1'], ['Teo Valcárcel', 'Atlético Kade', 'scout', '4-3-3'],

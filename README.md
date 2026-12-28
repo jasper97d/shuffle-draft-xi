@@ -29,7 +29,7 @@ Het spel openen door dubbel te klikken op `index.html` werkt niet: de browser la
 | AI-keuzes, persoonlijkheden, niveaus | `js/core/ai.js` |
 | Opstellingen en teamkwaliteit | `js/core/lineup.js` |
 | Wedstrijdsimulatie | `js/core/sim.js` |
-| Competitie, blessures, ranglijst | `js/core/league.js` |
+| Competitie, beker, blessures, ranglijst | `js/core/league.js` |
 | Seizoensstatistieken | `js/core/stats.js` |
 | Spelstatus, controle, opslag | `js/core/game.js`, `js/core/store.js` |
 | Assistent en media | `js/core/analysis.js` |

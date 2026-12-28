@@ -3,7 +3,7 @@ import test from 'node:test'; import assert from 'node:assert/strict';
 import { db, rows, real } from './db.mjs';
 import { newGame, validate } from '../js/core/game.js';
 import { aiRound, pick, nextRound, owners, setOf, roundOf, suggest, squadOf } from '../js/core/draft.js';
-import { table, fixtures, startLeague, playRound, playUntil, halfway } from '../js/core/league.js';
+import { table, fixtures, startLeague, playRound, playUntil, halfway, won, outIn } from '../js/core/league.js';
 import { seasonStats } from '../js/core/stats.js';
 import { toCode, fromCode } from '../js/core/store.js';
 import { makeRng } from '../js/core/rng.js';
@@ -131,4 +131,22 @@ test('kwaliteit telt: een duidelijk beter elftal wint meestal, verliest zelden d
     for (const A of T) for (const B of T) { const d = A.q.overall - B.q.overall; if (d < 2 || d > 3) continue; for (let k = 0; k < 40; k++) { const { g } = simulateMatch(A, B, rng); r[g[0] > g[1] ? 0 : g[0] === g[1] ? 1 : 2]++; thick += g[1] - g[0] >= 3; n++; } }
   }
   assert(n > 500); const p = r.map(x => x / n); assert(p[0] > 0.7 && p[0] < 0.9, 'winst ' + p); assert(p[2] > 0.04 && p[2] < 0.16, 'verlies ' + p); assert(thick / n < 0.035, 'dik ' + thick / n);
+});
+
+test('beker: knock-out met 4, 2 en 1 duels, strafschoppen beslissen, winnaar bovenaan', () => {
+  let pens = 0, seen = 0;
+  for (let s = 1; s <= 5; s++) {
+    const base = draftAll(s, HUMAN.beste, { legs: 0 }), b = bestFor(squadOf(base, db, 0), '4-3-3', { repl: 0 }); base.lineups[0] = { formation: '4-3-3', players: b.players.map(p => p.id) };
+    for (let k = 0; k < 24; k++) {
+      const st = structuredClone(base); st.rng = s * 1000 + k; startLeague(st, db); if (!k) { st.media = mediaForecast(st, db); assert.equal(st.media.length, 4); assert(validate(structuredClone(st), db).media); }
+      const twin = structuredClone(st); assert.equal(new Set(st.fixtures[0].flat()).size, 8);
+      while (!st.done) { const g = playRound(st, db); validate(structuredClone(st), db); g.forEach(x => { assert(won(x) >= 0); assert.equal(!!x.pens, x.g[0] === x.g[1]); if (x.pens) { pens++; assert(x.pens[0] !== x.pens[1]); } seen++; }); }
+      playUntil(twin, db, 99); assert.equal(JSON.stringify(st), JSON.stringify(twin));
+      assert.deepEqual(st.results.map(r => r.length), [4, 2, 1]);
+      for (let r = 1; r < 3; r++) assert.deepEqual(st.fixtures[r].flat().sort(), st.results[r - 1].map(g => (won(g) ? g.a : g.h)).sort());
+      const T = table(st), F = st.results[2][0]; assert.equal(T[0].m, won(F) ? F.a : F.h); assert.equal(T[1].m, won(F) ? F.h : F.a); assert.equal(outIn(st, T[0].m), -1); assert.deepEqual(T.map(r => r.w), [3, 2, 1, 1, 0, 0, 0, 0]);
+      if (!k) assert(seasonStats(st, db).keepers.length);
+    }
+  }
+  assert(pens / seen > 0.1 && pens / seen < 0.4, 'strafschoppen ' + pens / seen);
 });

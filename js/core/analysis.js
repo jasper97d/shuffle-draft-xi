@@ -2,7 +2,7 @@
 import { FORMATIONS, canPlay } from './positions.js';
 import { rateXI, toXI, bestFor, flankDuels, flankBonus } from './lineup.js';
 import { squadOf } from './draft.js';
-import { fielded, odds } from './league.js';
+import { fielded, odds, isCup } from './league.js';
 import { makeRng } from './rng.js';
 
 const LN = { att: 'aanval', mid: 'middenveld', def: 'verdediging', gk: 'keeper' }, KEYS = Object.keys(LN);
@@ -70,7 +70,7 @@ export function assistant(st, db) {
     const w = threats.worst, who = `${w.f.att.p.name} (${Math.round(w.f.att.r)})`;
     notes.push(next ? `Let op onze ${threats.ours}kant: ${who} is daar beter dan ${short(threats.back.p.name)} (${Math.round(threats.back.r)}).`
       : `Over onze ${threats.ours}kant wordt het lastig: ${threats.over.length} van de 7 tegenstanders hebben daar een betere aanvaller dan ${short(threats.back.p.name)} (${Math.round(threats.back.r)}). De gevaarlijkste is ${who} van ${w.r.mg.team}.`);
-  } else notes.push(next ? 'Op de flanken kunnen onze backs hun buitenspelers aan.' : 'Onze backs kunnen de meeste buitenspelers in deze competitie aan.');
+  } else notes.push(next ? 'Op de flanken kunnen onze backs hun buitenspelers aan.' : 'Onze backs kunnen de meeste buitenspelers van de andere teams aan.');
   // 4. Bank.
   const bare = [...new Set(slots.map(s => s.pos))].filter(pos => !fitBench.some(b => canPlay(b, pos)));
   if (bare.length) notes.push(`De bank is niet compleet: voor ${list(bare)} hebben we geen vervanger. Valt daar iemand uit, dan moeten we schuiven.`);
@@ -78,7 +78,7 @@ export function assistant(st, db) {
   const place = 1 + all.filter(r => points(r, [me, ...all.filter(x => x !== r)]) > points(me, all)).length;
   const [w, d, l] = next ? (o => (next[0] === 0 ? o : [...o].reverse()))(odds(st, db, ...next)) : [];
   const head = tips.length ? (tips[0].gain > 0.12 * scale ? 'Hier laten we echt iets liggen.' : 'Bijna goed, ik zou nog iets kleins veranderen.') : 'Staat goed zo, ik zou niets veranderen.';
-  const sum = next ? `Ik reken op ${w}% kans op winst, ${d}% op gelijk en ${l}% op verlies.` : place === 1 ? 'Op papier zijn we de sterkste van de acht.' : `Op papier zijn we nummer ${place} van de acht.`;
+  const sum = next ? `Ik reken op ${w}% kans op winst, ${d}% op ${isCup(st) ? 'strafschoppen' : 'gelijk'} en ${l}% op verlies.` : place === 1 ? 'Op papier zijn we de sterkste van de acht.' : `Op papier zijn we nummer ${place} van de acht.`;
   return { head, sum, notes, tips, ranks };
 }
 const art = k => ({ att: 'de aanval', mid: 'het middenveld', def: 'de verdediging', gk: 'de keeper' }[k]);
@@ -99,8 +99,14 @@ function tipText(o, me, rivals, next) {
 export function mediaForecast(st, db) {
   const T = st.managers.map((mg, m) => { const f = fielded(st, db, m); return { ...team(f.players, f.formation), m, name: mg.team, bench: f.bench, squad: squadOf(st, db, m) }; });
   const rng = makeRng({ rng: T.reduce((s, t) => (s * 31 + t.players[10].id) | 0, 7) }), N = 3000;
+  const cup = isCup(st), semi = T.map(() => 0), W = cup && T.map(a => T.map(b => { const [w, d] = predict(a, b); return w + d / 2; }));
   const P = st.fixtures.flat().map(([h, a]) => [h, a, predict(T[h], T[a])]), title = T.map(() => 0), pts = T.map(() => 0), mine = T.map(() => 0);
-  for (let i = 0; i < N; i++) {
+  // Beker: speel het schema uit. Hier is pts het gemiddelde aantal gewonnen rondes.
+  if (cup) for (let i = 0; i < N; i++) {
+    let left = st.fixtures[0].flat();
+    while (left.length > 1) { const w = []; for (let k = 0; k < left.length; k += 2) w.push(rng.next() < W[left[k]][left[k + 1]] ? left[k] : left[k + 1]); left = w; left.forEach(m => { pts[m] += 1 / N; }); if (left.length === 4) left.forEach(m => { semi[m]++; }); }
+    title[left[0]]++;
+  } else for (let i = 0; i < N; i++) {
     const s = T.map(() => rng.next() * 0.5);
     for (const [h, a, [w, d]] of P) { const x = rng.next(); if (x < w) s[h] += 3; else if (x < w + d) { s[h]++; s[a]++; } else s[a] += 3; }
     s.forEach((x, m) => { pts[m] += Math.floor(x) / N; }); title[s.indexOf(Math.max(...s))]++; mine[s.filter(x => x > s[0]).length]++;
@@ -116,14 +122,17 @@ export function mediaForecast(st, db) {
   for (let a = 0; a < T.length; a++) for (let b = a; b < T.length; b++) if (b - a < hi - lo && mine.slice(a, b + 1).reduce((x, y) => x + y, 0) >= N * 0.8) { lo = a; hi = b; }
   const range = `In 8 van de 10 seizoenen eindigt ${T[0].name} ergens tussen plek ${lo + 1} en ${hi + 1}.`;
   const pc = m => Math.round(title[m] / N * 100), sl = t => list(stars(t).map(x => `${short(x.p.name)} (${x.p.ovr})`));
+  const semis = `De halve finale haalt ${T[0].name} in ${Math.round(semi[0] / N * 100)}% van de gevallen.`;
   return [
-    make('Doelcijfers', 'datasite', t => pts[t.m] + title[t.m] / N * 0.01, t => `In onze 3.000 doorgerekende seizoenen wordt ${t.name} het vaakst kampioen: ${pc(t.m)}%.`,
+    cup ? make('Doelcijfers', 'datasite', t => title[t.m] + pts[t.m] * 0.01, t => `Wij speelden deze loting 3.000 keer uit en ${t.name} pakt het vaakst de beker: ${pc(t.m)}%.`,
+      (t, n) => (n === 1 ? `Wij speelden deze loting 3.000 keer uit en ${t.name} pakt het vaakst de beker: ${pc(0)}%. ${semis}` : `${t.name} wint hem in ${pc(0)}% van de gevallen. ${semis}`))
+    : make('Doelcijfers', 'datasite', t => pts[t.m] + title[t.m] / N * 0.01, t => `In onze 3.000 doorgerekende seizoenen wordt ${t.name} het vaakst kampioen: ${pc(t.m)}%.`,
       (t, n) => (n === 1 ? `Wij rekenden 3.000 seizoenen door en ${t.name} komt het vaakst bovenaan: ${pc(0)}%, met gemiddeld ${nl(pts[0])} punten. ${range}` : `${t.name} haalt gemiddeld ${nl(pts[0])} punten en pakt in ${pc(0)}% van de gevallen de titel. ${range}`)),
-    make('Studio Zijlijn', 'praatprogramma', t => stars(t).reduce((s, x) => s + x.p.ovr, 0) + t.q.overall / 100, t => `Kampioenen heb je nodig, geen spreadsheets. ${t.name} heeft ze: ${sl(t)}.`,
-      (t, n) => (n === 1 ? `Wie ${sl(t)} kan opstellen, moet gewoon kampioen worden. Alles minder dan de titel is voor ${t.name} een mislukking.` : n <= 3 ? `${t.name} kan met ${sl(t)} zeker meedoen.` : `Bij ${t.name} zijn ${sl(t)} de grote namen. Dat is aan deze tafel niet genoeg voor de titel.`)),
+    make('Studio Zijlijn', 'praatprogramma', t => stars(t).reduce((s, x) => s + x.p.ovr, 0) + t.q.overall / 100, t => `Winnaars heb je nodig, geen spreadsheets. ${t.name} heeft ze: ${sl(t)}.`,
+      (t, n) => (n === 1 ? `Wie ${sl(t)} kan opstellen, moet gewoon ${cup ? 'de beker pakken' : 'kampioen worden'}. Alles minder dan ${cup ? 'de beker' : 'de titel'} is voor ${t.name} een mislukking.` : n <= 3 ? `${t.name} kan met ${sl(t)} zeker meedoen.` : `Bij ${t.name} zijn ${sl(t)} de grote namen. Dat is aan deze tafel niet genoeg voor ${cup ? 'de beker' : 'de titel'}.`)),
     make('De Middenstip', 'tactisch weekblad', t => minLine(t).v + t.q.fit * 0.02 + t.q.balance * 0.01, t => `Een ploeg is zo goed als haar minste linie, en ${t.name} heeft de hoogste ondergrens.`,
       (t, n) => { const x = minLine(t); return `${n === 1 ? `Geen ploeg heeft zo weinig zwakke plekken als ${t.name}.` : ''} ${n > 1 ? `Bij ${t.name} is` : 'Zelfs'} ${art(x.k)} ${n > 1 ? 'de laagste linie, op' : 'komt als laagste linie nog op'} ${nl(x.v)}. De ${t.formation} ${t.q.fit >= 95 ? 'past de spelers goed' : `wringt nog wat: niet iedereen speelt op zijn beste plek`}.`.trim(); }),
-    make('Radio Tribune', 'supportersradio', t => depth(t) + t.q.overall * 0.3, t => `Een seizoen win je met zijn achttienen. ${t.name} heeft de sterkste combinatie van basis en bank.`,
-      (t, n) => { const b = [...t.bench].filter(p => p.pos[0] !== 'GK').sort((a, c) => c.ovr - a.ovr)[0], rk = 1 + T.filter(x => depth(x) > depth(t)).length; return `${n === 1 ? 'Een seizoen win je met zijn achttienen, dus wij gaan voor ' + t.name + '.' : ''} De bank van ${t.name} is nummer ${rk} van de acht${b ? `, met ${b.name} (${b.ovr}) als eerste invaller` : ''}.${rk >= 6 ? ' Met blessures wordt het snel dun.' : ''}`.trim(); }),
+    make('Radio Tribune', 'supportersradio', t => depth(t) + t.q.overall * 0.3, t => `${cup ? 'Een beker' : 'Een seizoen'} win je met zijn achttienen. ${t.name} heeft de sterkste combinatie van basis en bank.`,
+      (t, n) => { const b = [...t.bench].filter(p => p.pos[0] !== 'GK').sort((a, c) => c.ovr - a.ovr)[0], rk = 1 + T.filter(x => depth(x) > depth(t)).length; return `${n === 1 ? (cup ? 'Een beker' : 'Een seizoen') + ' win je met zijn achttienen, dus wij gaan voor ' + t.name + '.' : ''} De bank van ${t.name} is nummer ${rk} van de acht${b ? `, met ${b.name} (${b.ovr}) als eerste invaller` : ''}.${rk >= 6 && st.settings.injuries !== false ? ' Met blessures wordt het snel dun.' : ''}`.trim(); }),
   ];
 }

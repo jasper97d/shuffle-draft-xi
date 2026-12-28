@@ -10,6 +10,10 @@ export function load(db) {
   if (!raw) return { state: null };
   try { return { state: check(JSON.parse(raw), db) }; } catch (e) { return { state: null, error: e.message }; }
 }
+// Namen en instellingen van de vorige keer, los van het spel zelf.
+const PREFS = 'shuffle-draft-xi:prefs';
+export const savePrefs = o => { try { localStorage.setItem(PREFS, JSON.stringify(o)); } catch { /* geen opslag */ } };
+export const loadPrefs = () => { try { const o = JSON.parse(localStorage.getItem(PREFS)); return o && typeof o === 'object' ? o : null; } catch { return null; } };
 const pipe = (bytes, T) => new Response(new Blob([bytes]).stream().pipeThrough(T)).arrayBuffer();
 export async function toCode(st) {
   const b = new Uint8Array(await pipe(JSON.stringify(st), new CompressionStream('deflate-raw')));

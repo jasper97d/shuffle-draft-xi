@@ -1,5 +1,6 @@
 import { esc, bar, fmt } from './parts.js';
 import { assistant } from '../core/analysis.js';
+import { isCup, reached } from '../core/league.js';
 
 export function assistantHtml(st, db, q, ui) {
   const a = assistant(st, db); ui.tips = a?.tips || [];
@@ -18,6 +19,6 @@ export function mediaHtml(st, end = false) {
   return `<section class="media"><h2>${end ? 'Hadden de media gelijk?' : 'Voorspelling van de media'}</h2>${end ? '' : '<p class="hint">Meningen vooraf, geen invloed op het veld. Elke wedstrijd wordt los gespeeld.</p>'}<div class="press">${st.media.map(x => {
     const mine = x.rank.indexOf(0) + 1, champ = real?.[0], my = real && real.indexOf(0) + 1;
     return `<article><h3>${esc(x.name)}<small>${esc(x.kind)}</small></h3>${end
-      ? `<p><b>${x.rank[0] === champ ? 'Kampioen goed voorspeld.' : `Tipte ${nm(x.rank[0])}, dat werd ${real.indexOf(x.rank[0]) + 1}e.`}</b> Jou zetten ze op plek ${mine}, je werd ${my}e.</p>`
+      ? isCup(st) ? `<p><b>${x.rank[0] === champ ? 'Bekerwinnaar goed voorspeld.' : `Tipte ${nm(x.rank[0])}, maar die ${reached(st, x.rank[0])}.`}</b> Jou zetten ze op plek ${mine}, en je ${reached(st, 0)}.</p>` : `<p><b>${x.rank[0] === champ ? 'Kampioen goed voorspeld.' : `Tipte ${nm(x.rank[0])}, dat werd ${real.indexOf(x.rank[0]) + 1}e.`}</b> Jou zetten ze op plek ${mine}, je werd ${my}e.</p>`
       : `<p class="call"><b>${mine}e</b> voor ${nm(0)}</p><p>${esc(x.text)}</p><ol>${x.rank.slice(0, 3).map(m => `<li class="${m ? '' : 'me'}">${nm(m)}</li>`).join('')}</ol>`}</article>`; }).join('')}</div></section>`;
 }
