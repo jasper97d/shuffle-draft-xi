@@ -20,6 +20,8 @@ export function fixtures(n, legs, rng) {
   const all = back.map((_, k) => [...rounds, ...back.slice(k), ...back.slice(0, k)]);
   return all.reduce((a, b) => (runs(b) < runs(a) ? b : a));
 }
+// Oude spellen kennen de instelling niet; die houden blessures en schorsingen.
+const rules = st => ({ homeAdv: HOME_ADV, injuries: st.settings.injuries !== false });
 export const HOME_ADV = 0.5;   // klein thuisvoordeel, in ratingpunten
 
 export function startLeague(st, db) {
@@ -42,7 +44,7 @@ export function playRound(st, db) {
   if (st.phase !== 'league' || st.results.length >= st.fixtures.length) throw new Error('Geen speelronde over');
   const rng = makeRng(st), games = st.fixtures[st.results.length].map(([h, a]) => {
     const H = fielded(st, db, h), A = fielded(st, db, a);
-    return { h, a, f: [H.formation, A.formation], ...simulateMatch(H, A, rng, { homeAdv: HOME_ADV }) };
+    return { h, a, f: [H.formation, A.formation], ...simulateMatch(H, A, rng, rules(st)) };
   });
   Object.keys(st.out).forEach(id => { if (--st.out[id].n <= 0) delete st.out[id]; });
   games.forEach(g => { g.out.forEach(o => { st.out[o.p] = { n: o.n, why: o.why }; }); });
@@ -50,6 +52,11 @@ export function playRound(st, db) {
   st.managers.forEach((_, m) => {
     const ks = squadOf(st, db, m).filter(p => p.pos[0] === 'GK');
     if (ks.every(p => st.out[p.id])) delete st.out[ks.sort((a, b) => b.ovr - a.ovr)[0].id];
+  });
+  // En altijd genoeg fitte spelers voor een elftal: wie het kortst weg is, komt dan eerder terug.
+  st.managers.forEach((_, m) => {
+    const away = squadOf(st, db, m).filter(p => st.out[p.id]).sort((a, b) => st.out[a.id].n - st.out[b.id].n);
+    away.slice(0, Math.max(0, away.length - 6)).forEach(p => { delete st.out[p.id]; });
   });
   st.results.push(games);
   if (st.results.length === st.fixtures.length) st.done = true;
@@ -64,7 +71,7 @@ export function playUntil(st, db, round) { while (!st.done && st.results.length 
 // Winstkansen voor een duel, gemeten door het vaak te simuleren met een eigen toevalsbron (de spelstand verandert niet).
 export function odds(st, db, h, a, n = 400) {
   const H = fielded(st, db, h), A = fielded(st, db, a), rng = makeRng({ rng: h * 97 + a * 13 + 1 }), c = [0, 0, 0];
-  for (let i = 0; i < n; i++) { const { g } = simulateMatch(H, A, rng, { homeAdv: HOME_ADV }); c[g[0] > g[1] ? 0 : g[0] === g[1] ? 1 : 2]++; }
+  for (let i = 0; i < n; i++) { const { g } = simulateMatch(H, A, rng, rules(st)); c[g[0] > g[1] ? 0 : g[0] === g[1] ? 1 : 2]++; }
   return c.map(x => Math.round(x / n * 100));
 }
 

@@ -13,8 +13,8 @@ const RIVALS = [
   ['Saskia Wouda', 'Noordster 09', 'kwaliteit', '4-2-3-1'], ['Kwame Adjei', 'Havenstad United', 'scout', '4-2-3-1'], ['Ilse Moerman', 'SC Tegenwind', 'realist', '4-3-1-2'],
 ];
 
-export function newGame(db, { team = 'Mijn XI', coach = 'Jij', difficulty = 'normaal', legs = 1, timer = 60, teams = 8, seed } = {}) {
-  const st = { v: VERSION, rng: seed ?? (Math.random() * 2 ** 31) | 0, phase: 'draft', settings: { difficulty, legs, timer, era: db.era }, rounds: SQUAD_SIZE, round: 0, left: timer, sets: [], seat: [], picks: [], lineups: {}, results: [], fixtures: [], out: {} };
+export function newGame(db, { team = 'Mijn XI', coach = 'Jij', difficulty = 'normaal', legs = 1, timer = 60, injuries = true, teams = 8, seed } = {}) {
+  const st = { v: VERSION, rng: seed ?? (Math.random() * 2 ** 31) | 0, phase: 'draft', settings: { difficulty, legs, timer, injuries: injuries !== false, era: db.era }, rounds: SQUAD_SIZE, round: 0, left: timer, sets: [], seat: [], picks: [], lineups: {}, results: [], fixtures: [], out: {} };
   const rng = makeRng(st);
   // Eerst van elke persoonlijkheid een, daarna aanvullen: zo zijn alle vijf stijlen altijd aanwezig.
   const pool = rng.shuffle(RIVALS), first = pool.filter((r, i) => pool.findIndex(q => q[2] === r[2]) === i), rest = pool.filter(r => !first.includes(r));

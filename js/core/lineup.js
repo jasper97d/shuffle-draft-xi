@@ -68,7 +68,7 @@ export const toXI = (players, formation) => players.map((p, i) => ({ p, pos: FOR
 export function bestLineup(squad, prefer) {
   let best = null;
   for (const f of Object.keys(FORMATIONS)) {
-    const b = bestFor(squad, f, { repl: 20, emergency: true });
+    const b = bestFor(squad, f, { repl: 1, emergency: true });
     if (b.players.includes(null)) continue;
     const score = rateXI(toXI(b.players, f)).overall + (f === prefer ? 0.6 : 0);
     if (!best || score > best.score) best = { formation: f, players: b.players, score };

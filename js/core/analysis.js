@@ -15,7 +15,7 @@ export const team = (players, formation) => { const xi = toXI(players, formation
 export function predict(A, B) {
   const lam = (x, y) => {
     const p = Math.max(0.25, Math.min(0.75, 0.5 + (x.q.mid - y.q.mid) * 0.05)), edge = x.q.att - y.q.def + flankBonus(x.xi, y.xi);
-    return Math.min(5, 1.33 * Math.pow(p / 0.5, 0.6) * Math.exp(edge * 0.12 - (y.q.gk - 84 - y.players[0].shift) * 0.06));
+    return Math.min(5, 1.25 * Math.pow(p / 0.5, 0.6) * Math.exp(edge * 0.12 + (x.q.overall - y.q.overall) * 0.075 - (y.q.gk - 84 - y.players[0].shift) * 0.06));
   };
   const pois = l => { const o = [Math.exp(-l)]; for (let k = 1; k < 10; k++) o.push(o[k - 1] * l / k); return o; };
   const a = pois(lam(A, B)), b = pois(lam(B, A)), r = [0, 0, 0];

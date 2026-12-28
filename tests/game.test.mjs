@@ -1,3 +1,4 @@
+import { simulateMatch } from '../js/core/sim.js';
 import test from 'node:test'; import assert from 'node:assert/strict';
 import { db, rows, real } from './db.mjs';
 import { newGame, validate } from '../js/core/game.js';
@@ -8,7 +9,7 @@ import { toCode, fromCode } from '../js/core/store.js';
 import { makeRng } from '../js/core/rng.js';
 import { weightedRating, POS_NAMES, canPlay, FORMATIONS } from '../js/core/positions.js';
 import { assistant, mediaForecast, team, predict } from '../js/core/analysis.js';
-import { bestFor, flankBonus } from '../js/core/lineup.js';
+import { bestFor, bestLineup, flankBonus } from '../js/core/lineup.js';
 import { draftAll, season, HUMAN } from './helpers.mjs';
 
 test('regels: twee keer kiezen, buiten de set en al gekozen worden geweigerd', () => {
@@ -116,4 +117,18 @@ test('een voorspelling verandert niets aan de wedstrijden, en een kapotte voorsp
   const a = structuredClone(st), c = structuredClone(st); c.media = mediaForecast(c, db); c.media.forEach(m => m.rank.reverse());
   playUntil(a, db, 99); playUntil(c, db, 99); assert.equal(JSON.stringify(a.results), JSON.stringify(c.results));
   assert(validate(structuredClone(c), db).media); c.media[0].rank = [99]; assert.equal(validate(c, db).media, undefined);
+});
+
+test('blessures en schorsingen uit: niemand mist ooit een wedstrijd', () => {
+  const run = injuries => { let out = 0, hurt = 0; for (let s = 1; s <= 4; s++) { const st = draftAll(s, HUMAN.beste, { legs: 2, injuries }), b = bestFor(squadOf(st, db, 0), '4-3-3', { repl: 0 }); st.lineups[0] = { formation: '4-3-3', players: b.players.map(p => p.id) }; startLeague(st, db); while (!st.done) { playRound(st, db); out += Object.keys(st.out).length; } hurt += st.results.flat().flatMap(g => g.ev).filter(e => e.t === 'i').length; } return [out, hurt]; };
+  assert.deepEqual(run(false), [0, 0]); const [out, hurt] = run(true); assert(out > 0 && hurt > 0);
+});
+
+test('kwaliteit telt: een duidelijk beter elftal wint meestal, verliest zelden dik, en een verrassing blijft mogelijk', () => {
+  const r = [0, 0, 0]; let thick = 0, n = 0;
+  for (let s = 1; s <= 10; s++) {
+    const st = draftAll(s, HUMAN.beste, { difficulty: 'makkelijk' }), T = st.managers.map((m, i) => { const sq = squadOf(st, db, i), b = bestLineup(sq, m.prefer); return { ...team(b.players, b.formation), bench: sq.filter(p => !b.players.includes(p)) }; }), rng = makeRng({ rng: s });
+    for (const A of T) for (const B of T) { const d = A.q.overall - B.q.overall; if (d < 2 || d > 3) continue; for (let k = 0; k < 40; k++) { const { g } = simulateMatch(A, B, rng); r[g[0] > g[1] ? 0 : g[0] === g[1] ? 1 : 2]++; thick += g[1] - g[0] >= 3; n++; } }
+  }
+  assert(n > 500); const p = r.map(x => x / n); assert(p[0] > 0.7 && p[0] < 0.9, 'winst ' + p); assert(p[2] > 0.04 && p[2] < 0.16, 'verlies ' + p); assert(thick / n < 0.035, 'dik ' + thick / n);
 });

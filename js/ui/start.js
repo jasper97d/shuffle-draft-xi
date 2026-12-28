@@ -16,6 +16,7 @@ export function startView({ dbs, saved, savedError, fan }) {
       <fieldset><legend>Niveau van de rivalen</legend><div class="seg">${Object.entries(DIFFICULTY).map(([k, d]) => `<label><input type="radio" name="diff" id="d-${k}" value="${k}" ${k === 'normaal' ? 'checked' : ''}><span>${d.name}</span></label>`).join('')}</div></fieldset>
       <fieldset><legend>Competitie</legend><div class="seg"><label><input type="radio" name="legs" id="l-1" value="1" checked><span>7 duels</span></label><label><input type="radio" name="legs" id="l-2" value="2"><span>14, uit en thuis</span></label></div></fieldset>
       <fieldset><legend>Bedenktijd per keuze</legend><div class="seg">${TIMERS.map(t => `<label><input type="radio" name="timer" id="t-${t}" value="${t}" ${t === 60 ? 'checked' : ''}><span>${t ? t + ' sec' : 'Geen'}</span></label>`).join('')}</div></fieldset>
+      <fieldset><legend>Blessures en schorsingen</legend><div class="seg"><label><input type="radio" name="inj" id="i-aan" value="1" checked><span>Aan</span></label><label><input type="radio" name="inj" id="i-uit" value="0"><span>Uit</span></label></div></fieldset>
       <button class="btn ${saved ? 'ghost' : 'big'}" id="go">Start een nieuwe draft</button>
       <button type="button" class="link" id="loadcode" data-act="loadcode">Spelcode laden</button>
     </form></section>

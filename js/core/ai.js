@@ -12,8 +12,8 @@ export const PERSONAS = {
   opportunist: { name: 'De opportunist', blurb: 'Verzamelt spelers die overal uit de voeten kunnen.', quality: 0.9, gain: 0.9, need: 0.8, youth: 0.1, versatile: 1.9, stack: 0.7 },
 };
 export const DIFFICULTY = {
-  makkelijk: { name: 'Makkelijk', noise: 5.5 },
-  normaal: { name: 'Normaal', noise: 2.2 },
+  makkelijk: { name: 'Makkelijk', noise: 8 },
+  normaal: { name: 'Normaal', noise: 3 },
   moeilijk: { name: 'Moeilijk', noise: 0.5 },
 };
 const lerp = (a, b, t) => a + (b - a) * t;

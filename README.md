@@ -7,6 +7,7 @@ Geen build en geen dependencies.
     npm test                        # spelregels, volledige drafts, competitie, database
     node tools/balance.mjs 60       # balans van AI-stijlen en wedstrijden
     node tools/strategies.mjs plan  # levert een speelstijl iets op? (willekeurig, rating, plan, spitsen)
+    node tools/strength.mjs 15      # wint de betere ploeg vaak genoeg, en klopt de voorspelling daarmee?
 
 ## Online zetten met GitHub Pages
 

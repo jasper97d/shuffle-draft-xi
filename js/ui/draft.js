@@ -44,7 +44,7 @@ export function draftView(st, db, ui) {
   if (ui.sort === 'gain') { const g = new Map(list.map(p => [p.id, gainOf(mine, p, ui.formation)])); list.sort((a, b) => g.get(b.id) - g.get(a.id) || b.ovr - a.ovr); } else list.sort(SORT[ui.sort][1]);
   const sel = ui.selected && !own.has(ui.selected) ? db.get(ui.selected) : null;
   return `<main class="draft">${header(st, `Set ${set + 1}`, true)}
-    <p class="setinfo">${gone ? `${gone} van de 20 spelers ${gone > 1 ? 'zijn' : 'is'} al weg, gekozen door managers die deze set eerder hadden.` : 'Jij bent de eerste die deze set opent. Alle 20 spelers zijn er nog.'} Je ziet elke set maar één keer.</p>
+    <p class="setinfo">${gone ? `${gone} van de 20 spelers ${gone > 1 ? 'zijn' : 'is'} al weg, gekozen door managers die deze set eerder hadden.` : 'Jij bent de eerste die deze set opent. Alle 20 spelers zijn er nog.'} Je ziet elke set maar één keer.${ui.skipRecap ? ' <button class="link" id="recapon" data-act="recapon">Toon weer wie wat koos</button>' : ''}</p>
     <ol class="order" aria-label="Managers">${st.managers.map((mg, m) => `<li class="${m === 0 ? 'now' : ''}"><button data-act="rival" data-m="${m}" id="r${m}">${shirt(mg.kit)}<span><b>${esc(mg.team)}</b><small>heeft set ${setOf(st, m) + 1}</small></span></button></li>`).join('')}</ol>
     <div class="cols"><section class="deck"><div class="tools">
         <div class="filters" role="group" aria-label="Filter op positie">${[['all', 'Alle'], ['need', 'Vult een gat'], ['GK', 'Keepers'], ['DEF', 'Verdediging'], ['MID', 'Middenveld'], ['ATT', 'Aanval']].map(([k, n]) => `<button id="flt-${k}" data-act="filter" data-k="${k}" aria-pressed="${f === k}">${n}</button>`).join('')}
@@ -72,7 +72,7 @@ function recapView(st, db, ui) {
         <div class="pk"><span class="ovr">${p.ovr}</span><div><b class="nm">${esc(p.name)}</b><span class="from">Set ${k.s + 1}${seen ? `, liet jij liggen in ronde ${roundOf(st, 0, k.s) + 1}` : ''}</span></div></div>
         <div class="inf">${p.pos.map((x, j) => badge(x, j ? 'sec' : '')).join('')}<small>${esc(p.club)}</small></div></li>`; }).join('')}</ol></section>
       <aside>${squadPanel(st, db, 0, ui)}</aside></div>
-    <footer class="action"><p>${ui.auto ? 'Je tijd was om, er is voor je gekozen.' : last ? 'De draft zit erop.' : `Hierna krijg je set ${setOf(st, 0, st.round + 1) + 1}.`}</p><button class="btn" id="next" data-act="next">${last ? 'Naar je opstelling' : `Open set ${setOf(st, 0, st.round + 1) + 1}`}</button></footer></main>`;
+    <footer class="action">${last ? '' : `<label class="chk"><input type="checkbox" id="skiprecap" ${ui.skipRecap ? 'checked' : ''}> Laat dit overzicht deze sessie niet meer zien</label>`}<p>${ui.auto ? 'Je tijd was om, er is voor je gekozen.' : last ? 'De draft zit erop.' : `Hierna krijg je set ${setOf(st, 0, st.round + 1) + 1}.`}</p><button class="btn" id="next" data-act="next">${last ? 'Naar je opstelling' : `Open set ${setOf(st, 0, st.round + 1) + 1}`}</button></footer></main>`;
 }
 function pickBar(p, mine, ui, need) {
   const g = gainOf(mine, p, ui.formation);

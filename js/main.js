@@ -15,7 +15,10 @@ import { endView } from './ui/end.js';
 const root = document.getElementById('app'), calm = matchMedia('(prefers-reduced-motion: reduce)');
 let dbs, db, st = null, saved = null, savedError = null, timer = 0, fan = [];
 const dbFor = s => dbs[eraOf(s)];
-const fresh = () => ({ filter: 'all', sort: 'ovr', hideTaken: false, selected: null, compare: [], formation: '4-3-3', fresh: null, auto: false, scout: false, deal: true, held: null, tab: null, live: null, editing: false });
+// Rondeoverzicht overslaan geldt tot je dit tabblad sluit.
+const recapOff = v => { try { if (v === undefined) return sessionStorage.getItem('sdxi:norecap') === '1'; if (v) sessionStorage.setItem('sdxi:norecap', '1'); else sessionStorage.removeItem('sdxi:norecap'); } catch { /* geen opslag */ } return !!v; };
+let skipRecap = recapOff();
+const fresh = () => ({ skipRecap, filter: 'all', sort: 'ovr', hideTaken: false, selected: null, compare: [], formation: '4-3-3', fresh: null, auto: false, scout: false, deal: true, held: null, tab: null, live: null, editing: false });
 let ui = fresh();
 
 function render() {
@@ -43,7 +46,9 @@ addEventListener('pagehide', () => { if (st) store.save(st); });
 document.addEventListener('visibilitychange', () => { if (document.hidden && st) store.save(st); });
 function choose(id) {
   try { pick(st, db, 0, id); } catch (e) { toast(e.message); return; }
-  aiRound(st, db); ui.fresh = id; ui.selected = null; ui.compare = []; ui.deal = true; commit(); scrollTo(0, 0);
+  aiRound(st, db); ui.fresh = id; ui.selected = null; ui.compare = []; ui.deal = true;
+  if (ui.skipRecap) { toast(`${ui.auto ? 'Je tijd was om. ' : ''}${db.get(id).name} zit in je selectie.`); act.next(); return; }
+  commit(); scrollTo(0, 0);
   document.getElementById('next')?.focus({ preventScroll: true });
 }
 function live() {
@@ -53,7 +58,7 @@ function live() {
 function open(state) { st = state; db = dbFor(st); if (st.phase === 'league' && !st.media && !st.results.length) st.media = mediaForecast(st, db); ui = fresh(); closeDialog(); try { sessionStorage.setItem('sdxi:open', '1'); } catch { /* geen opslag */ } commit(); }
 function home() { clearTimeout(timer); if (st) store.save(st); st = null; ui = fresh(); try { sessionStorage.removeItem('sdxi:open'); } catch { /* geen opslag */ } ({ state: saved = null, error: savedError = null } = store.load(dbFor)); render(); }
 const start = o => open(newGame(dbs[o.era] || dbs.nu, o));
-const formGame = () => { const v = id => document.getElementById(id).value.trim(); return { team: v('f-team') || 'Mijn XI', coach: v('f-coach') || 'Coach', era: document.querySelector('[name=era]:checked').value, difficulty: document.querySelector('[name=diff]:checked').value, legs: +document.querySelector('[name=legs]:checked').value, timer: +document.querySelector('[name=timer]:checked').value }; };
+const formGame = () => { const v = id => document.getElementById(id).value.trim(); return { team: v('f-team') || 'Mijn XI', coach: v('f-coach') || 'Coach', era: document.querySelector('[name=era]:checked').value, difficulty: document.querySelector('[name=diff]:checked').value, legs: +document.querySelector('[name=legs]:checked').value, timer: +document.querySelector('[name=timer]:checked').value, injuries: document.querySelector('[name=inj]:checked').value === '1' }; };
 let pending = null;
 
 const act = {
@@ -64,7 +69,7 @@ const act = {
   docode: async () => { try { open(await store.fromCode(document.getElementById('codein').value, dbFor)); } catch (e) { const x = document.getElementById('codeerr'); x.hidden = false; x.textContent = e.message; } },
   code: async () => { const c = await store.toCode(st); dialog('<h2>Spelcode</h2><p>Je spel wordt vanzelf in deze browser bewaard. Met deze code ga je verder op een ander apparaat.</p><textarea id="codeout" rows="5" readonly aria-label="Spelcode"></textarea><button class="btn" data-act="copy">Kopieer de code</button>', 'pause'); document.getElementById('codeout').value = c; },
   copy: async () => { const t = document.getElementById('codeout'); try { await navigator.clipboard.writeText(t.value); toast('Code gekopieerd.'); } catch { t.select(); toast('Kopiëren mag hier niet. De code is geselecteerd, kopieer hem zelf.'); } },
-  help: () => dialog(`<h2>Zo werkt het</h2><ul class="help"><li><b>Sets.</b> Er zijn 18 vaste sets van 20 spelers die de tafel rondgaan. In elke ronde heeft iedere manager een andere set voor zich, dus niemand kaapt iets terwijl jij nadenkt. Een set wordt nooit aangevuld: wie eerder is gekozen, blijft er grijs in staan.</li><li><b>Eén kans.</b> Je ziet elke set precies één keer. Laat je iemand liggen, dan is hij voor de managers na jou.</li><li><b>Bedenktijd.</b> Is de tijd om, dan wordt je aangeklikte speler gekozen, of anders het beste voorstel.</li><li><b>Verplichte posities.</b> Van de 18 plekken zijn er 14 verplicht, waaronder twee keepers. In elke set die je nog krijgt, blijft voor al je gaten minstens één kandidaat over. Zijn je 4 vrije keuzes op, dan moet je gaten vullen.</li><li><b>All time.</b> Dan bestaan de sets uit legendes, met de club en de kwaliteit van hun topjaar.</li><li><b>Sterkte.</b> Alleen ratings stapelen is niet genoeg: een zwakke linie of een speler buiten zijn eigen positie kost sterkte. Is een elftal 2 à 3 punten sterker, dan wint het ongeveer 6 à 7 van de 10 duels.</li><li><b>Winterstop.</b> Je speelt ronde voor ronde, of simuleert in één keer tot de winterstop of het einde. De wedstrijden zijn dan precies dezelfde. Valt er iemand uit, dan neemt je beste reserve het over.</li><li><b>Bank.</b> Reserves vallen in, en vervangen geblesseerden en geschorsten.</li></ul>`, 'pause'),
+  help: () => dialog(`<h2>Zo werkt het</h2><ul class="help"><li><b>Sets.</b> Er zijn 18 vaste sets van 20 spelers die de tafel rondgaan. In elke ronde heeft iedere manager een andere set voor zich, dus niemand kaapt iets terwijl jij nadenkt. Een set wordt nooit aangevuld: wie eerder is gekozen, blijft er grijs in staan.</li><li><b>Eén kans.</b> Je ziet elke set precies één keer. Laat je iemand liggen, dan is hij voor de managers na jou.</li><li><b>Bedenktijd.</b> Is de tijd om, dan wordt je aangeklikte speler gekozen, of anders het beste voorstel.</li><li><b>Verplichte posities.</b> Van de 18 plekken zijn er 14 verplicht, waaronder twee keepers. In elke set die je nog krijgt, blijft voor al je gaten minstens één kandidaat over. Zijn je 4 vrije keuzes op, dan moet je gaten vullen.</li><li><b>All time.</b> Dan bestaan de sets uit legendes, met de club en de kwaliteit van hun topjaar.</li><li><b>Sterkte.</b> Alleen ratings stapelen is niet genoeg: een zwakke linie of een speler buiten zijn eigen positie kost sterkte. Is een elftal 2 à 3 punten sterker, dan wint het ongeveer 8 van de 10 duels. Bij minder dan 1 punt verschil kan het alle kanten op.</li><li><b>Winterstop.</b> Je speelt ronde voor ronde, of simuleert in één keer tot de winterstop of het einde. De wedstrijden zijn dan precies dezelfde. Valt er iemand uit, dan neemt je beste reserve het over.</li><li><b>Bank.</b> Reserves vallen in, en vervangen geblesseerden en geschorsten. Blessures en schorsingen kun je bij de start uitzetten; kaarten blijven er dan wel, maar kosten geen volgende wedstrijd.</li></ul>`, 'pause'),
   filter: b => { ui.filter = b.dataset.k; render(); },
   select: b => { ui.selected = ui.selected === +b.dataset.id ? null : +b.dataset.id; render(); },
   compare: b => { const id = +b.dataset.id; if (ui.compare.includes(id)) ui.compare = ui.compare.filter(x => x !== id); else { if (ui.compare.length === 3) { toast('Je kunt drie spelers tegelijk vergelijken.'); return; } ui.compare.push(id); } render(); },
@@ -72,6 +77,7 @@ const act = {
   clearcompare: () => { ui.compare = []; closeDialog(); render(); },
   rival: b => rivalDialog(+b.dataset.m, st, db, ui),
   pick: () => { if (ui.selected) choose(ui.selected); },
+  recapon: () => { skipRecap = ui.skipRecap = recapOff(false); render(); toast('Je ziet het overzicht weer na elke ronde.'); },
   next: () => {
     nextRound(st); ui.deal = true; ui.auto = false; ui.filter = 'all'; ui.selected = null; ui.compare = [];
     if (st.phase === 'lineup') st.lineups[0] = { formation: ui.formation, players: Array(11).fill(null) };
@@ -102,6 +108,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-act]
 document.addEventListener('submit', e => { e.preventDefault(); pending = formGame(); if (saved && saved.phase !== 'end') dialog(`<h2>Nieuwe draft starten?</h2><p>Je lopende spel met ${esc(saved.managers[0].team)} wordt dan vervangen.</p><button class="btn" data-act="overwrite">Vervang en start</button>`); else act.overwrite(); });
 document.addEventListener('change', e => {
   const t = e.target;
+  if (t.id === 'skiprecap') { skipRecap = ui.skipRecap = t.checked; recapOff(t.checked); return; }
   if (t.id === 'sort') ui.sort = t.value; else if (t.id === 'posfilter') ui.filter = t.value; else if (t.id === 'hidetaken') ui.hideTaken = t.checked; else if (t.id === 'planform') ui.formation = t.value; else return;
   render();
 });
