@@ -1,0 +1,590 @@
+# Eredivisie all time: spelers in hun beste jaar bij een Eredivisieclub (vanaf 1956). Zelfde opzet als legends.txt.
+# naam|land|geboortejaar|club in topjaar|topjaar|posities|rating|stijl
+Edwin van der Sar|Nederland|1970|Ajax|1995|GK|91|VI
+Hans van Breukelen|Nederland|1956|PSV|1988|GK|90|I
+Jan van Beveren|Nederland|1948|PSV|1975|GK|90|
+Heurelho Gomes|Brazilië|1981|PSV|2005|GK|88|
+Eddy Pieters Graafland|Nederland|1934|Feyenoord|1963|GK|87|
+Jerzy Dudek|Polen|1973|Feyenoord|2000|GK|87|
+André Onana|Kameroen|1996|Ajax|2019|GK|87|VE
+Piet Schrijvers|Nederland|1946|Ajax|1979|GK|86|F
+Ed de Goeij|Nederland|1966|Feyenoord|1994|GK|86|F
+Maarten Stekelenburg|Nederland|1982|Ajax|2010|GK|86|
+Stanley Menzo|Nederland|1963|Ajax|1990|GK|85|VP
+Ronald Waterreus|Nederland|1970|PSV|2001|GK|85|
+Frans de Munck|Nederland|1922|DOS|1958|GK|85|
+Heinz Stuy|Nederland|1945|Ajax|1972|GK|84|
+Eddy Treijtel|Nederland|1946|Feyenoord|1974|GK|84|
+Jasper Cillessen|Nederland|1989|Ajax|2014|GK|84|V
+Walter Benítez|Argentinië|1993|PSV|2024|GK|84|
+Joop Hiele|Nederland|1958|Feyenoord|1987|GK|83|
+Jan Jongbloed|Nederland|1940|FC Amsterdam|1974|GK|83|V
+Tonny van Leeuwen|Nederland|1943|GVAV|1970|GK|83|
+Pim Doesburg|Nederland|1943|Sparta Rotterdam|1970|GK|83|
+Theo Snelders|Nederland|1963|FC Twente|1987|GK|83|
+Sander Boschker|Nederland|1970|FC Twente|2010|GK|82|
+Justin Bijlow|Nederland|1998|Feyenoord|2022|GK|82|
+Jeroen Zoet|Nederland|1991|PSV|2016|GK|82|
+Kenneth Vermeer|Nederland|1986|Ajax|2012|GK|82|V
+Michel Vorm|Nederland|1983|FC Utrecht|2010|GK|82|
+Raimond van der Gouw|Nederland|1963|Vitesse|1994|GK|82|
+Sergio Romero|Argentinië|1987|AZ|2009|GK|82|
+Lars Unnerstall|Duitsland|1990|FC Twente|2023|GK|82|F
+Timon Wellenreuther|Duitsland|1995|Feyenoord|2024|GK|82|
+Henk Timmer|Nederland|1971|AZ|2005|GK|81|
+Edwin Zoetebier|Nederland|1970|Feyenoord|2002|GK|81|
+Marco Bizot|Nederland|1991|AZ|2020|GK|81|
+Oscar Moens|Nederland|1973|AZ|2000|GK|80|
+Volkmar Groß|Duitsland|1948|FC Twente|1975|GK|80|
+Gábor Babos|Hongarije|1974|NEC|2008|GK|80|
+Jan Ruiter|Nederland|1946|FC Volendam|1971|GK|80|
+Harald Wapenaar|Nederland|1970|FC Utrecht|2002|GK|79|
+Jelle ten Rouwelaar|Nederland|1980|NAC Breda|2009|GK|79|
+Piet Velthuizen|Nederland|1986|Vitesse|2012|GK|79|
+Brian Vandenbussche|België|1981|SC Heerenveen|2008|GK|79|
+Nikolay Mihaylov|Bulgarije|1988|FC Twente|2012|GK|79|
+Brad Jones|Australië|1982|Feyenoord|2017|GK|79|
+Remko Pasveer|Nederland|1983|Ajax|2022|GK|79|
+Luciano|Brazilië|1980|FC Groningen|2009|GK|79|
+Patrick Lodewijks|Nederland|1967|Feyenoord|2003|GK|79|
+Joey Didulica|Kroatië|1977|AZ|2010|GK|79|
+Sergio Padt|Nederland|1990|FC Groningen|2018|GK|78|
+Esteban Alvarado|Costa Rica|1989|AZ|2012|GK|78|
+John Karelse|Nederland|1970|NAC Breda|1997|GK|78|
+Dennis Gentenaar|Nederland|1975|NEC|2003|GK|78|
+Wim Suurbier|Nederland|1945|Ajax|1972|RB,LB|88|PF
+Eric Gerets|België|1954|PSV|1988|RB|88|FI
+Denzel Dumfries|Nederland|1996|PSV|2020|RB,RWB|87|PF
+Michael Reiziger|Nederland|1973|Ajax|1995|RB,CB|87|P
+Noussair Mazraoui|Marokko|1997|Ajax|2022|RB,CM|87|E
+Hatem Trabelsi|Tunesië|1977|Ajax|2003|RB|86|P
+Berry van Aerle|Nederland|1962|PSV|1988|RB,DM|85|F
+Ben Wijnstekers|Nederland|1955|Feyenoord|1984|RB,CB|85|P
+Gregory van der Wiel|Nederland|1988|Ajax|2010|RB|85|P
+Lutsharel Geertruida|Nederland|2000|Feyenoord|2024|RB,CB|85|
+Sonny Silooy|Nederland|1963|Ajax|1987|RB,LB,CB|84|
+Jan Kromkamp|Nederland|1980|AZ|2005|RB|84|F
+Piet Romeijn|Nederland|1939|Feyenoord|1970|RB|83|F
+Daryl Janmaat|Nederland|1989|Feyenoord|2014|RB|83|
+Rick Karsdorp|Nederland|1995|Feyenoord|2017|RB,CM|83|P
+Santiago Arias|Colombia|1992|PSV|2018|RB|83|
+Ulrich van Gobbel|Nederland|1971|Feyenoord|1993|RB,CB|83|PF
+Sergiño Dest|Verenigde Staten|2000|PSV|2024|RB,LB|83|PD
+Roel Wiersma|Nederland|1932|PSV|1958|RB,LB|83|
+Joël Veltman|Nederland|1992|Ajax|2018|RB,CB|82|
+Mario Melchiot|Nederland|1976|Ajax|1998|RB,CB|82|F
+Zdeněk Grygera|Tsjechië|1980|Ajax|2005|RB,CB|82|
+Kees van Ierssel|Nederland|1945|FC Twente|1974|RB|82|
+Frits Flinkevleugel|Nederland|1939|DWS|1965|RB|82|
+Ton Pronk|Nederland|1941|Ajax|1965|RB,CB|82|
+Keje Molenaar|Nederland|1958|Ajax|1983|RB|82|
+Kees Krijgh|Nederland|1950|PSV|1976|RB,CB|81|
+Yukinari Sugawara|Japan|2000|AZ|2023|RB|81|V
+Givairo Read|Nederland|2006|Feyenoord|2025|RB|81|P
+Christian Gyan|Ghana|1978|Feyenoord|2002|RB|80|P
+Theo Lucius|Nederland|1976|PSV|2005|RB,RW|80|
+Dick Schneider|Nederland|1948|Feyenoord|1975|RB,RW|80|
+Wim Meutstege|Nederland|1952|Ajax|1980|RB,CB|80|
+Stijn Vreven|België|1973|FC Utrecht|2002|RB|80|F
+Piet Ouderland|Nederland|1933|Ajax|1960|RB,RW|80|
+Kenny Tete|Nederland|1995|Ajax|2016|RB|79|F
+Ricardo van Rhijn|Nederland|1991|Ajax|2013|RB|79|
+Devyne Rensch|Nederland|2003|Ajax|2023|RB,CB,LB|79|
+Michael Lamey|Nederland|1979|PSV|2006|RB|79|
+Gill Swerts|België|1982|AZ|2009|RB|79|
+Dwight Tiendalli|Nederland|1985|FC Twente|2010|RB,LB|79|
+Roberto Rosales|Venezuela|1988|FC Twente|2012|RB|79|
+Jonas Svensson|Noorwegen|1993|AZ|2019|RB|79|
+Bart van Rooij|Nederland|2001|FC Twente|2025|RB|79|
+Ton du Chatinier|Nederland|1958|FC Utrecht|1987|RB,CB|79|
+Ole Tobiasen|Denemarken|1975|SC Heerenveen|1998|RB|79|
+Joshua Brenet|Nederland|1994|PSV|2016|RB,LB|78|P
+Dirk Marcellis|Nederland|1988|PSV|2008|RB,CB|78|
+Kelvin Leerdam|Nederland|1990|Vitesse|2015|RB|78|
+Kevin Diks|Nederland|1996|Vitesse|2016|RB|78|
+Tieme Klompe|Nederland|1976|SC Heerenveen|2000|RB,CB|77|
+Ruud Krol|Nederland|1949|Ajax|1973|LB,CB|91|IV
+Arthur Numan|Nederland|1969|PSV|1996|LB,CM|86|V
+Daley Blind|Nederland|1990|Ajax|2019|LB,CB,DM|86|VI
+Nicolás Tagliafico|Argentinië|1992|Ajax|2019|LB|86|T
+Jan Heintze|Denemarken|1963|PSV|1988|LB|85|V
+Hugo Hovenkamp|Nederland|1950|AZ|1981|LB|85|P
+Maxwell|Brazilië|1981|Ajax|2004|LB|85|E
+Wilfred Bouma|Nederland|1978|PSV|2005|LB,CB|85|F
+Adri van Tiggelen|Nederland|1957|PSV|1992|LB,CB|84|T
+Winston Bogarde|Nederland|1970|Ajax|1996|LB,CB|84|F
+Carlos Salcido|Mexico|1980|PSV|2008|LB,CB|84|P
+Michel van de Korput|Nederland|1956|Feyenoord|1980|LB,CB|84|F
+Cor Veldhoen|Nederland|1939|Feyenoord|1965|LB|83|
+Theo van Duivenbode|Nederland|1943|Feyenoord|1970|LB|83|
+Giovanni van Bronckhorst|Nederland|1975|Feyenoord|2010|LB,CM|83|KVp
+Souffian El Karouani|Marokko|2000|FC Utrecht|2025|LB|83|V
+Urby Emanuelson|Nederland|1986|Ajax|2008|LB,LW,CM|82|P
+Erik Pieters|Nederland|1988|PSV|2011|LB|82|F
+Tyrell Malacia|Nederland|1999|Feyenoord|2022|LB|82|T
+Mauro Júnior|Brazilië|1999|PSV|2025|LB,CM,RB|82|E
+Peter Boeve|Nederland|1957|Ajax|1983|LB|81|
+Jetro Willems|Nederland|1994|PSV|2015|LB|81|F
+Quilindschy Hartman|Nederland|2001|Feyenoord|2024|LB|81|
+Philipp Max|Duitsland|1993|PSV|2021|LB|81|V
+Tim de Cler|Nederland|1978|AZ|2006|LB|81|
+Edson Braafheid|Nederland|1983|FC Twente|2009|LB,CB|81|
+Marc van Hintum|Nederland|1967|Vitesse|1999|LB|81|
+Kees Kuijs|Nederland|1931|NAC|1959|LB|81|
+Guus Haak|Nederland|1937|Feyenoord|1963|LB,RB|81|
+Owen Wijndal|Nederland|1999|AZ|2021|LB|80|P
+Patrick van Aanholt|Nederland|1990|PSV|2023|LB|80|
+Milos Kerkez|Hongarije|2003|AZ|2023|LB|80|P
+Royston Drenthe|Nederland|1987|Feyenoord|2007|LB,LW|80|P
+Ruud Heus|Nederland|1961|Feyenoord|1991|LB|80|K
+Tomasz Rząsa|Polen|1973|Feyenoord|2002|LB,CB|80|
+Erik Edman|Zweden|1978|SC Heerenveen|2004|LB|80|
+Michel Kreek|Nederland|1971|Ajax|1993|LB,CM|79|
+Stanley Brard|Nederland|1958|Feyenoord|1984|LB,LW|79|
+Ferdi Vierklau|Nederland|1973|Vitesse|1997|LB,RB|79|
+Ridgeciano Haps|Nederland|1993|AZ|2017|LB|79|P
+Nicolai Boilesen|Denemarken|1992|Ajax|2012|LB|78|
+Miquel Nelom|Nederland|1990|Feyenoord|2015|LB|78|
+Gijs Smal|Nederland|1997|FC Twente|2023|LB|78|
+Calvin Jong-a-Pin|Nederland|1986|SC Heerenveen|2010|LB,CB|77|
+Mitchell Dijks|Nederland|1993|Ajax|2016|LB|77|F
+Ronald Koeman|Nederland|1963|PSV|1988|CB,DM|94|KV
+Frank Rijkaard|Nederland|1962|Ajax|1987|CB,DM,CM|91|F
+Jaap Stam|Nederland|1972|PSV|1998|CB|91|FT
+Danny Blind|Nederland|1961|Ajax|1995|CB,RB|90|I
+Frank de Boer|Nederland|1970|Ajax|1996|CB,LB|90|V
+Matthijs de Ligt|Nederland|1999|Ajax|2019|CB|90|F
+Rinus Israël|Nederland|1942|Feyenoord|1970|CB|89|FI
+Alex|Brazilië|1982|PSV|2006|CB|89|FK
+Velibor Vasović|Joegoslavië|1939|Ajax|1971|CB|88|I
+Jan Vertonghen|België|1987|Ajax|2012|CB,LB|88|V
+Cristian Chivu|Roemenië|1980|Ajax|2002|CB,LB|88|V
+Barry Hulshoff|Nederland|1946|Ajax|1972|CB|87|F
+Horst Blankenburg|Duitsland|1947|Ajax|1973|CB,RB|87|V
+Gheorghe Popescu|Roemenië|1967|PSV|1992|CB,DM|87|V
+Lisandro Martínez|Argentinië|1998|Ajax|2022|CB,LB,DM|87|TV
+Jurriën Timber|Nederland|2001|Ajax|2022|CB,RB|87|V
+Dávid Hancko|Slowakije|1997|Feyenoord|2024|CB,LB|87|V
+John Metgod|Nederland|1958|AZ|1981|CB,DM|86|KV
+Thomas Vermaelen|België|1985|Ajax|2009|CB,LB|86|
+Toby Alderweireld|België|1989|Ajax|2013|CB,RB|86|V
+Davinson Sánchez|Colombia|1996|Ajax|2017|CB|86|PF
+Theo Laseroms|Nederland|1940|Feyenoord|1970|CB|85|F
+Wim Rijsbergen|Nederland|1952|Feyenoord|1974|CB,RB|85|T
+Ivan Nielsen|Denemarken|1956|PSV|1988|CB|85|F
+Johnny Heitinga|Nederland|1983|Ajax|2008|CB,RB|85|
+Jan Poortvliet|Nederland|1955|PSV|1980|CB,LB,DM|84|
+Ernie Brandts|Nederland|1956|PSV|1980|CB,RB|84|F
+Ronald Spelbos|Nederland|1954|AZ|1981|CB|84|
+Stan Valckx|Nederland|1963|PSV|1991|CB|84|
+André Ooijer|Nederland|1974|PSV|2006|CB,RB|84|
+Stefan de Vrij|Nederland|1992|Feyenoord|2014|CB|84|
+Joris Mathijsen|Nederland|1980|AZ|2006|CB,LB|84|
+Marcos Senesi|Argentinië|1997|Feyenoord|2022|CB|84|V
+Héctor Moreno|Mexico|1988|PSV|2016|CB,LB|84|
+Aad Mansveld|Nederland|1944|FC Den Haag|1972|CB|84|K
+Epi Drost|Nederland|1945|FC Twente|1974|CB,DM|84|KE
+Huub Stevens|Nederland|1953|PSV|1978|CB,RB|83|F
+Adrie van Kraaij|Nederland|1953|PSV|1977|CB|83|
+John de Wolf|Nederland|1962|Feyenoord|1993|CB|83|F
+Niklas Moisander|Finland|1985|Ajax|2013|CB|83|V
+Bruno Martins Indi|Nederland|1992|Feyenoord|2014|CB,LB|83|
+Bert Konterman|Nederland|1971|Feyenoord|1999|CB,DM|83|F
+Olivier Boscagli|Frankrijk|1997|PSV|2024|CB,LB|83|V
+Hans Kraay|Nederland|1936|Feyenoord|1962|CB|83|
+Pleun Strik|Nederland|1944|PSV|1970|CB,RB|82|
+Kevin Hofland|Nederland|1979|PSV|2002|CB,RB|82|
+Ernest Faber|Nederland|1971|PSV|2000|CB|82|
+Julien Escudé|Frankrijk|1979|Ajax|2004|CB|82|
+Ron Vlaar|Nederland|1985|Feyenoord|2012|CB|82|F
+Gernot Trauner|Oostenrijk|1992|Feyenoord|2022|CB|82|
+Kees van Wonderen|Nederland|1969|Feyenoord|1999|CB,LB|82|
+Patrick Paauwe|Nederland|1975|Feyenoord|2002|CB,DM|82|
+Peter Wisgerhof|Nederland|1979|FC Twente|2010|CB|82|
+Douglas|Brazilië|1988|FC Twente|2011|CB|82|F
+Jeffrey Bruma|Nederland|1991|PSV|2016|CB|82|
+Virgil van Dijk|Nederland|1991|FC Groningen|2013|CB|82|F
+Peter Larsson|Zweden|1961|Ajax|1989|CB|82|
+Daan Schrijvers|Nederland|1941|DWS|1964|CB,RB|82|
+Hans Eijkenbroek|Nederland|1940|Sparta Rotterdam|1967|CB|82|
+Jorrel Hato|Nederland|2006|Ajax|2024|CB,LB|82|
+Francisco Rodríguez|Mexico|1981|PSV|2009|CB|81|F
+Eric Botteghin|Brazilië|1987|Feyenoord|2017|CB|81|F
+Sjaak Troost|Nederland|1959|Feyenoord|1988|CB,RB|81|
+Kew Jaliens|Nederland|1978|AZ|2007|CB,RB|81|
+Daniel Schwaab|Duitsland|1988|PSV|2018|CB|81|
+Ryan Flamingo|Nederland|2002|PSV|2025|CB|81|F
+Guram Kashia|Georgië|1987|Vitesse|2014|CB|81|
+Gerard Kerkum|Nederland|1930|Feyenoord|1962|CB,RB|81|
+Edo Ophof|Nederland|1959|Ajax|1983|CB,RB|81|
+Perr Schuurs|Nederland|1999|Ajax|2021|CB|80|
+Jan-Arie van der Heijden|Nederland|1988|Feyenoord|2017|CB|80|
+Barry Opdam|Nederland|1976|AZ|2006|CB,DM|80|
+Nick Viergever|Nederland|1989|AZ|2014|CB,LB|80|
+André Ramalho|Brazilië|1992|PSV|2022|CB|80|
+Johan Hansma|Nederland|1969|SC Heerenveen|2000|CB|80|
+Petter Hansson|Zweden|1976|SC Heerenveen|2006|CB|80|
+Edward Sturing|Nederland|1963|Vitesse|1990|CB|80|F
+Johnny Dusbaba|Nederland|1956|Ajax|1977|CB,RB|80|
+Robin Pröpper|Nederland|1993|FC Twente|2023|CB|80|
+Ger van Mourik|Nederland|1931|Ajax|1960|CB|80|
+Joos Valgaeren|België|1976|Roda JC|2000|CB|80|
+Rob Wielaert|Nederland|1978|FC Twente|2009|CB|79|
+Fred Rutten|Nederland|1962|FC Twente|1988|CB,DM|79|
+Alje Schut|Nederland|1981|FC Utrecht|2008|CB|79|
+Matt Miazga|Verenigde Staten|1995|Vitesse|2018|CB|79|
+René Trost|Nederland|1965|Roda JC|1990|CB|79|
+Ger Senden|Nederland|1971|Roda JC|1997|CB,LB|79|
+Sven Botman|Nederland|2000|SC Heerenveen|2020|CB|79|F
+Pantelis Hatzidiakos|Griekenland|1997|AZ|2023|CB|79|
+Mees Hilgers|Indonesië|2001|FC Twente|2024|CB|79|
+Michel Breuer|Nederland|1980|SC Heerenveen|2009|CB,RB|78|
+Erik ten Hag|Nederland|1970|FC Twente|2001|CB|78|I
+Patrick Pothuizen|Nederland|1972|NEC|2003|CB|77|
+Johan Neeskens|Nederland|1951|Ajax|1973|CM,DM|92|FT
+Willem van Hanegem|Nederland|1944|Feyenoord|1970|CM,DM|91|VI
+Frenkie de Jong|Nederland|1997|Ajax|2019|CM,DM|91|DV
+Edgar Davids|Nederland|1973|Ajax|1995|CM,DM|89|TF
+Mark van Bommel|Nederland|1977|PSV|2005|CM,DM|89|KF
+Phillip Cocu|Nederland|1970|PSV|2005|CM,DM|88|I
+Clarence Seedorf|Nederland|1976|Ajax|1995|CM,AM|88|F
+Søren Lerby|Denemarken|1958|Ajax|1983|CM,DM|88|FK
+Wim Jansen|Nederland|1946|Feyenoord|1974|DM,CM|88|IT
+Jan Wouters|Nederland|1960|Ajax|1990|DM,CM|88|T
+Willy van de Kerkhof|Nederland|1951|PSV|1978|DM,CM|88|FI
+Arie Haan|Nederland|1948|Ajax|1973|CM,CB|87|K
+Orkun Kökçü|Turkije|2000|Feyenoord|2023|CM,AM|87|KV
+Gerrie Mühren|Nederland|1946|Ajax|1972|CM|86|E
+Arnold Mühren|Nederland|1951|FC Twente|1977|CM,LW|86|VK
+Wim Jonk|Nederland|1966|Ajax|1992|CM,DM|86|VK
+Johann Vogel|Zwitserland|1977|PSV|2005|DM,CM|86|I
+Andrés Guardado|Mexico|1986|PSV|2015|CM,DM|86|V
+Franz Hasil|Oostenrijk|1944|Feyenoord|1970|CM,AM|85|E
+Aron Winter|Nederland|1967|Ajax|1991|CM,DM|85|
+Kevin Strootman|Nederland|1990|PSV|2013|CM,DM|85|F
+Teun Koopmeiners|Nederland|1998|AZ|2021|DM,CM,CB|85|K
+Edson Álvarez|Mexico|1997|Ajax|2022|DM,CB|85|T
+Joey Veerman|Nederland|1998|PSV|2024|CM,DM|85|V
+Frank Arnesen|Denemarken|1956|Ajax|1980|CM,AM|85|D
+Frans Thijssen|Nederland|1952|FC Twente|1977|CM|84|D
+Jan Peters|Nederland|1954|AZ|1979|CM|84|K
+Theo de Jong|Nederland|1947|Feyenoord|1974|CM|84|
+Richard Witschge|Nederland|1969|Ajax|1997|CM,LW|84|EV
+Lasse Schöne|Denemarken|1986|Ajax|2019|CM,DM,AM|84|K
+Ryan Gravenberch|Nederland|2002|Ajax|2021|CM,DM|84|D
+Theo Janssen|Nederland|1981|FC Twente|2011|CM,AM|84|KV
+Ibrahim Sangaré|Ivoorkust|1997|PSV|2022|DM,CM|84|F
+Jerdy Schouten|Nederland|1997|PSV|2024|DM,CB|84|
+Quinten Timber|Nederland|2001|Feyenoord|2024|CM,DM|84|F
+Shinji Ono|Japan|1979|Feyenoord|2002|CM,AM|84|EV
+Paul Bosvelt|Nederland|1970|Feyenoord|2002|DM,CM|84|T
+Tijjani Reijnders|Nederland|1998|AZ|2023|CM|84|D
+Bennie Muller|Nederland|1938|Ajax|1966|CM,DM|84|E
+Jan Mølby|Denemarken|1963|Ajax|1984|CM,DM|83|KVp
+Peter Arntz|Nederland|1953|AZ|1981|DM,CM|83|F
+Tomáš Galásek|Tsjechië|1973|Ajax|2004|DM,CB|83|I
+Demy de Zeeuw|Nederland|1983|AZ|2009|CM,DM|83|
+Denny Landzaat|Nederland|1976|AZ|2006|CM,DM|83|K
+Timmy Simons|België|1976|PSV|2007|DM,CB|83|I
+Davy Pröpper|Nederland|1991|PSV|2016|CM,DM|83|
+Mats Wieffer|Nederland|1999|Feyenoord|2024|DM,CM|83|
+Karim El Ahmadi|Marokko|1985|Feyenoord|2017|DM,CM|83|T
+Jordy Clasie|Nederland|1991|Feyenoord|2014|CM,DM|83|V
+Jean-Paul van Gastel|Nederland|1972|Feyenoord|1999|CM,DM|83|K
+Peter Bosz|Nederland|1963|Feyenoord|1993|DM,CM|83|T
+Erwin Koeman|Nederland|1961|PSV|1991|CM,LB|83|V
+Kick van der Vall|Nederland|1946|FC Twente|1974|CM,AM|83|V
+Jan Klaassens|Nederland|1931|Feyenoord|1960|DM,CM|83|
+Rasmus Elm|Zweden|1988|AZ|2012|CM|83|K
+Stijn Schaars|Nederland|1984|AZ|2009|CM,DM|82|V
+Nigel de Jong|Nederland|1984|Ajax|2005|DM,CM|82|T
+Leroy Fer|Nederland|1990|FC Twente|2013|CM,DM|82|F
+Jens Toornstra|Nederland|1989|Feyenoord|2017|CM,RW,AM|82|
+Rob Witschge|Nederland|1966|Feyenoord|1993|CM,LW|82|K
+John van den Brom|Nederland|1966|Vitesse|1993|CM,AM|82|
+Marco van Ginkel|Nederland|1992|Vitesse|2013|CM,AM|82|
+Kenneth Taylor|Nederland|2002|Ajax|2025|CM|82|
+Reinier Kreijermaat|Nederland|1935|Feyenoord|1962|DM,CM|82|F
+Jos Jonker|Nederland|1951|AZ|1981|CM|81|
+David Mendes da Silva|Nederland|1982|AZ|2009|DM,CM|81|
+Edison Méndez|Ecuador|1979|PSV|2008|CM,RW|81|K
+Orlando Engelaar|Nederland|1979|FC Twente|2008|CM,DM|81|F
+Tonny Vilhena|Nederland|1995|Feyenoord|2017|CM,LW|81|
+Arnold Scholten|Nederland|1962|Feyenoord|1992|CM,LB|81|
+Nemanja Matić|Servië|1988|Vitesse|2011|DM|81|F
+Fredrik Midtsjø|Noorwegen|1993|AZ|2021|CM,DM|81|
+Piet Fransen|Nederland|1936|GVAV|1966|CM|81|
+Jan Notermans|Nederland|1932|Fortuna '54|1957|CM|81|
+Wout Brama|Nederland|1986|FC Twente|2010|DM,CM|80|T
+Barry van Galen|Nederland|1970|AZ|2005|CM,AM|80|I
+Vurnon Anita|Nederland|1989|Ajax|2012|DM,LB,RB|80|P
+Hedwiges Maduro|Nederland|1985|Ajax|2006|DM,CB|80|
+Jorrit Hendrix|Nederland|1995|PSV|2018|DM,CM|80|
+Pablo Rosario|Nederland|1997|PSV|2019|DM,CM|80|F
+Jan Boskamp|Nederland|1948|Feyenoord|1972|CM|80|F
+Gert Kruys|Nederland|1961|FC Utrecht|1985|CM|80|
+Martin Laamers|Nederland|1967|Vitesse|1996|CM|80|
+Michael Bradley|Verenigde Staten|1987|SC Heerenveen|2008|CM|80|
+Daniel Jensen|Denemarken|1979|SC Heerenveen|2002|CM|80|
+Viktor Elm|Zweden|1985|SC Heerenveen|2011|CM|80|K
+Pontus Wernbloom|Zweden|1986|AZ|2011|DM,CM|80|F
+Garba Lawal|Nigeria|1974|Roda JC|1999|CM,LW|80|
+Ton Lokhoff|Nederland|1959|PSV|1986|CM,RW|80|
+Jan van Dijk|Nederland|1956|FC Groningen|1986|CM|80|
+Ramiz Zerrouki|Algerije|1998|FC Twente|2023|DM,CM|80|T
+Jan van Halst|Nederland|1969|FC Twente|1997|DM,CM|80|
+Marciano Vink|Nederland|1970|Ajax|1992|CM|80|
+Thulani Serero|Zuid-Afrika|1990|Ajax|2014|CM,AM|80|P
+Eyong Enoh|Kameroen|1986|Ajax|2011|DM|79|T
+Edward Linskens|Nederland|1968|PSV|1989|CM,DM|79|
+Dick Advocaat|Nederland|1947|FC Den Haag|1972|DM|79|T
+Martin Jol|Nederland|1956|FC Twente|1980|DM,CM|79|F
+Eric van der Luer|Nederland|1965|Roda JC|1997|CM|79|K
+Rob Alflen|Nederland|1968|FC Utrecht|1991|CM|79|
+Yassin Ayoub|Nederland|1994|FC Utrecht|2018|CM|79|V
+Louis van Gaal|Nederland|1951|Sparta Rotterdam|1981|CM,AM|79|VIp
+Guus Hiddink|Nederland|1946|De Graafschap|1974|CM|79|VI
+Björn van der Doelen|Nederland|1976|PSV|2000|CM|78|
+Jari Litmanen|Finland|1971|Ajax|1995|AM,ST|93|EZ
+Ruud Gullit|Nederland|1962|PSV|1987|AM,ST,CB|94|F
+Willy van der Kuylen|Nederland|1946|PSV|1976|AM,ST|91|K
+Wesley Sneijder|Nederland|1984|Ajax|2006|AM,CM|89|KV
+Ronald de Boer|Nederland|1970|Ajax|1995|AM,ST,RW|88|E
+Christian Eriksen|Denemarken|1992|Ajax|2013|AM,CM|88|V
+Rafael van der Vaart|Nederland|1983|Ajax|2004|AM,CM|88|K
+Donny van de Beek|Nederland|1997|Ajax|2019|AM,CM|87|I
+Henk Groot|Nederland|1938|Ajax|1966|AM,ST|87|Z
+Georginio Wijnaldum|Nederland|1990|PSV|2015|AM,CM|86|
+Hallvar Thoresen|Noorwegen|1957|PSV|1984|AM,ST|86|
+Jon Dahl Tomasson|Denemarken|1976|Feyenoord|2002|AM,ST|86|I
+Faas Wilkes|Nederland|1923|Fortuna '54|1959|AM,ST|86|D
+Ismael Saibari|Marokko|2001|PSV|2025|AM,CM|86|D
+Mohammed Kudus|Ghana|2000|Ajax|2023|AM,RW,ST|85|D
+Kees Rijvers|Nederland|1926|Feyenoord|1961|AM,CM|85|E
+Abe Lenstra|Nederland|1920|SC Enschede|1958|AM,LW,ST|85|Dp
+Ibrahim Afellay|Nederland|1986|PSV|2008|AM,RW,CM|84|D
+Davy Klaassen|Nederland|1993|Ajax|2017|AM,CM|84|I
+Kenneth Perez|Denemarken|1974|AZ|2006|AM,LW|84|V
+Kristen Nygaard|Denemarken|1949|AZ|1979|AM,CM|84|E
+Malik Tillman|Verenigde Staten|2002|PSV|2025|AM,CM|84|E
+Siem de Jong|Nederland|1989|Ajax|2012|AM,ST,CM|83|I
+Steven Pienaar|Zuid-Afrika|1982|Ajax|2005|AM,RW|83|D
+Guus Til|Nederland|1997|Feyenoord|2022|AM,CM|83|Z
+Ola Toivonen|Zweden|1986|PSV|2011|AM,ST|83|F
+Leo van Veen|Nederland|1946|FC Utrecht|1976|AM,ST|83|
+Klaas Nuninga|Nederland|1940|Ajax|1967|AM,ST|83|
+Mason Mount|Engeland|1999|Vitesse|2018|AM,CM|83|
+Sem Steijn|Nederland|2001|FC Twente|2025|AM|83|Z
+Maarten Martens|België|1984|AZ|2009|AM,LW|82|
+Sven Mijnans|Nederland|2000|AZ|2025|AM,CM|82|
+Mario Been|Nederland|1963|Feyenoord|1986|AM,CM|81|E
+Dani de Wit|Nederland|1998|AZ|2022|AM,ST|81|
+Adam Maher|Nederland|1993|AZ|2013|AM,CM|80|
+Otman Bakkal|Nederland|1985|PSV|2010|AM,CM|80|
+Michel Vlap|Nederland|1997|FC Twente|2023|AM|80|
+Zakaria Labyad|Marokko|1993|PSV|2012|AM,RW|79|
+Nicky Hofs|Nederland|1983|Vitesse|2005|AM|78|
+Lex Immers|Nederland|1986|ADO Den Haag|2011|AM|78|F
+Hakim Ziyech|Marokko|1993|Ajax|2019|RW,AM,CM|90|VE
+Johnny Rep|Nederland|1951|Ajax|1973|RW,ST|88|P
+Finidi George|Nigeria|1971|Ajax|1995|RW|88|P
+Gerald Vanenburg|Nederland|1964|PSV|1988|RW,AM,CM|87|E
+René van de Kerkhof|Nederland|1951|PSV|1978|RW,LW|87|P
+Jefferson Farfán|Peru|1984|PSV|2007|RW,ST|87|P
+Bryan Ruiz|Costa Rica|1985|FC Twente|2010|RW,ST,AM|87|E
+Hirving Lozano|Mexico|1995|PSV|2018|RW,LW|87|P
+Sjaak Swart|Nederland|1938|Ajax|1969|RW|86|
+Steven Berghuis|Nederland|1991|Feyenoord|2021|RW,AM|86|K
+Antony|Brazilië|2000|Ajax|2022|RW|85|D
+Alireza Jahanbakhsh|Iran|1993|AZ|2018|RW|85|K
+Tscheu La Ling|Nederland|1956|Ajax|1980|RW|84|D
+Johnny van 't Schip|Nederland|1963|Ajax|1987|RW|84|V
+Dennis Rommedahl|Denemarken|1978|PSV|2003|RW|84|P
+Andy van der Meyde|Nederland|1979|Ajax|2003|RW|84|V
+Willy Brokamp|Nederland|1946|MVV|1973|RW,ST|84|D
+Johan Bakayoko|België|2003|PSV|2024|RW|84|D
+Henk Wery|Nederland|1943|Feyenoord|1970|RW|83|P
+Bonaventure Kalou|Ivoorkust|1978|Feyenoord|2002|RW,ST|83|E
+Anis Hadj Moussa|Algerije|2002|Feyenoord|2025|RW|83|D
+Jérémain Lens|Nederland|1987|PSV|2012|RW,ST|82|P
+Juul Ellerman|Nederland|1965|PSV|1991|RW|82|
+Tijjani Babangida|Nigeria|1973|Ajax|1997|RW|82|P
+Gaston Taument|Nederland|1970|Feyenoord|1995|RW|82|P
+Noni Madueke|Engeland|2002|PSV|2022|RW|82|P
+Calvin Stengs|Nederland|1998|AZ|2020|RW,AM|82|E
+Theo Pahlplatz|Nederland|1947|FC Twente|1972|RW,ST|82|
+Piet van der Kuil|Nederland|1933|PSV|1960|RW|82|P
+Frans Bouwmeester|Nederland|1940|Feyenoord|1963|RW,AM|82|
+Harry Lubse|Nederland|1951|PSV|1977|RW,ST|81|
+Luciano Narsingh|Nederland|1990|SC Heerenveen|2012|RW|81|P
+Romeo Castelen|Nederland|1983|Feyenoord|2005|RW|81|P
+Marko Arnautović|Oostenrijk|1989|FC Twente|2009|RW,ST|81|D
+Peter Ressel|Nederland|1945|Feyenoord|1974|RW|80|
+Dries Boussatta|Nederland|1972|AZ|1998|RW|80|D
+Reiss Nelson|Engeland|1999|Feyenoord|2022|RW,LW|80|D
+Tarik Sektioui|Marokko|1977|AZ|2006|RW,LW|80|D
+Tonny van Ede|Nederland|1924|Sparta Rotterdam|1959|RW|80|p
+Peet Petersen|Nederland|1941|Ajax|1961|RW,ST|80|
+Ruben Schaken|Nederland|1982|Feyenoord|2012|RW|79|P
+Ritsu Doan|Japan|1998|FC Groningen|2018|RW|79|
+Roy Beerens|Nederland|1987|SC Heerenveen|2011|RW|79|P
+Wesley Verhoek|Nederland|1986|ADO Den Haag|2011|RW|78|
+Gyrano Kerk|Nederland|1995|FC Utrecht|2019|RW|78|P
+Jeffrey Talan|Nederland|1971|SC Heerenveen|1999|RW|78|
+Piet Keizer|Nederland|1943|Ajax|1971|LW|91|E
+Coen Moulijn|Nederland|1937|Feyenoord|1965|LW|90|D
+Marc Overmars|Nederland|1973|Ajax|1995|LW,RW|90|P
+Dušan Tadić|Servië|1988|Ajax|2019|LW,ST,AM|89|V
+Dries Mertens|België|1987|PSV|2013|LW,RW|88|D
+Cody Gakpo|Nederland|1999|PSV|2022|LW,ST|88|K
+Memphis Depay|Nederland|1994|PSV|2015|LW,ST|87|K
+Igor Paixão|Brazilië|2000|Feyenoord|2025|LW,RW|87|K
+Arjen Robben|Nederland|1984|PSV|2003|LW,RW|86|PD
+David Neres|Brazilië|1997|Ajax|2019|LW,RW|86|D
+Park Ji-sung|Zuid-Korea|1981|PSV|2005|LW,RW,CM|85|F
+Balázs Dzsudzsák|Hongarije|1986|PSV|2011|LW|85|K
+Jesper Olsen|Denemarken|1961|Ajax|1984|LW|85|D
+Bryan Roy|Nederland|1970|Ajax|1992|LW|85|D
+Steven Bergwijn|Nederland|1997|PSV|2019|LW,RW|85|P
+Rob Rensenbrink|Nederland|1947|DWS|1969|LW|84|E
+Boudewijn Zenden|Nederland|1976|PSV|1998|LW,RW|84|P
+Jørgen Kristensen|Denemarken|1946|Feyenoord|1974|LW|84|D
+Salomon Kalou|Ivoorkust|1985|Feyenoord|2006|LW,ST,RW|84|P
+Nacer Chadli|België|1989|FC Twente|2012|LW,AM|84|K
+Luis Sinisterra|Colombia|1999|Feyenoord|2022|LW,RW|84|D
+Simon Tahamata|Nederland|1956|Ajax|1980|LW|83|D
+Rob de Wit|Nederland|1963|Ajax|1986|LW|83|D
+Kalusha Bwalya|Zambia|1963|PSV|1992|LW,AM,ST|83|K
+Eljero Elia|Nederland|1987|FC Twente|2009|LW|83|P
+Ryan Babel|Nederland|1986|Ajax|2007|LW,ST|83|P
+Noa Lang|Nederland|1999|PSV|2025|LW|83|D
+Robin van Persie|Nederland|1983|Feyenoord|2003|LW,ST,AM|82|E
+Regi Blinker|Nederland|1969|Feyenoord|1993|LW|82|P
+Quincy Promes|Nederland|1992|FC Twente|2014|LW,RW|82|P
+Oussama Idrissi|Marokko|1996|AZ|2020|LW|82|D
+Amin Younes|Duitsland|1993|Ajax|2017|LW|82|D
+Mika Godts|België|2005|Ajax|2025|LW|82|D
+Tinus Bosselaar|Nederland|1936|Sparta Rotterdam|1960|LW,ST|82|
+Pier Tol|Nederland|1958|AZ|1981|LW,ST|82|
+Peter Hoekstra|Nederland|1973|Ajax|1996|LW|81|
+Pierre Vermeulen|Nederland|1956|Feyenoord|1982|LW,RW|81|
+Miroslav Stoch|Slowakije|1989|FC Twente|2010|LW|81|D
+Filip Kostić|Servië|1992|FC Groningen|2014|LW|81|P
+Justin Kluivert|Nederland|1999|Ajax|2018|LW|81|P
+Viktor Fischer|Denemarken|1994|Ajax|2013|LW|81|E
+Oussama Assaidi|Marokko|1988|SC Heerenveen|2012|LW|81|D
+Wamberto|Brazilië|1974|Ajax|2000|LW,ST|81|P
+Glenn Helder|Nederland|1968|Vitesse|1994|LW|80|P
+Ola John|Nederland|1992|FC Twente|2012|LW|80|D
+Kiki Musampa|Nederland|1977|Ajax|1997|LW,CM|80|
+Valeri Kazaishvili|Georgië|1993|Vitesse|2015|LW,AM|80|D
+Milot Rashica|Kosovo|1996|Vitesse|2017|LW,RW|80|P
+Bert van Marwijk|Nederland|1952|AZ|1978|LW,AM|80|E
+Jean-Paul Boëtius|Nederland|1994|Feyenoord|2013|LW|79|P
+Johan Cruijff|Nederland|1947|Ajax|1972|ST,AM,LW|98|DE
+Marco van Basten|Nederland|1964|Ajax|1987|ST|95|ZE
+Ronaldo|Brazilië|1976|PSV|1995|ST|94|PZ
+Romário|Brazilië|1966|PSV|1989|ST|94|Z
+Dennis Bergkamp|Nederland|1969|Ajax|1992|ST,AM|92|E
+Luis Suárez|Uruguay|1987|Ajax|2010|ST,RW|91|D
+Ruud van Nistelrooij|Nederland|1976|PSV|2000|ST|91|Z
+Ove Kindvall|Zweden|1943|Feyenoord|1970|ST|90|P
+Klaas-Jan Huntelaar|Nederland|1983|Ajax|2008|ST|90|Z
+Luc Nilis|België|1967|PSV|1997|ST,AM|90|K
+Patrick Kluivert|Nederland|1976|Ajax|1996|ST|89|F
+Ruud Geels|Nederland|1948|Ajax|1976|ST|89|Z
+Mateja Kežman|Servië|1979|PSV|2003|ST|89|Z
+Sébastien Haller|Ivoorkust|1994|Ajax|2022|ST|89|F
+Pierre van Hooijdonk|Nederland|1969|Feyenoord|2002|ST|88|K
+Dirk Kuijt|Nederland|1980|Feyenoord|2005|ST,RW|88|F
+Luuk de Jong|Nederland|1990|PSV|2019|ST|88|F
+Wilfried Bony|Ivoorkust|1988|Vitesse|2013|ST|88|F
+Afonso Alves|Brazilië|1981|SC Heerenveen|2007|ST|87|ZK
+Zlatan Ibrahimović|Zweden|1981|Ajax|2004|ST|87|E
+Kees Kist|Nederland|1952|AZ|1979|ST|87|K
+Ralf Edström|Zweden|1952|PSV|1975|ST|87|F
+Nikos Machlas|Griekenland|1973|Vitesse|1998|ST|87|Z
+Wim Kieft|Nederland|1962|PSV|1988|ST|86|F
+Coen Dillen|Nederland|1926|PSV|1957|ST|86|K
+Mounir El Hamdaoui|Marokko|1984|AZ|2009|ST|86|D
+Julio Cruz|Argentinië|1974|Feyenoord|1999|ST|86|F
+Graziano Pellè|Italië|1985|Feyenoord|2014|ST|86|F
+Santiago Giménez|Mexico|2001|Feyenoord|2024|ST|86|Z
+Vangelis Pavlidis|Griekenland|1998|AZ|2024|ST|86|
+Donyell Malen|Nederland|1999|PSV|2021|ST,RW|86|P
+John Bosman|Nederland|1965|Ajax|1988|ST|85|F
+Nwankwo Kanu|Nigeria|1976|Ajax|1996|ST,AM|85|E
+Shota Arveladze|Georgië|1973|Ajax|1999|ST|85|Z
+Blaise Nkufo|Zwitserland|1975|FC Twente|2009|ST|85|F
+Jan Vennegoor of Hesselink|Nederland|1978|PSV|2005|ST|85|F
+Nicolai Jørgensen|Denemarken|1991|Feyenoord|2017|ST|85|
+Cor van der Gijp|Nederland|1931|Feyenoord|1961|ST|85|Z
+Tonny van der Linden|Nederland|1932|DOS|1958|ST|85|
+Dick van Dijk|Nederland|1946|Ajax|1971|ST|84|F
+Jan Mulder|Nederland|1945|Ajax|1973|ST|84|
+Piet Kruiver|Nederland|1938|Feyenoord|1963|ST|84|F
+Peter Houtman|Nederland|1957|Feyenoord|1983|ST|84|Z
+Stefan Pettersson|Zweden|1963|Ajax|1991|ST|84|
+Arkadiusz Milik|Polen|1994|Ajax|2016|ST|84|K
+Eran Zahavi|Israël|1987|PSV|2021|ST|84|Z
+Vincent Janssen|Nederland|1994|AZ|2016|ST|84|F
+Wout Weghorst|Nederland|1992|AZ|2018|ST|84|F
+Bas Dost|Nederland|1989|SC Heerenveen|2012|ST|84|FZ
+Alfreð Finnbogason|IJsland|1989|SC Heerenveen|2014|ST|84|Z
+Troy Parrott|Ierland|2002|AZ|2025|ST|84|
+Ricardo Pepi|Verenigde Staten|2003|PSV|2025|ST|83|Z
+Henrik Larsson|Zweden|1971|Feyenoord|1995|ST,LW|83|P
+József Kiprich|Hongarije|1963|Feyenoord|1992|ST|83|
+Pétur Pétursson|IJsland|1959|Feyenoord|1980|ST|83|
+John Guidetti|Zweden|1992|Feyenoord|2012|ST|83|K
+Arnold Bruggink|Nederland|1977|PSV|2000|ST,AM|83|
+Arouna Koné|Ivoorkust|1983|PSV|2006|ST|83|P
+Frans Geurtsen|Nederland|1942|DWS|1964|ST|83|Z
+Pierre Kerkhoffs|Nederland|1936|PSV|1963|ST|83|Z
+Michael Mols|Nederland|1970|FC Utrecht|1999|ST|83|E
+Milko Đurovski|Joegoslavië|1963|FC Groningen|1991|ST|83|E
+Dick Tol|Nederland|1934|FC Volendam|1962|ST|82|K
+Mido|Egypte|1983|Ajax|2002|ST|82|F
+Kasper Dolberg|Denemarken|1997|Ajax|2017|ST|82|
+Brian Brobbey|Nederland|2002|Ajax|2023|ST|82|F
+Ray Clarke|Engeland|1952|Ajax|1979|ST|82|
+Gilles De Bilde|België|1971|PSV|1998|ST|82|
+Danko Lazović|Servië|1983|PSV|2008|ST,LW|82|
+Cyriel Dessers|Nigeria|1994|Feyenoord|2022|ST|82|
+Jozy Altidore|Verenigde Staten|1989|AZ|2013|ST|82|F
+Kurt Welzl|Oostenrijk|1954|AZ|1981|ST|82|
+Jan Jeuring|Nederland|1947|FC Twente|1973|ST|82|
+Dick Nanninga|Nederland|1949|Roda JC|1978|ST|82|F
+Lex Schoenmaker|Nederland|1947|FC Den Haag|1972|ST|82|
+Roy Makaay|Nederland|1975|Vitesse|1997|ST|82|Z
+Ole Madsen|Denemarken|1934|Sparta Rotterdam|1966|ST|82|
+Henk Schouten|Nederland|1932|Feyenoord|1959|ST,AM|82|
+Bram Appel|Nederland|1921|Fortuna '54|1957|ST|82|K
+John van Loen|Nederland|1965|FC Utrecht|1988|ST|81|F
+Hans Gillhaus|Nederland|1963|PSV|1988|ST,LW|81|P
+Flemming Povlsen|Denemarken|1966|PSV|1990|ST|81|
+Gerrie Deijkers|Nederland|1946|PSV|1976|ST,LW|81|
+Peter van Vossen|Nederland|1968|Ajax|1994|ST,LW|81|P
+Aron Jóhannsson|Verenigde Staten|1990|AZ|2014|ST|81|
+Myron Boadu|Nederland|2001|AZ|2020|ST|81|P
+Marc Janko|Oostenrijk|1983|FC Twente|2011|ST|81|F
+Johan Zuidema|Nederland|1948|FC Twente|1974|ST|81|
+Marcus Berg|Zweden|1986|FC Groningen|2008|ST|81|
+Erik Nevland|Noorwegen|1977|FC Groningen|2007|ST|81|P
+Wim Bleijenberg|Nederland|1930|Ajax|1957|ST|81|
+Rinus Michels|Nederland|1928|Ajax|1957|ST|81|F
+Danny Koevermans|Nederland|1978|PSV|2008|ST|80|
+Luc Castaignos|Nederland|1992|FC Twente|2014|ST|80|P
+Gerald Sibon|Nederland|1974|SC Heerenveen|2008|ST|80|KFp
+Angelos Charisteas|Griekenland|1980|Ajax|2006|ST|80|F
+Matthew Amoah|Ghana|1980|NAC Breda|2008|ST|80|P
+Tim Matavž|Slovenië|1989|FC Groningen|2011|ST|80|
+Björn Vleminckx|België|1985|NEC|2011|ST|80|Z
+Cees van Kooten|Nederland|1948|Go Ahead Eagles|1979|ST|80|F
+Jacob Mulenga|Zambia|1984|FC Utrecht|2013|ST|79|
+Kolbeinn Sigþórsson|IJsland|1990|Ajax|2013|ST|79|
+Reza Ghoochannejhad|Iran|1987|SC Heerenveen|2017|ST|79|P
+Yannis Anastasiou|Griekenland|1973|Roda JC|2001|ST|79|
+Dmitri Bulykin|Rusland|1979|ADO Den Haag|2011|ST|79|F
+Mimoun Mahi|Marokko|1994|FC Groningen|2018|ST,LW|78|K
+Martin Ødegaard|Noorwegen|1998|Vitesse|2019|AM,RW|84|V

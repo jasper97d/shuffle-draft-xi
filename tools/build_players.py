@@ -1,17 +1,23 @@
 #!/usr/bin/env python3
 """Bouwt data/players.json en data/eredivisie.json uit transfermarkt-datasets (CC0, github.com/dcaribou/transfermarkt-datasets).
 
-Gebruik:  python3 tools/build_players.py <map met players/clubs/appearances/game_lineups .csv.gz> [--report]
+Gebruik:  python3 tools/build_players.py <map met players/clubs/appearances/game_lineups .csv.gz> <map met NED_1_eredivisie.csv enz.> <people.csv> [--report]
+
+Wie nu waar speelt (clubs, competities, minuten, goals en assists van 2026/27) komt uit players_2627.csv per competitie van
+github.com/oladeeayo/open-matchday (vrij voor niet-commercieel gebruik). De koppeling tussen beide bronnen loopt via speler-id's uit
+github.com/withqwerty/reep (CC0), en anders via de naam. Wie in de Eredivisie bij een selectie hoort zonder te spelen (reservekeepers,
+geblesseerden) en wie er weg is, komt uit eredivisie-bootstrap.json van github.com/TopMarx/eredivisie; zet dat bestand in dezelfde map.
 
 Feitelijk uit de bron: naam, geboortedatum, nationaliteit, club, competitie, lengte, posities (uit echte opstellingen), seizoenscijfers.
 Modelschatting (geen officiele cijfers, geen toeval): rating, potentie en de tien eigenschappen.
 """
-import json, re, sys
+import json, re, sys, unicodedata
+from difflib import SequenceMatcher
 from pathlib import Path
 import numpy as np, pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = Path(sys.argv[1])
+SRC, NOW, REEP = map(Path, sys.argv[1:4])
 SNAPSHOT = pd.Timestamp('2026-07-01')
 SEASON = '2025-07-01'
 TOP_LEAGUES, MIN_TOP, MIN_REST = {'GB1', 'ES1', 'L1', 'IT1', 'FR1'}, 76, 74   # houdt de vijver herkenbaar
@@ -71,11 +77,112 @@ def positions(sub, starts):
     return out[:4], {k: v / tot for k, v in share.items()}
 
 
+FILES = {'GB1': 'ENG_1_premier-league', 'ES1': 'ESP_1_la-liga', 'L1': 'GER_1_bundesliga', 'IT1': 'ITA_1_serie-a', 'FR1': 'FRA_1_ligue-1', 'NL1': 'NED_1_eredivisie',
+         'PO1': 'POR_1_primeira-liga', 'BRA1': 'BRA_1_serie-a', 'BE1': 'BEL_1_pro-league', 'TR1': 'TUR_1_super-lig', 'SA1': 'SAU_1_pro-league', 'MLS1': 'USA_1_mls',
+         'ARG1': 'ARG_1_liga-profesional', 'MEX1': 'MEX_1_liga-mx', 'SC1': 'SCO_1_premiership'}
+SPOT = {'G': 'GK', 'CD': 'CB', 'SW': 'CB', 'D': 'CB', 'LB': 'LB', 'RB': 'RB', 'LWB': 'LWB', 'RWB': 'RWB', 'DM': 'DM', 'CM': 'CM', 'M': 'CM', 'AM': 'AM', 'LM': 'LW', 'RM': 'RW', 'LW': 'LW', 'RW': 'RW', 'LF': 'LW', 'RF': 'RW', 'F': 'ST', 'CF': 'ST'}
+
+
+TEAM = {'Internazionale': 'Inter', 'LAFC': 'Los Angeles FC', 'Lyon': 'Olympique Lyon', 'Brest': 'Stade Brest', 'Deportivo': 'Deportivo La Coruña', 'Málaga': 'Málaga CF', 'Maritimo': 'Marítimo', 'SC Paderborn 07': 'SC Paderborn',
+        'Erzurum BB': 'Erzurumspor', 'Al Diriyah': 'Al-Diriyah', 'Al Faisaly': 'Al-Faisaly', 'León': 'Club León', 'Schalke 04': 'FC Schalke 04'}
+FANTASY = {'AZ': 'AZ Alkmaar', 'Ajax': 'Ajax Amsterdam', 'FC Twente': 'FC Twente Enschede', 'Feyenoord': 'Feyenoord Rotterdam', 'N.E.C.': 'NEC Nijmegen', 'PSV': 'PSV Eindhoven', 'sc Heerenveen': 'SC Heerenveen',
+           'Telstar': 'SC Telstar', 'Excelsior': 'Excelsior Rotterdam', 'Willem II': 'Willem II Tilburg'}
+
+
+def norm(s):
+    for a, b in [('ø', 'o'), ('Ø', 'O'), ('ł', 'l'), ('Ł', 'L'), ('ı', 'i'), ('ð', 'd'), ('Þ', 'Th'), ('þ', 'th'), ('ß', 'ss'), ('æ', 'ae')]: s = s.replace(a, b)
+    return ' '.join(re.sub('[^a-z ]', ' ', unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()).split())
+
+
+def current(P, C):
+    """Elke speler die in 2026/27 speelde: nieuwste club, minuten, goals, assists, en zo mogelijk het Transfermarkt-id."""
+    parts = []
+    for code, f in FILES.items():
+        d = pd.read_csv(NOW / f'{f}.csv'); d = d[~d.team.str.contains('All-Stars')].copy(); d['code'] = code; parts.append(d)
+    d = pd.concat(parts).sort_values('date')
+    last = d.groupby('player_id').agg(name=('name', 'last'), team=('team', 'last'), code=('code', 'last'))
+    own = d.merge(last[['code']].rename(columns={'code': 'lc'}), left_on='player_id', right_index=True); own = own[own.code == own.lc]
+    cur = last.join(own.groupby('player_id')[['minutes', 'goals', 'assists']].sum())
+    st = d[(d.starter == 1) & (d.position != 'SUB')].copy(); st['p'] = st.position.str.split('-').str[0].map(SPOT)
+    cur['spots'] = pd.Series({k: g.value_counts().to_dict() for k, g in st.dropna(subset=['p']).groupby('player_id').p}); cur['gk'] = cur.spots.map(lambda x: isinstance(x, dict) and x.get('GK', 0) > 0)
+    R = pd.read_csv(REEP, usecols=['type', 'date_of_birth', 'nationality', 'height_cm', 'key_transfermarkt', 'key_espn'], dtype=str)
+    R = R[(R.type == 'player') & R.key_espn.notna()].drop_duplicates('key_espn').set_index('key_espn')
+    cur['bio'] = [R.loc[str(i)].to_dict() if str(i) in R.index else None for i in cur.index]
+    X = P[P.last_season >= 2022].copy(); X['k'] = X.name.map(norm); by = X.groupby('k').player_id.agg(list); X = X.set_index('player_id')
+    old = X.current_club_id.map(C.name)
+    tm = {}
+    for i, q in cur.iterrows():
+        t = q.bio and q.bio['key_transfermarkt']; k = norm(q['name'])
+        if isinstance(t, str) and int(t) in X.index: tm[i] = int(t); continue
+        c = [x for x in by.get(k, []) if (X.sub_position[x] == 'Goalkeeper') == q.gk or not q.spots == q.spots]
+        if len(c) > 1: c = [x for x in c if X.current_club_domestic_competition_id[x] == q.code] or c
+        if len(c) == 1 and (' ' in k or X.current_club_domestic_competition_id[c[0]] == q.code): tm[i] = c[0]
+    # Elke club krijgt de naam die hij al had: de oude club van de meeste gekoppelde spelers.
+    cur['tm'] = pd.Series(tm); cur['old'] = cur.tm.map(old)
+    names = {}
+    for (code, team), g in cur.groupby(['code', 'team']):
+        v = g.old.dropna().value_counts()
+        names[code, team] = next((n for n in v.index[:3] if SequenceMatcher(None, norm(club_name(n)), norm(team)).ratio() > .62 or set(norm(n).split()) & {w for w in norm(team).split() if len(w) > 4}), None)
+    cur['club'] = [TEAM.get(t) or (club_name(names[c, t]) if names[c, t] else t) for c, t in zip(cur.code, cur.team)]
+    if '--report' in sys.argv: print('clubnamen zonder koppeling:', sorted(t for (_, t), n in names.items() if not n and t not in TEAM))
+    # Rest: bijna dezelfde naam, en vorig seizoen al bij dezelfde club of in dezelfde competitie.
+    used = set(tm.values()); near = {}
+    for i, q in cur[cur.tm.isna()].iterrows():
+        k = norm(q['name']); pool = X[~X.index.isin(used) & (X.last_season >= 2024) & ((X.current_club_domestic_competition_id == q.code) | (old == names[q.code, q.team]))]
+        sc = sorted(((max(SequenceMatcher(None, k, y).ratio(), .9 * (set(k.split()) <= set(y.split()) or set(y.split()) <= set(k.split())) if ' ' in k and ' ' in y else 0), x) for x, y in pool.k.items()), reverse=True)
+        if sc and sc[0][0] >= .84 and (len(sc) < 2 or sc[0][0] - sc[1][0] > .04) and ((X.sub_position[sc[0][1]] == 'Goalkeeper') == q.gk or not isinstance(q.spots, dict)): near[i] = sc[0][1]; used.add(sc[0][1])
+    if '--report' in sys.argv: print('op bijna gelijke naam gekoppeld:', len(near), [(cur.name[i], X.name[x]) for i, x in near.items() if cur.code[i] == 'NL1'])
+    cur['tm'] = cur.tm.fillna(pd.Series(near, dtype=float))
+    # Eredivisie: wie hoort bij een selectie zonder minuten, en wie is alweer weg?
+    B = json.loads((NOW / 'eredivisie-bootstrap.json').read_text()); club = {t['id']: FANTASY.get(t['name'], t['name']) for t in B['teams']}
+    assert set(club.values()) == set(cur.club[cur.code == 'NL1']), set(club.values()) ^ set(cur.club[cur.code == 'NL1'])
+    nl = cur[cur.code == 'NL1']; key = {(norm(n), c) for n, c in zip(nl.name, nl.club)} | {(X.k[int(t)], c) for t, c in zip(nl.tm, nl.club) if t == t}; seen, extra, left = set(cur.tm.dropna()), {}, set()
+    for e in B['elements']:
+        k, c = norm(e['first_name'] + ' ' + e['second_name']), club[e['team']]
+        if e['status'] == 'u': left.add((k, c)); continue
+        if e['minutes'] or (k, c) in key: continue
+        m = [x for x in by.get(k, []) if x not in seen and (X.sub_position[x] == 'Goalkeeper') == (e['element_type'] == 1)]
+        if len(m) == 1: extra[9 * 10 ** 6 + e['id']] = {'name': X.name[m[0]], 'team': c, 'code': 'NL1', 'minutes': 0, 'goals': 0, 'assists': 0, 'gk': e['element_type'] == 1, 'tm': m[0], 'club': c, 'spots': None, 'bio': None}; seen.add(m[0])
+    cur['left'] = [q.code == 'NL1' and ((norm(q['name']), q.club) in left or (q.tm == q.tm and (X.k[int(q.tm)], q.club) in left)) for _, q in cur.iterrows()]
+    if '--report' in sys.argv: print('selectie zonder minuten:', len(extra), [(v['name'], v['team']) for v in extra.values()], '\nvertrokken:', cur[cur.left].name.tolist())
+    return pd.concat([cur[~cur.left], pd.DataFrame.from_dict(extra, orient='index')])
+
+
+def estimate(P, cur, raw):
+    """Eredivisiespelers zonder marktwaarde (vooral promovendi): rating uit speelminuten en clubniveau, geijkt op wie wel een marktwaarde heeft."""
+    K = P[P.n_code == 'NL1']; lvl = K.groupby('n_club').ovr.apply(lambda v: v.nlargest(14).mean())
+    A_ = np.c_[np.ones(len(K)), (K.n_minutes / 1500).clip(0, 1), K.n_club.map(lvl), (K.main == 'GK').astype(float)]
+    w = np.linalg.lstsq(A_, K.ovr.to_numpy(float), rcond=None)[0]
+    print('schatting: gemiddelde fout', round(float(np.abs(A_ @ w - K.ovr).mean()), 1))
+    out = []
+    for i, q in cur[(cur.code == 'NL1') & ~cur.tm.isin(P.player_id) & (cur.minutes >= 90)].iterrows():
+        t = raw.loc[q.tm] if q.tm in raw.index else None; bio = q.bio or {}
+        pick = lambda a, b: t[a] if t is not None and t[a] == t[a] else bio.get(b)
+        born, land, h = pick('date_of_birth', 'date_of_birth'), pick('country_of_citizenship', 'nationality'), pick('height_in_cm', 'height_cm')
+        if not isinstance(born, str) or not isinstance(land, str) or not isinstance(q.spots, dict) and t is None: continue      # niets verzinnen
+        sub = t.sub_position if t is not None and t.sub_position in SUB else None
+        sp = dict(sorted((q.spots if isinstance(q.spots, dict) else {}).items(), key=lambda x: -x[1])); n = sum(sp.values())
+        if not sub and not sp: continue
+        pos = positions(sub, {})[0] if sub else [next(iter(sp))]
+        pos += [k for k, v in sp.items() if k not in pos and v >= 4 and v / n >= .25 and (k == 'GK') == (pos[0] == 'GK')]
+        age = (SNAPSHOT - pd.Timestamp(born[:10])).days / 365.25; gk = pos[0] == 'GK'
+        o = int(np.clip(round(float(w @ [1, min(1, q.minutes / 1500), lvl.get(q.club, lvl.min()), gk])), 55, 74))
+        pot = max(o, round(o + np.interp(age - 3 * gk, [16, 18, 20, 22, 24, 26, 28], [15, 12, 8.5, 5.5, 2.5, .8, 0])))
+        name = t['name'] if t is not None else re.sub(r'(?<= )(Van|De|Der|Den|Ten|Ter)(?= )', lambda m: m[0].lower(), q['name'])
+        out.append({'player_id': q.tm if t is not None else 8000000 + i, 'name': name, 'date_of_birth': born, 'country_of_citizenship': {'Kingdom of the Netherlands': 'Netherlands', 'United Kingdom': 'England', "People's Republic of China": 'China'}.get(land, land),
+                    'height_in_cm': float(h) if h and float(h) > 155 else np.nan, 'pos': pos[:4], 'share': {k: v / n for k, v in sp.items()} if n else {}, 'main': pos[0], 'age': age, 'ovr': o, 'pot': pot, 'international_caps': 0,
+                    'zg': 0, 'za': 0, 'zy': 0, 'n_club': q.club, 'n_code': 'NL1', 'n_minutes': q.minutes, 'n_goals': q.goals, 'n_assists': q.assists})
+    print('geschat', len(out)); return pd.DataFrame(out, index=range(10 ** 7, 10 ** 7 + len(out)))
+
+
 def main():
     P = pd.read_csv(SRC / 'players.csv.gz'); C = pd.read_csv(SRC / 'clubs.csv.gz').set_index('club_id')
-    club = C.name[C.last_season == C.last_season.max()]          # alleen clubs die dit seizoen echt in de competitie spelen
-    P = P[(P.last_season >= P.last_season.max()) & P.current_club_domestic_competition_id.isin(LEAGUES) & P.market_value_in_eur.notna() & P.height_in_cm.between(155, 212)
-          & P.sub_position.isin(SUB) & P.current_club_id.isin(club.index) & P.country_of_citizenship.notna() & ~P.player_id.isin(EXCLUDE)].drop_duplicates('player_id').copy()
+    raw, cur = P.drop_duplicates('player_id').set_index('player_id'), current(P, C)
+    now = cur.dropna(subset=['tm']).sort_values('minutes', ascending=False).drop_duplicates('tm').set_index('tm')     # alleen wie dit seizoen speelde
+    P = P[P.player_id.isin(now.index) & (P.last_season >= 2024) & P.market_value_in_eur.notna() & P.sub_position.isin(SUB) & P.country_of_citizenship.notna() & P.date_of_birth.notna()
+          & ~P.player_id.isin(EXCLUDE)].drop_duplicates('player_id').copy()
+    P['height_in_cm'] = P.height_in_cm.where(P.height_in_cm.between(155, 212))
+    for c in ('club', 'code', 'minutes', 'goals', 'assists'): P['n_' + c] = P.player_id.map(now[c])
     ap = pd.read_csv(SRC / 'appearances.csv.gz', usecols=['player_id', 'date', 'competition_id', 'yellow_cards', 'goals', 'assists', 'minutes_played'])
     ap = ap[ap.player_id.isin(P.player_id) & ~ap.competition_id.isin(NATIONAL) & (ap.date >= '2024-07-01')]
     cols = ['minutes_played', 'goals', 'assists', 'yellow_cards']
@@ -99,10 +206,10 @@ def main():
         seen = n90 > 5
         sd = grp.map(rate[seen].groupby(grp[seen]).std())
         P[k] = np.where(seen, ((rate - mean) / sd).clip(-2.2, 2.6), 0)
-    hz = ((P.height_in_cm - grp.map(P.height_in_cm.groupby(grp).mean())) / 5.8).clip(-2.5, 2.5)
+    hz = ((P.height_in_cm - grp.map(P.height_in_cm.groupby(grp).mean())) / 5.8).clip(-2.5, 2.5).fillna(0)
 
     gk = P.main == 'GK'
-    val = np.log10(P.market_value_in_eur) + np.interp(P.age - np.where(gk, 3.5, 0), AGE_X, AGE_Y) + P.current_club_domestic_competition_id.map(lambda c: LEAGUES[c][1])
+    val = np.log10(P.market_value_in_eur) + np.interp(P.age - np.where(gk, 3.5, 0), AGE_X, AGE_Y) + P.current_club_domestic_competition_id.map(lambda c: LEAGUES[c][1] if c in LEAGUES else 0)
     val += np.where(gk, .16, np.where(P.main.isin(['CB', 'RB', 'LB', 'DM', 'RWB', 'LWB']), .05, 0))
     past = (np.log10(P.highest_market_value_in_eur.fillna(P.market_value_in_eur)) - np.log10(P.market_value_in_eur)).clip(0, 1.2)
     val += np.where(P.age > 29, past * .12, 0)
@@ -115,11 +222,12 @@ def main():
     growth = np.interp(P.age - np.where(gk, 3, 0), [16, 18, 20, 22, 24, 26, 28], [15, 12, 8.5, 5.5, 2.5, .8, 0])
     P['pot'] = np.maximum(P.ovr, np.minimum(95, np.round(P.ovr + growth * np.interp(P.ovr, [60, 90], [1.05, .55])))).astype(int)
 
+    P = pd.concat([P, estimate(P, cur, raw)]); hz = hz.reindex(P.index).fillna(0)
     # Fysieke kenmerken volgen leeftijd en lengte; het verschil met de rating wordt vooral in de vaardigheden verwerkt.
     give = np.array([.3, 1, 1, 1, 1, .5, 1, 1, 1, 1])
     rows, nl = [], []
     for (_, r), h in zip(P.iterrows(), hz):
-        lg = r.current_club_domestic_competition_id
+        lg = r.n_code
         skip = r.ovr < (MIN_NL if lg == 'NL1' else MIN_TOP if lg in TOP_LEAGUES else MIN_REST)
         if skip and lg != 'NL1': continue
         # Profiel is een mix van de posities waarop iemand echt speelt; de hoofdpositie weegt minstens 55%.
@@ -142,18 +250,21 @@ def main():
             x = np.clip(x, 8, 97); gap = r.ovr - w @ x
             x += gap * give * 1.1 if r.main == 'GK' else gap * np.append(give[:9], 0) * 1.1
         x = np.clip(np.round(x), 8, 97).astype(int)
-        code = r.current_club_domestic_competition_id; rec = {
+        rec = {
             'id': int(r.player_id), 'n': r['name'].strip(), 'b': str(r.date_of_birth)[:10], 'nat': NAT.get(r.country_of_citizenship, r.country_of_citizenship),
-            'club': club_name(club[r.current_club_id]), 'lg': LEAGUES[code][0], 'h': int(r.height_in_cm), 'p': r.pos, 'o': int(r.ovr), 'pot': int(r.pot), 's': x.tolist()}
-        if known[r.name]: rec['f'] = [int(r.m1), int(r.g1), int(r.a1)]
+            'club': r.n_club, 'lg': LEAGUES[lg][0], 'h': int(r.height_in_cm) if r.height_in_cm == r.height_in_cm else None, 'p': r.pos, 'o': int(r.ovr), 'pot': int(r.pot), 's': x.tolist(),
+            'f': [int(r.n_minutes), int(r.n_goals), int(r.n_assists)]}
         if not skip: rows.append(rec)
-        # Eredivisie-vijver: volledige selecties zonder ondergrens, behalve wie niet speelde en ook geen bekende kracht is.
-        if lg == 'NL1' and (r.ovr >= 68 or r.m1 > 0): nl.append(rec)
+        # Eredivisie-vijver: volledige selecties, zonder ondergrens.
+        if lg == 'NL1': nl.append(rec)
     (ROOT / 'data').mkdir(exist_ok=True)
     for name, part in (('players', rows), ('eredivisie', nl)):
         part.sort(key=lambda q: (-q['o'], q['id']))
+        # Wie uit de vijver verdwijnt, blijft met x=1 in het bestand: niet meer te trekken, maar lopende spellen kunnen hem nog vinden.
+        f = ROOT / f'data/{name}.json'; ids = {q['id'] for q in part}
+        gone = [{**q, 'x': 1} for q in (json.loads(f.read_text()) if f.exists() else []) if q['id'] not in ids]
+        print(name, len(part), 'verdwenen', len(gone), [(q['n'], q['o']) for q in gone if 'x' in q][:40]); part = part + gone
         (ROOT / f'data/{name}.json').write_text('[\n' + ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in part) + '\n]\n')
-    print(len(rows), 'spelers,', len(nl), 'Eredivisie')
     if '--report' in sys.argv:
         D = pd.DataFrame(rows); D['m'] = D.p.str[0]
         print(D.lg.value_counts().to_string()); print(D.m.value_counts().to_dict()); print(pd.Series([y for q in D.p for y in q]).value_counts().to_dict())

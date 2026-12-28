@@ -4,6 +4,7 @@ import { squadOf, owners, roundDone, setOf, roundOf } from '../core/draft.js';
 import { missing, mayPick, fills, freePicks, lineCounts, REQUIRED } from '../core/squad.js';
 import { bestFor } from '../core/lineup.js';
 import { PERSONAS } from '../core/ai.js';
+import { ERAS } from '../core/players.js';
 
 const MIN = { GK: 2, DEF: 5, MID: 4, ATT: 3 };
 const SORT = { ovr: ['Rating', (a, b) => b.ovr - a.ovr], gain: ['Winst voor mijn elf', null], pot: ['Potentie', (a, b) => b.pot - a.pot], age: ['Jongste eerst', (a, b) => a.age - b.age], vers: ['Meeste posities', (a, b) => b.pos.length - a.pos.length || b.ovr - a.ovr] };
@@ -49,7 +50,7 @@ export function draftView(st, db, ui) {
     <div class="cols"><section class="deck"><div class="tools">
         <div class="filters" role="group" aria-label="Filter op positie">${[['all', 'Alle'], ['need', 'Vult een gat'], ['GK', 'Keepers'], ['DEF', 'Verdediging'], ['MID', 'Middenveld'], ['ATT', 'Aanval']].map(([k, n]) => `<button id="flt-${k}" data-act="filter" data-k="${k}" aria-pressed="${f === k}">${n}</button>`).join('')}
         <select id="posfilter" aria-label="Precieze positie"><option value="all">Positie</option>${['RB', 'LB', 'CB', 'RWB', 'LWB', 'DM', 'CM', 'AM', 'RW', 'LW', 'ST'].map(x => `<option ${f === x ? 'selected' : ''}>${x}</option>`).join('')}</select></div>
-        <div class="right"><label class="sort">Sorteer <select id="sort">${Object.entries(SORT).filter(([k]) => k !== 'pot' || db.era !== 'altijd').map(([k, [n]]) => `<option value="${k}" ${ui.sort === k ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+        <div class="right"><label class="sort">Sorteer <select id="sort">${Object.entries(SORT).filter(([k]) => k !== 'pot' || !ERAS[db.era].old).map(([k, [n]]) => `<option value="${k}" ${ui.sort === k ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
         <label class="chk"><input type="checkbox" id="hidetaken" ${ui.hideTaken ? 'checked' : ''}> Verberg gekozen</label></div></div>
       <div class="cards ${ui.deal ? 'deal' : ''}">${list.map((p, i) => {
         const o = own.get(p.id), taken = o !== undefined, blocked = !taken && !mayPick(mine, p, st.rounds);
@@ -81,8 +82,8 @@ function pickBar(p, mine, ui, need) {
 export const menu = () => `<nav class="menu"><button class="link" data-act="code" id="m-code">Spelcode</button><button class="link" data-act="help" id="m-help">Uitleg</button><button class="link" data-act="home" id="m-home">Menu</button></nav>`;
 
 export function compareDialog(ids, st, db, ui) {
-  const ps = ids.map(db.get), mine = squadOf(st, db, 0), rows = [['Rating', p => p.ovr], ['Potentie', p => p.pot], ['Leeftijd', p => p.age, -1], ['Lengte (cm)', p => p.height], ['Winst basiself', p => +gainOf(mine, p, ui.formation).toFixed(1)], ['Goals 25/26', p => p.season?.[1] ?? 'onbekend'], ['Assists 25/26', p => p.season?.[2] ?? 'onbekend'], ].filter(([, f]) => !ps[0].peak || ps.some(p => f(p) !== null && f(p) !== 'onbekend')).filter(([n]) => !ps[0].peak || n !== 'Potentie').map(r => (ps[0].peak && r[0] === 'Leeftijd' ? ['Leeftijd in topjaar', r[1], -1] : r)).concat(ps[0].peak ? [['Topjaar', p => p.peak, NaN]] : [], ATTRS.filter(k => k !== 'gk' || ps.some(p => p.pos[0] === 'GK')).map(k => [ATTR_NAMES[k], p => p.at[k]]));
-  dialog(`<h2>Vergelijken</h2><div class="scroll"><table class="cmpt"><thead><tr><th></th>${ps.map(p => `<th>${esc(p.name)}<br>${p.pos.map((x, i) => badge(x, i ? 'sec' : '')).join('')}</th>`).join('')}</tr></thead><tbody>${rows.map(([n, f, d = 1]) => { const v = ps.map(f), best = d * Math.max(...v.map(x => d * x)); return `<tr><th>${n}</th>${v.map(x => `<td class="${ps.length > 1 && x === best ? 'best' : ''}">${String(x).replace('.', ',')}</td>`).join('')}</tr>`; }).join('')}</tbody></table></div><button class="link" data-act="clearcompare">Vergelijking wissen</button>`);
+  const ps = ids.map(db.get), mine = squadOf(st, db, 0), rows = [['Rating', p => p.ovr], ['Potentie', p => p.pot], ['Leeftijd', p => p.age, -1], ['Lengte (cm)', p => p.height ?? 'onbekend'], ['Winst basiself', p => +gainOf(mine, p, ui.formation).toFixed(1)], ['Goals 26/27', p => p.season?.[1] ?? 'onbekend'], ['Assists 26/27', p => p.season?.[2] ?? 'onbekend'], ].filter(([, f]) => !ps[0].peak || ps.some(p => f(p) !== null && f(p) !== 'onbekend')).filter(([n]) => !ps[0].peak || n !== 'Potentie').map(r => (ps[0].peak && r[0] === 'Leeftijd' ? ['Leeftijd in topjaar', r[1], -1] : r)).concat(ps[0].peak ? [['Topjaar', p => p.peak, NaN]] : [], ATTRS.filter(k => k !== 'gk' || ps.some(p => p.pos[0] === 'GK')).map(k => [ATTR_NAMES[k], p => p.at[k]]));
+  dialog(`<h2>Vergelijken</h2><div class="scroll"><table class="cmpt"><thead><tr><th></th>${ps.map(p => `<th>${esc(p.name)}<br>${p.pos.map((x, i) => badge(x, i ? 'sec' : '')).join('')}</th>`).join('')}</tr></thead><tbody>${rows.map(([n, f, d = 1]) => { const v = ps.map(f), best = d * Math.max(...v.filter(x => typeof x === 'number').map(x => d * x)); return `<tr><th>${n}</th>${v.map(x => `<td class="${ps.length > 1 && x === best ? 'best' : ''}">${String(x).replace('.', ',')}</td>`).join('')}</tr>`; }).join('')}</tbody></table></div><button class="link" data-act="clearcompare">Vergelijking wissen</button>`);
 }
 export function rivalDialog(m, st, db, ui) {
   const mg = st.managers[m], P = mg.human ? null : PERSONAS[mg.persona], sq = squadOf(st, db, m), avg = sq.length ? sq.reduce((s, p) => s + p.ovr, 0) / sq.length : 0;

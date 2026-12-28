@@ -46,21 +46,27 @@ stand en dezelfde keuzes geven altijd hetzelfde vervolg. Dat is ook de basis voo
 - Een AI laat altijd minstens een kandidaat staan voor elk gat dat de speler nog heeft, in elke set die de speler nog krijgt.
 - Zijn er evenveel gaten als resterende keuzes, dan mag alleen nog een gat worden gevuld. AI's plannen hun gaten vooruit met `canFinish()`.
 
-## Drie vijvers
+## Vier vijvers
 
-`data/players.json` (spelers van nu), `data/eredivisie.json` (alle 18 clubs) en `data/legends.json` (all time). `settings.era` in de spelstand bepaalt welke hoort bij het spel.
-De legendes staan leesbaar in `tools/legends.txt`: pas daar een rating, topjaar of speler aan en draai `node tools/build_legends.mjs`.
-Keuze en ratings zijn eigen oordeel. Geboortejaren, landen en (vanaf 2013) clubs zijn vergeleken met WK-selecties en Transfermarkt.
-De Eredivisie heeft dezelfde bron en ratings als de spelers van nu, maar zonder ondergrens; alleen wie niet speelde en onder de 68 zit, valt af.
-Er zijn te weinig linksbacks voor 18 sets. De generator houdt daarom verdedigers en middenvelders apart die daar ook echt speelden.
-Tests per vijver: `ERA=altijd npm test` en `ERA=eredivisie npm test`.
+| `settings.era` | Bestand | Inhoud |
+| --- | --- | --- |
+| `nu` | `data/players.json` | Wereld van nu, seizoen 2026/27 |
+| `altijd` | `data/legends.json` | Wereld all-time |
+| `eredivisie` | `data/eredivisie.json` | Volledige selecties van de 18 clubs, seizoen 2026/27 |
+| `eretijd` | `data/legends_eredivisie.json` | Eredivisie all-time, vanaf 1956 |
+
+De legendes staan leesbaar in `tools/legends.txt` en `tools/legends_eredivisie.txt`: pas daar een rating, topjaar of speler aan en draai `node tools/build_legends.mjs`.
+Keuze, topjaar en ratings zijn eigen oordeel. Geboortejaren zijn vergeleken met Transfermarkt, WK-selecties en [reep](https://github.com/withqwerty/reep); clubs alleen voor topjaren vanaf 2013.
+In de Eredivisie-lijst telt het beste jaar bij een Eredivisieclub, niet de beste jaren van de loopbaan.
+De Eredivisie van nu heeft dezelfde ratings als de wereld van nu, maar zonder ondergrens. Er zijn daar te weinig linksbacks voor 18 sets; de generator houdt spelers apart die daar ook echt speelden.
+Tests per vijver: `npm test`, en met `ERA=altijd`, `ERA=eredivisie` of `ERA=eretijd` ervoor.
 
 ## Database
 
-Bron: [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) (CC0), stand 6 juli 2026, clubs van seizoen 2025/26.
-
-- Feitelijk: naam, geboortedatum, nationaliteit, club, competitie, lengte, posities (nevenpositie = minstens 12% van de basisplaatsen) en seizoenscijfers.
-- Schatting: rating, potentie en eigenschappen. Berekend uit marktwaarde met correctie voor leeftijd, positie en competitie, plus speeltijd, goals, assists, kaarten en lengte. Geen toeval en geen cijfers uit andere games.
-- Competities buiten Europa hebben geen wedstrijdcijfers in de bron; die profielen steunen op marktwaarde, leeftijd, lengte en positie.
-- Bijwerken: download de vier csv.gz-bestanden, pas zo nodig `LEAGUES` aan en draai `python3 tools/build_players.py <map>`.
+- Basis: [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) (CC0), stand juli 2026: naam, geboortedatum, nationaliteit, lengte, posities en marktwaarde.
+- Clubs, speeltijd, goals en assists van 2026/27: [open-matchday](https://github.com/oladeeayo/open-matchday), stand 20 december 2026. Vrij voor informatief en niet-commercieel gebruik.
+- Reservekeepers, geblesseerden en vertrokken spelers in de Eredivisie: [TopMarx/eredivisie](https://github.com/TopMarx/eredivisie). Koppeling van spelers: reep (CC0).
+- Schatting: rating, potentie en eigenschappen. Berekend uit marktwaarde met correctie voor leeftijd, positie en competitie, plus speeltijd, goals, assists, kaarten en lengte. Geen toeval en geen cijfers uit andere games. Eredivisiespelers zonder marktwaarde krijgen een schatting uit speeltijd en clubniveau (gemiddelde fout 3,5 punt).
+- Wie in de wereld van nu dit seizoen nog niet speelde in een gevolgde competitie, doet niet mee. Zulke spelers staan met `"x":1` in het bestand, zodat een spel dat al liep blijft werken.
+- Bijwerken: `python3 tools/build_players.py <map transfermarkt> <map open-matchday> <people.csv> --report`; `eredivisie-bootstrap.json` hoort in de tweede map.
 - De CC0-verklaring komt van de samensteller, niet van Transfermarkt. Laat rechten op data en spelersnamen toetsen voor een publieke of commerciele uitgave.
