@@ -1,0 +1,806 @@
+# naam|land|geboortejaar|club in topjaar|topjaar|posities|rating|stijl
+# stijl: hoofdletter = sterker, kleine letter = zwakker. P snelheid, K schot, V passing, D dribbel, T verdedigen, F fysiek, E techniek, I inzicht, Z afwerken
+Lev Jasjin|Sovjet-Unie|1929|Dinamo Moskou|1963|GK|96|I
+Gianluigi Buffon|Italië|1978|Juventus|2006|GK|95|
+Manuel Neuer|Duitsland|1986|Bayern München|2014|GK|95|VE
+Peter Schmeichel|Denemarken|1963|Manchester United|1999|GK|94|F
+Iker Casillas|Spanje|1981|Real Madrid|2010|GK|94|f
+Dino Zoff|Italië|1942|Juventus|1982|GK|94|I
+Gordon Banks|Engeland|1937|Stoke City|1970|GK|94|
+Oliver Kahn|Duitsland|1969|Bayern München|2001|GK|94|F
+Edwin van der Sar|Nederland|1970|Manchester United|2008|GK|92|VI
+Petr Čech|Tsjechië|1982|Chelsea|2005|GK|92|F
+Sepp Maier|Duitsland|1944|Bayern München|1974|GK|92|
+Thibaut Courtois|België|1992|Real Madrid|2022|GK|92|F
+Ricardo Zamora|Spanje|1901|Real Madrid|1934|GK|92|
+Jan Oblak|Slovenië|1993|Atlético Madrid|2018|GK|91|
+Alisson|Brazilië|1992|Liverpool|2019|GK|91|V
+Walter Zenga|Italië|1960|Inter|1990|GK|91|
+Peter Shilton|Engeland|1949|Nottingham Forest|1980|GK|91|I
+Ubaldo Fillol|Argentinië|1950|River Plate|1978|GK|91|
+Júlio César|Brazilië|1979|Inter|2010|GK|90|
+Ray Clemence|Engeland|1948|Liverpool|1979|GK|90|
+Pat Jennings|Noord-Ierland|1945|Tottenham Hotspur|1973|GK|90|F
+Neville Southall|Wales|1958|Everton|1987|GK|90|
+Michel Preud'homme|België|1959|KV Mechelen|1989|GK|90|
+Rinat Dasajev|Sovjet-Unie|1957|Spartak Moskou|1987|GK|90|
+José Luis Chilavert|Paraguay|1965|Vélez Sarsfield|1995|GK|90|VKF
+Amadeo Carrizo|Argentinië|1926|River Plate|1957|GK|90|V
+Marc-André ter Stegen|Duitsland|1992|Barcelona|2019|GK|89|VE
+David de Gea|Spanje|1990|Manchester United|2018|GK|89|v
+Dida|Brazilië|1973|AC Milan|2005|GK|89|F
+Jean-Marie Pfaff|België|1953|Bayern München|1986|GK|89|
+Ladislao Mazurkiewicz|Uruguay|1945|Peñarol|1970|GK|89|
+Gyula Grosics|Hongarije|1926|Honvéd|1954|GK|89|
+František Plánička|Tsjecho-Slowakije|1904|Slavia Praag|1934|GK|89|
+Toni Schumacher|Duitsland|1954|1. FC Köln|1982|GK|89|F
+Keylor Navas|Costa Rica|1986|Real Madrid|2016|GK|88|
+David Seaman|Engeland|1963|Arsenal|1998|GK|88|
+Hans van Breukelen|Nederland|1956|PSV|1988|GK|88|
+Santiago Cañizares|Spanje|1969|Valencia|2001|GK|88|
+Andoni Zubizarreta|Spanje|1961|Barcelona|1992|GK|88|
+Fabien Barthez|Frankrijk|1971|AS Monaco|1998|GK|88|V
+Gianluca Pagliuca|Italië|1966|Sampdoria|1991|GK|88|
+Angelo Peruzzi|Italië|1970|Juventus|1997|GK|88|F
+Francesco Toldo|Italië|1971|Fiorentina|2000|GK|88|F
+Thomas N'Kono|Kameroen|1956|Espanyol|1984|GK|88|
+Vítor Baía|Portugal|1969|FC Porto|2004|GK|88|
+Hugo Lloris|Frankrijk|1986|Tottenham Hotspur|2018|GK|87|
+Cláudio Taffarel|Brazilië|1966|Atlético Mineiro|1997|GK|87|
+Víctor Valdés|Spanje|1982|Barcelona|2011|GK|87|V
+Jens Lehmann|Duitsland|1969|Arsenal|2006|GK|87|
+Samir Handanović|Slovenië|1984|Inter|2018|GK|87|
+Rogério Ceni|Brazilië|1973|São Paulo|2005|GK|87|VK
+Bernard Lama|Frankrijk|1963|Paris Saint-Germain|1994|GK|86|
+Andreas Köpke|Duitsland|1962|Eintracht Frankfurt|1996|GK|86|
+Thomas Ravelli|Zweden|1959|IFK Göteborg|1994|GK|86|
+Pepe Reina|Spanje|1982|Liverpool|2009|GK|85|V
+Maarten Stekelenburg|Nederland|1982|Ajax|2010|GK|85|
+Claudio Bravo|Chili|1983|Barcelona|2016|GK|85|V
+Kasper Schmeichel|Denemarken|1986|Leicester City|2016|GK|84|
+Joe Hart|Engeland|1987|Manchester City|2012|GK|84|v
+Tim Howard|Verenigde Staten|1979|Everton|2014|GK|84|
+Sergio Goycochea|Argentinië|1963|Millonarios|1990|GK|84|
+Ed de Goey|Nederland|1966|Feyenoord|1993|GK|83|
+Mark Schwarzer|Australië|1972|Fulham|2010|GK|82|
+Jasper Cillessen|Nederland|1989|Ajax|2014|GK|82|V
+Essam El-Hadary|Egypte|1973|Al-Ahly|2006|GK|82|
+Cafu|Brazilië|1970|AS Roma|2001|RB,RWB|95|PF
+Carlos Alberto|Brazilië|1944|Santos|1970|RB|94|VK
+Philipp Lahm|Duitsland|1983|Bayern München|2013|RB,LB,DM|94|IVf
+Djalma Santos|Brazilië|1929|Palmeiras|1962|RB|93|F
+Javier Zanetti|Argentinië|1973|Inter|2010|RB,LB,CM|93|FD
+Lilian Thuram|Frankrijk|1972|Parma|1998|RB,CB|93|TF
+Dani Alves|Brazilië|1983|Barcelona|2011|RB,RWB|92|VEt
+Giuseppe Bergomi|Italië|1963|Inter|1989|RB,CB|91|T
+Achraf Hakimi|Marokko|1998|Paris Saint-Germain|2025|RB,RWB|91|PDt
+Claudio Gentile|Italië|1953|Juventus|1982|RB,CB|90|TTd
+Berti Vogts|Duitsland|1946|Borussia Mönchengladbach|1974|RB|90|TTv
+Maicon|Brazilië|1981|Inter|2010|RB|90|FP
+Gianluca Zambrotta|Italië|1977|Juventus|2006|RB,LB|90|P
+Manfred Kaltz|Duitsland|1953|Hamburger SV|1980|RB|89|VV
+Trent Alexander-Arnold|Engeland|1998|Liverpool|2020|RB|89|VVt
+Dani Carvajal|Spanje|1992|Real Madrid|2024|RB|89|
+Manuel Amoros|Frankrijk|1962|AS Monaco|1986|RB,LB|88|P
+Wim Suurbier|Nederland|1945|Ajax|1972|RB|88|PF
+Eric Gerets|België|1954|PSV|1988|RB|88|F
+Jorginho|Brazilië|1964|Bayern München|1994|RB|88|V
+Leandro|Brazilië|1959|Flamengo|1982|RB|88|E
+Danny McGrain|Schotland|1950|Celtic|1977|RB|88|
+Gary Neville|Engeland|1975|Manchester United|1999|RB|87|Tp
+Phil Neal|Engeland|1951|Liverpool|1981|RB|87|I
+Mauro Tassotti|Italië|1960|AC Milan|1989|RB|87|T
+Nelinho|Brazilië|1950|Cruzeiro|1978|RB|87|VKt
+Kyle Walker|Engeland|1990|Manchester City|2019|RB|87|PP
+Michel Salgado|Spanje|1975|Real Madrid|2002|RB|86|F
+Christian Panucci|Italië|1973|AS Roma|2004|RB,LB,CB|86|
+Willy Sagnol|Frankrijk|1977|Bayern München|2006|RB|86|V
+César Azpilicueta|Spanje|1989|Chelsea|2015|RB,LB,CB|86|T
+Branislav Ivanović|Servië|1984|Chelsea|2014|RB,CB|86|Fp
+Albert Ferrer|Spanje|1970|Barcelona|1994|RB|86|P
+Łukasz Piszczek|Polen|1985|Borussia Dortmund|2013|RB|86|
+Darijo Srna|Kroatië|1982|Sjachtar Donetsk|2009|RB,RWB|86|V
+Lauren|Kameroen|1977|Arsenal|2004|RB|86|F
+Pablo Zabaleta|Argentinië|1985|Manchester City|2014|RB|85|F
+Stefan Reuter|Duitsland|1966|Borussia Dortmund|1997|RB,DM|85|P
+Markus Babbel|Duitsland|1972|Bayern München|2000|RB,CB|85|F
+João Pinto|Portugal|1961|FC Porto|1987|RB|85|
+Juanfran|Spanje|1985|Atlético Madrid|2014|RB|85|
+Bacary Sagna|Frankrijk|1983|Arsenal|2008|RB|84|
+Viv Anderson|Engeland|1956|Nottingham Forest|1979|RB|84|
+Lee Dixon|Engeland|1964|Arsenal|1998|RB|84|
+Massimo Oddo|Italië|1976|Lazio|2006|RB|84|V
+Paulo Ferreira|Portugal|1979|FC Porto|2004|RB|84|
+Chendo|Spanje|1961|Real Madrid|1988|RB|84|T
+Antonio Valencia|Ecuador|1985|Manchester United|2017|RB,RW|84|PF
+Michael Reiziger|Nederland|1973|Ajax|1995|RB,CB|84|P
+Denzel Dumfries|Nederland|1996|Inter|2024|RWB,RB|84|PF
+José Bosingwa|Portugal|1982|FC Porto|2008|RB|83|P
+Juliano Belletti|Brazilië|1976|Barcelona|2006|RB|83|
+Séamus Coleman|Ierland|1988|Everton|2014|RB|83|
+Fernando Ricksen|Nederland|1976|Rangers|2005|RB,CM|82|F
+Gregory van der Wiel|Nederland|1988|Ajax|2010|RB|82|P
+Thomas Meunier|België|1991|Paris Saint-Germain|2018|RB,RWB|82|F
+Emmanuel Eboué|Ivoorkust|1983|Arsenal|2008|RB,RW|81|P
+Paolo Maldini|Italië|1968|AC Milan|1994|LB,CB|96|TI
+Roberto Carlos|Brazilië|1973|Real Madrid|2002|LB,LWB|94|PKt
+Giacinto Facchetti|Italië|1942|Inter|1965|LB|94|FP
+Nílton Santos|Brazilië|1925|Botafogo|1958|LB|94|E
+Paul Breitner|Duitsland|1951|Bayern München|1974|LB,CM|93|VK
+Andreas Brehme|Duitsland|1960|Inter|1990|LB,RB|92|VV
+Ruud Krol|Nederland|1949|Ajax|1977|LB,CB|92|VI
+Marcelo|Brazilië|1988|Real Madrid|2017|LB|91|DEEt
+Antonio Cabrini|Italië|1957|Juventus|1982|LB|91|
+Ashley Cole|Engeland|1980|Chelsea|2008|LB|90|TP
+Júnior|Brazilië|1954|Flamengo|1982|LB,CM|90|EV
+Karl-Heinz Schnellinger|Duitsland|1939|AC Milan|1966|LB,CB|90|T
+Nuno Mendes|Portugal|2002|Paris Saint-Germain|2025|LB,LWB|90|PP
+Bixente Lizarazu|Frankrijk|1969|Bayern München|2001|LB|89|P
+David Alaba|Oostenrijk|1992|Bayern München|2013|LB,CB|88|V
+Jordi Alba|Spanje|1989|Barcelona|2015|LB|88|Pf
+Andrew Robertson|Schotland|1994|Liverpool|2019|LB|88|V
+Silvio Marzolini|Argentinië|1940|Boca Juniors|1966|LB|88|
+Hans-Peter Briegel|Duitsland|1955|Hellas Verona|1985|LB,CB,DM|88|FFe
+Maxime Bossis|Frankrijk|1955|FC Nantes|1982|LB,CB|88|
+Patrice Evra|Frankrijk|1981|Manchester United|2009|LB|87|P
+Denis Irwin|Ierland|1965|Manchester United|1994|LB,RB|87|
+Stuart Pearce|Engeland|1962|Nottingham Forest|1991|LB|87|FK
+Ray Wilson|Engeland|1934|Everton|1966|LB|87|
+Tommy Gemmell|Schotland|1943|Celtic|1967|LB|87|K
+Filipe Luís|Brazilië|1985|Atlético Madrid|2014|LB|87|
+José Antonio Camacho|Spanje|1955|Real Madrid|1984|LB|87|T
+Rafael Gordillo|Spanje|1957|Real Madrid|1986|LB,LW|87|P
+Theo Hernández|Frankrijk|1997|AC Milan|2022|LB,LWB|87|PPt
+Alphonso Davies|Canada|2000|Bayern München|2020|LB|87|PPt
+Kenny Sansom|Engeland|1958|Arsenal|1987|LB|86|
+Éric Abidal|Frankrijk|1979|Barcelona|2011|LB,CB|86|P
+Terry Cooper|Engeland|1944|Leeds United|1970|LB|85|
+Branco|Brazilië|1964|Genoa|1991|LB|85|K
+Juan Pablo Sorín|Argentinië|1976|Villarreal|2006|LB,LWB|85|F
+Giovanni van Bronckhorst|Nederland|1975|Barcelona|2006|LB,CM|85|VK
+Sergi Barjuán|Spanje|1971|Barcelona|1997|LB|85|P
+Christian Ziege|Duitsland|1972|Bayern München|1996|LB,LWB|85|V
+Leighton Baines|Engeland|1984|Everton|2013|LB|85|V
+Gabriel Heinze|Argentinië|1978|Manchester United|2005|LB,CB|84|F
+Daley Blind|Nederland|1990|Ajax|2019|LB,CB,DM|84|VIp
+Joan Capdevila|Spanje|1978|Villarreal|2008|LB|84|
+Fabio Grosso|Italië|1977|Palermo|2006|LB|84|
+John Arne Riise|Noorwegen|1980|Liverpool|2006|LB|84|KF
+Aleksandar Kolarov|Servië|1985|AS Roma|2018|LB|84|K
+Arthur Numan|Nederland|1969|Rangers|1999|LB|83|
+Sylvinho|Brazilië|1974|Celta de Vigo|2003|LB|83|
+Fábio Coentrão|Portugal|1988|Benfica|2011|LB,LW|83|P
+Gaël Clichy|Frankrijk|1985|Arsenal|2008|LB|83|P
+Nigel Winterburn|Engeland|1963|Arsenal|1998|LB|83|
+Winston Bogarde|Nederland|1970|Ajax|1995|LB,CB|82|F
+Gianluca Pessotto|Italië|1970|Juventus|1998|LB,RB|82|
+Maxwell|Brazilië|1981|Barcelona|2010|LB|82|
+Răzvan Raț|Roemenië|1981|Sjachtar Donetsk|2009|LB|82|
+Celestine Babayaro|Nigeria|1978|Chelsea|1999|LB|82|P
+Taye Taiwo|Nigeria|1985|Olympique Marseille|2010|LB|81|K
+Franz Beckenbauer|Duitsland|1945|Bayern München|1974|CB,DM|97|VEID
+Franco Baresi|Italië|1960|AC Milan|1989|CB|95|IVf
+Alessandro Nesta|Italië|1976|AC Milan|2003|CB|94|E
+Fabio Cannavaro|Italië|1973|Juventus|2006|CB|94|T
+Bobby Moore|Engeland|1941|West Ham United|1966|CB|94|IVp
+Daniel Passarella|Argentinië|1953|River Plate|1978|CB|93|K
+Gaetano Scirea|Italië|1953|Juventus|1982|CB|93|IE
+Sergio Ramos|Spanje|1986|Real Madrid|2017|CB,RB|93|FV
+Virgil van Dijk|Nederland|1991|Liverpool|2019|CB|93|FFV
+Elías Figueroa|Chili|1946|Internacional|1975|CB|92|
+Ronald Koeman|Nederland|1963|Barcelona|1992|CB,DM|92|VVKKp
+Matthias Sammer|Duitsland|1967|Borussia Dortmund|1996|CB,DM|92|DV
+Carles Puyol|Spanje|1978|Barcelona|2009|CB,RB|92|Fe
+Marcel Desailly|Frankrijk|1968|AC Milan|1994|CB,DM|92|FF
+Rio Ferdinand|Engeland|1978|Manchester United|2008|CB|91|P
+John Terry|Engeland|1980|Chelsea|2005|CB|91|Fp
+Nemanja Vidić|Servië|1981|Manchester United|2009|CB|91|Fv
+Jaap Stam|Nederland|1972|Manchester United|1999|CB|91|FF
+Fernando Hierro|Spanje|1968|Real Madrid|1998|CB,DM|91|VK
+Giorgio Chiellini|Italië|1984|Juventus|2013|CB|91|Te
+Thiago Silva|Brazilië|1984|Paris Saint-Germain|2013|CB|91|I
+Domingos da Guia|Brazilië|1912|Flamengo|1938|CB|91|E
+Gerard Piqué|Spanje|1987|Barcelona|2011|CB|90|Vp
+Laurent Blanc|Frankrijk|1965|Olympique Marseille|1998|CB|90|VEp
+Jürgen Kohler|Duitsland|1965|Juventus|1992|CB|90|Tv
+Lúcio|Brazilië|1978|Inter|2010|CB|90|PF
+José Nasazzi|Uruguay|1901|Nacional|1930|CB,RB|90|
+José Santamaría|Uruguay|1929|Real Madrid|1958|CB|90|
+Diego Godín|Uruguay|1986|Atlético Madrid|2014|CB|90|F
+Alan Hansen|Schotland|1955|Liverpool|1984|CB|90|VE
+Billy Wright|Engeland|1924|Wolverhampton Wanderers|1954|CB,DM|90|
+Karlheinz Förster|Duitsland|1958|VfB Stuttgart|1984|CB|89|T
+Leonardo Bonucci|Italië|1987|Juventus|2016|CB|89|Vp
+Roberto Ayala|Argentinië|1973|Valencia|2001|CB|89|
+Walter Samuel|Argentinië|1978|Inter|2010|CB|89|Fv
+Vincent Kompany|België|1986|Manchester City|2012|CB|89|F
+Frank de Boer|Nederland|1970|Ajax|1998|CB,LB|89|VV
+Tony Adams|Engeland|1966|Arsenal|1998|CB|89|Fp
+Ricardo Carvalho|Portugal|1978|Chelsea|2005|CB|89|f
+Pepe|Portugal|1983|Real Madrid|2012|CB|89|PF
+Mats Hummels|Duitsland|1988|Borussia Dortmund|2013|CB|89|Vp
+Jérôme Boateng|Duitsland|1988|Bayern München|2014|CB,RB|89|V
+Marius Trésor|Frankrijk|1950|Girondins de Bordeaux|1982|CB|89|P
+Marquinhos|Brazilië|1994|Paris Saint-Germain|2021|CB,DM|89|
+Andrea Barzagli|Italië|1981|Juventus|2013|CB|88|
+Aldair|Brazilië|1965|AS Roma|1994|CB|88|
+Luís Pereira|Brazilië|1949|Palmeiras|1974|CB|88|
+Bellini|Brazilië|1930|Vasco da Gama|1958|CB|88|F
+Oscar Ruggeri|Argentinië|1962|River Plate|1986|CB|88|F
+Roberto Perfumo|Argentinië|1942|Racing Club|1967|CB|88|
+Rafael Márquez|Mexico|1979|Barcelona|2006|CB,DM|88|VV
+Velibor Vasović|Joegoslavië|1939|Ajax|1971|CB,DM|88|
+Sol Campbell|Engeland|1974|Arsenal|2004|CB|88|F
+Paul McGrath|Ierland|1959|Aston Villa|1993|CB,DM|88|
+Rúben Dias|Portugal|1997|Manchester City|2021|CB|88|
+Morten Olsen|Denemarken|1949|Anderlecht|1983|CB|88|V
+Raphaël Varane|Frankrijk|1993|Real Madrid|2018|CB|88|P
+Kalidou Koulibaly|Senegal|1991|Napoli|2019|CB|88|F
+William Saliba|Frankrijk|2001|Arsenal|2025|CB|88|P
+Siniša Mihajlović|Joegoslavië|1969|Lazio|2000|CB,LB|88|VKK
+Mauro Ramos|Brazilië|1930|Santos|1962|CB|87|
+Paolo Montero|Uruguay|1971|Juventus|1998|CB|87|F
+Carlos Gamarra|Paraguay|1971|Corinthians|1998|CB|87|
+Danny Blind|Nederland|1961|Ajax|1995|CB,RB|87|Vf
+Matthijs de Ligt|Nederland|1999|Ajax|2019|CB|87|F
+Jack Charlton|Engeland|1935|Leeds United|1966|CB|87|F
+Germano|Portugal|1932|Benfica|1962|CB|87|
+Humberto Coelho|Portugal|1950|Benfica|1975|CB|87|
+Miodrag Belodedici|Roemenië|1964|Rode Ster Belgrado|1991|CB|87|E
+Sami Hyypiä|Finland|1973|Liverpool|2005|CB|87|Fp
+Hans-Georg Schwarzenbeck|Duitsland|1948|Bayern München|1974|CB|87|Te
+Antonio Rüdiger|Duitsland|1993|Real Madrid|2023|CB|87|PF
+Ricardo Gomes|Brazilië|1964|Paris Saint-Germain|1994|CB|86|
+Hugo de León|Uruguay|1958|Grêmio|1983|CB|86|F
+Iván Córdoba|Colombia|1976|Inter|2007|CB|86|P
+Toby Alderweireld|België|1989|Tottenham Hotspur|2018|CB,RB|86|V
+Jan Vertonghen|België|1987|Tottenham Hotspur|2018|CB,LB|86|
+Barry Hulshoff|Nederland|1946|Ajax|1972|CB|86|F
+Jamie Carragher|Engeland|1978|Liverpool|2005|CB,RB|86|Tv
+Gheorghe Popescu|Roemenië|1967|Barcelona|1996|CB,DM|86|V
+Kolo Touré|Ivoorkust|1981|Arsenal|2004|CB|86|P
+Samuel Kuffour|Ghana|1976|Bayern München|2001|CB|86|P
+Miranda|Brazilië|1984|Atlético Madrid|2014|CB|86|
+Andoni Goikoetxea|Spanje|1956|Athletic Club|1984|CB|86|Fv
+Wim Rijsbergen|Nederland|1952|Feyenoord|1974|CB|85|
+Adri van Tiggelen|Nederland|1957|Anderlecht|1988|CB,LB|85|T
+Stefan de Vrij|Nederland|1992|Inter|2021|CB|85|
+Ledley King|Engeland|1980|Tottenham Hotspur|2006|CB|85|
+Jorge Costa|Portugal|1971|FC Porto|2004|CB|85|F
+Fernando Couto|Portugal|1969|Lazio|2000|CB|85|F
+Patrik Andersson|Zweden|1971|Bayern München|2001|CB|85|
+Per Mertesacker|Duitsland|1984|Arsenal|2014|CB|85|Fpp
+Hong Myung-bo|Zuid-Korea|1969|Pohang Steelers|2002|CB|85|V
+Cristian Chivu|Roemenië|1980|AS Roma|2005|CB,LB|84|V
+Daniel Agger|Denemarken|1984|Liverpool|2009|CB|84|V
+Naldo|Brazilië|1982|Werder Bremen|2008|CB|84|K
+Lucas Radebe|Zuid-Afrika|1969|Leeds United|1999|CB,DM|84|
+Slaven Bilić|Kroatië|1968|Everton|1998|CB|84|F
+Medhi Benatia|Marokko|1987|AS Roma|2014|CB|84|
+Philippe Albert|België|1967|Newcastle United|1996|CB|83|K
+Roque Júnior|Brazilië|1976|AC Milan|2003|CB|83|
+Mario Yepes|Colombia|1976|Paris Saint-Germain|2005|CB|83|F
+Olof Mellberg|Zweden|1977|Aston Villa|2003|CB|83|
+John Heitinga|Nederland|1983|Everton|2012|CB,RB|82|
+Joris Mathijsen|Nederland|1980|Hamburger SV|2010|CB|82|
+Traianos Dellas|Griekenland|1976|AS Roma|2004|CB|82|F
+André Ooijer|Nederland|1974|PSV|2005|CB,RB|81|
+Frank Rijkaard|Nederland|1962|AC Milan|1989|DM,CB|94|FE
+Andrea Pirlo|Italië|1979|AC Milan|2006|DM,CM|93|VVEtp
+Patrick Vieira|Frankrijk|1976|Arsenal|2002|DM,CM|92|FD
+Sergio Busquets|Spanje|1988|Barcelona|2011|DM|92|VIp
+Roy Keane|Ierland|1971|Manchester United|1999|DM,CM|92|TF
+Rodri|Spanje|1996|Manchester City|2023|DM,CM|92|V
+Claude Makélélé|Frankrijk|1973|Chelsea|2005|DM|91|TT
+Fernando Redondo|Argentinië|1969|Real Madrid|1998|DM,CM|91|ED
+Edgar Davids|Nederland|1973|Juventus|1998|DM,CM|91|TFD
+Obdulio Varela|Uruguay|1917|Peñarol|1950|DM,CM|91|F
+N'Golo Kanté|Frankrijk|1991|Chelsea|2018|DM,CM|91|TTP
+Pep Guardiola|Spanje|1971|Barcelona|1994|DM,CM|90|VVf
+Casemiro|Brazilië|1992|Real Madrid|2018|DM|90|TF
+Dunga|Brazilië|1963|VfB Stuttgart|1994|DM,CM|90|T
+Xabi Alonso|Spanje|1981|Real Madrid|2012|DM,CM|90|VVp
+Dave Mackay|Schotland|1934|Tottenham Hotspur|1961|DM,CM|90|F
+Declan Rice|Engeland|1999|Arsenal|2025|DM,CM|90|F
+Gennaro Gattuso|Italië|1978|AC Milan|2006|DM,CM|89|TTFvd
+Didier Deschamps|Frankrijk|1968|Juventus|1996|DM,CM|89|T
+Zito|Brazilië|1932|Santos|1962|DM,CM|89|
+Javier Mascherano|Argentinië|1984|Liverpool|2009|DM,CB|88|TT
+Mauro Silva|Brazilië|1968|Deportivo La Coruña|1994|DM|88|T
+Esteban Cambiasso|Argentinië|1980|Inter|2010|DM,CM|88|I
+Wim Jansen|Nederland|1946|Feyenoord|1974|DM,CM|88|T
+Jan Wouters|Nederland|1960|Ajax|1988|DM,CM|88|TV
+Luis Fernandez|Frankrijk|1959|Paris Saint-Germain|1986|DM,CM|88|F
+Clodoaldo|Brazilië|1949|Santos|1970|DM,CM|88|D
+Daniele De Rossi|Italië|1983|AS Roma|2008|DM,CM|88|F
+Uli Stielike|Duitsland|1954|Real Madrid|1980|DM,CB|88|
+Diego Simeone|Argentinië|1970|Lazio|2000|DM,CM|87|TF
+Guido Buchwald|Duitsland|1961|VfB Stuttgart|1990|DM,CB|87|T
+Emerson|Brazilië|1976|Juventus|2005|DM,CM|87|F
+Marcos Senna|Spanje|1976|Villarreal|2008|DM,CM|87|K
+Paulo Sousa|Portugal|1970|Borussia Dortmund|1997|DM,CM|87|V
+Nobby Stiles|Engeland|1942|Manchester United|1966|DM|86|Td
+Mark van Bommel|Nederland|1977|Bayern München|2010|DM,CM|86|KF
+Torsten Frings|Duitsland|1976|Werder Bremen|2006|DM,CM,RB|86|K
+Gilberto Silva|Brazilië|1976|Arsenal|2004|DM|86|T
+Fernandinho|Brazilië|1985|Manchester City|2018|DM,CM|86|
+Romeo Benetti|Italië|1945|Juventus|1977|DM,CM|86|F
+Franky Van der Elst|België|1961|Club Brugge|1990|DM|86|
+Michael Carrick|Engeland|1981|Manchester United|2008|DM,CM|85|Vp
+Matías Almeyda|Argentinië|1973|Lazio|1999|DM,CM|85|T
+Paul Ince|Engeland|1967|Manchester United|1994|DM,CM|85|F
+Dieter Eilts|Duitsland|1964|Werder Bremen|1996|DM|85|T
+David Albelda|Spanje|1977|Valencia|2004|DM|85|T
+Sergio Batista|Argentinië|1962|Argentinos Juniors|1986|DM|85|p
+Nigel de Jong|Nederland|1984|Manchester City|2011|DM|84|TFv
+Dietmar Hamann|Duitsland|1973|Liverpool|2005|DM,CM|84|
+Sunday Oliseh|Nigeria|1974|Ajax|1998|DM,CM|84|K
+Costinha|Portugal|1974|FC Porto|2004|DM|84|
+Axel Witsel|België|1989|Zenit Sint-Petersburg|2015|DM,CM|84|
+Tugay Kerimoğlu|Turkije|1970|Blackburn Rovers|2003|DM,CM|83|V
+Anatolij Tymosjtsjoek|Oekraïne|1979|Zenit Sint-Petersburg|2008|DM,CM|83|
+Thomas Gravesen|Denemarken|1976|Everton|2004|DM,CM|82|F
+Gary Medel|Chili|1987|Inter|2015|DM,CB|82|T
+Xavi|Spanje|1980|Barcelona|2010|CM|95|VVIf
+Andrés Iniesta|Spanje|1984|Barcelona|2010|CM,AM,LW|95|DDEf
+Lothar Matthäus|Duitsland|1961|Inter|1990|CM,DM,CB|95|KFP
+Luka Modrić|Kroatië|1985|Real Madrid|2018|CM,AM|94|EVf
+Didi|Brazilië|1928|Botafogo|1958|CM,AM|94|VE
+Johan Neeskens|Nederland|1951|Ajax|1974|CM,DM|93|FT
+Josef Masopust|Tsjecho-Slowakije|1931|Dukla Praag|1962|CM|93|D
+Luisito Suárez|Spanje|1935|Inter|1964|CM,AM|93|VV
+Toni Kroos|Duitsland|1990|Real Madrid|2017|CM,DM|92|VVp
+Steven Gerrard|Engeland|1980|Liverpool|2006|CM,AM|92|KKF
+Gérson|Brazilië|1941|São Paulo|1970|CM|92|VVp
+Paulo Roberto Falcão|Brazilië|1953|AS Roma|1983|CM,DM|92|E
+József Bozsik|Hongarije|1925|Honvéd|1954|CM,DM|92|Vp
+Nils Liedholm|Zweden|1922|AC Milan|1951|CM,AM|92|VI
+Frank Lampard|Engeland|1978|Chelsea|2005|CM,AM|91|KZZ
+Paul Scholes|Engeland|1974|Manchester United|2003|CM,AM|91|VKt
+Clarence Seedorf|Nederland|1976|AC Milan|2007|CM,AM|91|FE
+Marco Tardelli|Italië|1954|Juventus|1982|CM,DM|91|T
+Bernd Schuster|Duitsland|1959|Barcelona|1985|CM,AM|91|VV
+Bastian Schweinsteiger|Duitsland|1984|Bayern München|2013|CM,DM|91|F
+Michael Ballack|Duitsland|1976|Bayer Leverkusen|2002|CM,AM|91|KFZ
+Graeme Souness|Schotland|1953|Liverpool|1984|CM,DM|91|TF
+Duncan Edwards|Engeland|1936|Manchester United|1957|CM,DM|91|FF
+Willem van Hanegem|Nederland|1944|Feyenoord|1970|CM|91|VVpp
+Vitinha|Portugal|2000|Paris Saint-Germain|2025|CM,DM|91|Df
+Pedri|Spanje|2002|Barcelona|2025|CM,AM|91|DEf
+Jean Tigana|Frankrijk|1955|Girondins de Bordeaux|1984|CM,DM|90|Pf
+Alain Giresse|Frankrijk|1952|Girondins de Bordeaux|1984|CM,AM|90|Vff
+Bryan Robson|Engeland|1957|Manchester United|1985|CM,DM|90|FT
+Paul Gascoigne|Engeland|1967|Tottenham Hotspur|1990|CM,AM|90|DD
+Juan Sebastián Verón|Argentinië|1975|Lazio|2000|CM,AM|90|VV
+Yaya Touré|Ivoorkust|1983|Manchester City|2014|CM,DM,AM|90|FFK
+Federico Valverde|Uruguay|1998|Real Madrid|2024|CM,RW,RB|90|PK
+Toninho Cerezo|Brazilië|1955|AS Roma|1984|CM,DM|89|
+Stefan Effenberg|Duitsland|1968|Bayern München|2001|CM|89|VF
+Billy Bremner|Schotland|1942|Leeds United|1970|CM,DM|89|T
+Glenn Hoddle|Engeland|1957|Tottenham Hotspur|1987|CM,AM|89|VVt
+Liam Brady|Ierland|1956|Juventus|1981|CM,AM|89|E
+Cesc Fàbregas|Spanje|1987|Arsenal|2008|CM,AM|89|VVp
+Gaizka Mendieta|Spanje|1974|Valencia|2001|CM,RW|89|K
+Arturo Vidal|Chili|1987|Juventus|2013|CM,DM|89|TF
+Robert Prosinečki|Joegoslavië|1969|Rode Ster Belgrado|1991|CM,AM|89|Dp
+Juninho Pernambucano|Brazilië|1975|Olympique Lyon|2006|CM,AM|89|KKV
+Demetrio Albertini|Italië|1971|AC Milan|1996|CM,DM|88|V
+Johnny Giles|Ierland|1940|Leeds United|1972|CM|88|V
+Michael Essien|Ghana|1982|Chelsea|2006|CM,DM|88|FFT
+Ivan Rakitić|Kroatië|1988|Barcelona|2015|CM|88|
+İlkay Gündoğan|Duitsland|1990|Manchester City|2023|CM,AM|88|I
+Frenkie de Jong|Nederland|1997|Ajax|2019|CM,DM|88|D
+Arie Haan|Nederland|1948|Ajax|1973|CM,DM|88|KK
+Wilfried Van Moer|België|1945|Standard Luik|1970|CM|88|
+Luis Enrique|Spanje|1970|Barcelona|1998|CM,RW,LW|88|ZF
+Carlo Ancelotti|Italië|1959|AC Milan|1989|CM,DM|87|I
+Phillip Cocu|Nederland|1970|Barcelona|2000|CM,DM,LB|87|I
+Gerrie Mühren|Nederland|1946|Ajax|1972|CM|87|E
+Søren Lerby|Denemarken|1958|Bayern München|1985|CM,DM|87|F
+Marek Hamšík|Slowakije|1987|Napoli|2013|CM,AM|87|Z
+Claudio Marchisio|Italië|1986|Juventus|2013|CM,DM|86|
+Moussa Dembélé|België|1987|Tottenham Hotspur|2016|CM,DM|86|DDF
+Ronald de Boer|Nederland|1970|Ajax|1995|CM,AM,ST|86|E
+Arnold Mühren|Nederland|1951|Ajax|1988|CM,LW|86|VVp
+Dejan Stanković|Servië|1978|Inter|2010|CM,AM|86|K
+Santi Cazorla|Spanje|1984|Arsenal|2013|CM,AM|86|DEf
+Zé Roberto|Brazilië|1974|Bayern München|2006|CM,LW,LB|86|
+Rubén Baraja|Spanje|1975|Valencia|2004|CM,DM|85|Z
+Georginio Wijnaldum|Nederland|1990|Liverpool|2019|CM,AM|85|F
+Frank Arnesen|Denemarken|1956|Ajax|1980|CM,AM|85|D
+Ludo Coeck|België|1955|Anderlecht|1982|CM,DM|85|K
+João Moutinho|Portugal|1986|AS Monaco|2017|CM|85|V
+Aron Winter|Nederland|1967|Lazio|1993|CM,DM|84|
+Wim Jonk|Nederland|1966|Ajax|1992|CM|84|V
+Jan Mølby|Denemarken|1963|Liverpool|1986|CM|84|VVpp
+Maniche|Portugal|1977|FC Porto|2004|CM,DM|84|K
+Stilijan Petrov|Bulgarije|1979|Celtic|2003|CM|83|
+Dmitri Alenitsjev|Rusland|1972|FC Porto|2004|CM,AM|83|
+Sulley Muntari|Ghana|1984|Inter|2010|CM,DM|82|KF
+Diego Maradona|Argentinië|1960|Napoli|1986|AM,ST|98|DDE
+Zinédine Zidane|Frankrijk|1972|Juventus|2000|AM,CM|97|EEVp
+Michel Platini|Frankrijk|1955|Juventus|1984|AM,CM|96|VZKp
+Zico|Brazilië|1953|Flamengo|1981|AM,ST|95|KZ
+Ruud Gullit|Nederland|1962|AC Milan|1988|AM,ST,RW|95|FFP
+Bobby Charlton|Engeland|1937|Manchester United|1968|AM,CM,ST|94|KK
+Roberto Baggio|Italië|1967|Juventus|1993|AM,ST|94|DZf
+Gianni Rivera|Italië|1943|AC Milan|1969|AM|94|VVf
+Kaká|Brazilië|1982|AC Milan|2007|AM|93|PP
+Francesco Totti|Italië|1976|AS Roma|2007|AM,ST|93|VKp
+Michael Laudrup|Denemarken|1964|Barcelona|1992|AM,ST|93|VED
+Kevin De Bruyne|België|1991|Manchester City|2020|AM,CM|93|VVK
+Fritz Walter|Duitsland|1920|1. FC Kaiserslautern|1954|AM,ST|93|I
+José Manuel Moreno|Argentinië|1916|River Plate|1942|AM,ST|93|
+Valentino Mazzola|Italië|1919|Torino|1947|AM,CM|93|F
+László Kubala|Hongarije|1927|Barcelona|1952|AM,ST|93|KF
+Nándor Hidegkuti|Hongarije|1922|MTK Boedapest|1953|AM,ST|93|I
+Gheorghe Hagi|Roemenië|1965|Galatasaray|2000|AM,LW|92|KDp
+Günter Netzer|Duitsland|1944|Borussia Mönchengladbach|1972|AM,CM|92|VVp
+Sandro Mazzola|Italië|1942|Inter|1964|AM,ST|92|P
+Juan Schiaffino|Uruguay|1925|Peñarol|1950|AM,ST|92|I
+Juan Román Riquelme|Argentinië|1978|Villarreal|2005|AM|91|VEpp
+Sócrates|Brazilië|1954|Corinthians|1982|AM,CM|91|Vp
+Wesley Sneijder|Nederland|1984|Inter|2010|AM,CM|91|VK
+Wolfgang Overath|Duitsland|1943|1. FC Köln|1974|AM,CM|91|V
+Enzo Francescoli|Uruguay|1961|River Plate|1996|AM,ST|91|E
+Teófilo Cubillas|Peru|1949|Alianza Lima|1970|AM,ST|91|K
+Gunnar Gren|Zweden|1920|AC Milan|1950|AM|91|
+Kazimierz Deyna|Polen|1947|Legia Warschau|1974|AM,CM|91|K
+Rui Costa|Portugal|1972|Fiorentina|2000|AM|90|V
+Mesut Özil|Duitsland|1988|Real Madrid|2012|AM|90|VVf
+David Silva|Spanje|1986|Manchester City|2012|AM,CM|90|VEf
+Jari Litmanen|Finland|1971|Ajax|1995|AM,ST|90|IZ
+Deco|Portugal|1977|FC Porto|2004|AM,CM|90|V
+Dragan Stojković|Joegoslavië|1965|Rode Ster Belgrado|1990|AM|90|D
+Dejan Savićević|Joegoslavië|1966|AC Milan|1994|AM,RW|90|DDt
+Zbigniew Boniek|Polen|1956|Juventus|1983|AM,ST|90|P
+Pedro Rocha|Uruguay|1942|Peñarol|1966|AM|90|K
+Abedi Pelé|Ghana|1964|Olympique Marseille|1991|AM,LW|90|DP
+Thomas Müller|Duitsland|1989|Bayern München|2013|AM,RW,ST|90|IIZe
+Jude Bellingham|Engeland|2003|Real Madrid|2024|AM,CM|90|FZ
+Carlos Valderrama|Colombia|1961|Montpellier|1990|AM|89|VVpp
+Zvonimir Boban|Kroatië|1968|AC Milan|1994|AM,CM|89|V
+Jan Ceulemans|België|1957|Club Brugge|1985|AM,ST|89|F
+Pablo Aimar|Argentinië|1979|Valencia|2002|AM|88|Df
+Aleksandr Mostovoj|Rusland|1968|Celta de Vigo|1999|AM|88|D
+Andreas Möller|Duitsland|1967|Borussia Dortmund|1997|AM|88|PK
+Thomas Häßler|Duitsland|1966|AS Roma|1992|AM,RW|88|Vff
+Enzo Scifo|België|1966|Auxerre|1990|AM,CM|88|V
+Youri Djorkaeff|Frankrijk|1968|Inter|1998|AM,ST|88|Z
+Raí|Brazilië|1965|São Paulo|1992|AM|88|F
+Antonín Panenka|Tsjecho-Slowakije|1948|Bohemians Praag|1976|AM|88|Vp
+Dragoslav Šekularac|Joegoslavië|1937|Rode Ster Belgrado|1958|AM|88|D
+Mehmet Scholl|Duitsland|1970|Bayern München|1999|AM,RW|87|K
+Krasimir Balakov|Bulgarije|1966|VfB Stuttgart|1997|AM|87|V
+Felix Magath|Duitsland|1953|Hamburger SV|1983|AM,CM|87|
+Alex de Souza|Brazilië|1977|Fenerbahçe|2007|AM|87|VKp
+Juan Mata|Spanje|1988|Chelsea|2013|AM,RW|87|V
+Christian Eriksen|Denemarken|1992|Tottenham Hotspur|2018|AM,CM|87|VK
+Jay-Jay Okocha|Nigeria|1973|Paris Saint-Germain|2000|AM|87|DDD
+Andrej Arsjavin|Rusland|1981|Zenit Sint-Petersburg|2008|AM,LW|87|D
+Rafael van der Vaart|Nederland|1983|Hamburger SV|2007|AM|86|Kp
+Tomáš Rosický|Tsjechië|1980|Borussia Dortmund|2002|AM,CM|86|
+Johan Micoud|Frankrijk|1973|Werder Bremen|2004|AM|86|V
+Djalminha|Brazilië|1970|Deportivo La Coruña|2000|AM|86|E
+Diego Ribas|Brazilië|1985|Werder Bremen|2007|AM|86|D
+James Rodríguez|Colombia|1991|Real Madrid|2015|AM,RW|86|KV
+Tomas Brolin|Zweden|1969|Parma|1993|AM,ST|86|
+Marcelo Gallardo|Argentinië|1976|AS Monaco|2000|AM|85|V
+Hidetoshi Nakata|Japan|1977|AS Roma|2001|AM,CM|85|F
+Zlatko Zahovič|Slovenië|1971|FC Porto|1999|AM|85|
+Juninho Paulista|Brazilië|1973|Middlesbrough|1997|AM|84|Df
+Shunsuke Nakamura|Japan|1978|Celtic|2007|AM,RW|84|VKf
+Marc Wilmots|België|1969|Schalke 04|1997|AM,ST|84|Fe
+Tim Cahill|Australië|1979|Everton|2007|AM,ST|83|Z
+Lionel Messi|Argentinië|1987|Barcelona|2012|RW,ST,AM|98|DDEZf
+Garrincha|Brazilië|1933|Botafogo|1962|RW|96|DDD
+George Best|Noord-Ierland|1946|Manchester United|1968|RW,LW|95|DDZ
+Luís Figo|Portugal|1972|Real Madrid|2001|RW,LW|94|DV
+Arjen Robben|Nederland|1984|Bayern München|2013|RW,LW|93|PDKf
+Stanley Matthews|Engeland|1915|Blackpool|1953|RW|93|DDz
+Jairzinho|Brazilië|1944|Botafogo|1970|RW,ST|93|PF
+Raymond Kopa|Frankrijk|1931|Real Madrid|1958|RW,AM|93|D
+Mohamed Salah|Egypte|1992|Liverpool|2018|RW,ST|92|PZ
+Tom Finney|Engeland|1922|Preston North End|1954|RW,LW|92|
+Lamine Yamal|Spanje|2007|Barcelona|2025|RW|92|DDf
+David Beckham|Engeland|1975|Manchester United|1999|RW,CM|91|VVVKpd
+Gareth Bale|Wales|1989|Real Madrid|2014|RW,LW|91|PPK
+Kurt Hamrin|Zweden|1934|Fiorentina|1959|RW|91|Zf
+Julinho Botelho|Brazilië|1929|Fiorentina|1956|RW|91|D
+Amancio Amaro|Spanje|1939|Real Madrid|1964|RW,ST|90|D
+Míchel|Spanje|1963|Real Madrid|1988|RW,CM|90|VV
+Ángel Di María|Argentinië|1988|Real Madrid|2014|RW,LW,CM|90|Vf
+Alcides Ghiggia|Uruguay|1926|Peñarol|1950|RW|90|P
+Jimmy Johnstone|Schotland|1944|Celtic|1967|RW|90|DDf
+Grzegorz Lato|Polen|1950|Stal Mielec|1974|RW,ST|90|PZ
+Allan Simonsen|Denemarken|1952|Borussia Mönchengladbach|1977|RW,ST|90|Pf
+Bruno Conti|Italië|1955|AS Roma|1982|RW|89|D
+Helmut Rahn|Duitsland|1929|Rot-Weiss Essen|1954|RW|89|KK
+Johnny Rep|Nederland|1951|Ajax|1974|RW,ST|89|Z
+Omar Corbatta|Argentinië|1936|Racing Club|1957|RW|89|D
+Brian Laudrup|Denemarken|1969|Rangers|1995|RW,LW,ST|89|D
+Bernardo Silva|Portugal|1994|Manchester City|2019|RW,CM,AM|89|Ep
+Franco Causio|Italië|1949|Juventus|1978|RW|88|E
+Jürgen Grabowski|Duitsland|1944|Eintracht Frankfurt|1974|RW,AM|88|
+Pierre Littbarski|Duitsland|1960|1. FC Köln|1985|RW,LW|88|D
+José Augusto|Portugal|1937|Benfica|1962|RW|88|
+Riyad Mahrez|Algerije|1991|Leicester City|2016|RW|88|Ef
+Chris Waddle|Engeland|1960|Olympique Marseille|1991|RW,LW|88|D
+Angelo Domenghini|Italië|1941|Cagliari|1970|RW|87|K
+Sjaak Swart|Nederland|1938|Ajax|1969|RW|87|
+René van de Kerkhof|Nederland|1951|PSV|1978|RW,LW|87|P
+Finidi George|Nigeria|1971|Ajax|1995|RW|87|P
+Pedro Rodríguez|Spanje|1987|Barcelona|2011|RW,LW|87|Z
+René Houseman|Argentinië|1953|Huracán|1974|RW|87|Df
+Ariel Ortega|Argentinië|1974|River Plate|1996|RW,AM|87|DDf
+Dominique Rocheteau|Frankrijk|1955|Saint-Étienne|1976|RW,ST|87|
+Joaquín Sánchez|Spanje|1981|Real Betis|2005|RW|86|D
+Nani|Portugal|1986|Manchester United|2011|RW,LW|86|K
+Steve McManaman|Engeland|1972|Liverpool|1997|RW,CM|86|D
+Andrej Kantsjelskis|Rusland|1969|Manchester United|1995|RW|86|PP
+Fredrik Ljungberg|Zweden|1977|Arsenal|2002|RW,LW|86|Z
+Attilio Lombardo|Italië|1966|Sampdoria|1991|RW|86|P
+Hakim Ziyech|Marokko|1993|Ajax|2019|RW,AM|86|VKp
+Jesús Navas|Spanje|1985|Sevilla|2010|RW,RB|85|Pf
+Ricardo Quaresma|Portugal|1983|FC Porto|2008|RW,LW|85|D
+Karel Poborský|Tsjechië|1972|Slavia Praag|1996|RW|85|P
+Ludovic Giuly|Frankrijk|1976|AS Monaco|2004|RW|85|Pf
+Steve Coppell|Engeland|1955|Manchester United|1979|RW|84|
+Trevor Steven|Engeland|1963|Everton|1985|RW,CM|84|
+Jakub Błaszczykowski|Polen|1985|Borussia Dortmund|2012|RW|84|P
+Sylvain Wiltord|Frankrijk|1974|Arsenal|2002|RW,ST|84|
+Dirk Kuijt|Nederland|1980|Liverpool|2007|RW,ST|84|FFd
+Willian|Brazilië|1988|Chelsea|2016|RW,LW|84|
+John van 't Schip|Nederland|1963|Ajax|1987|RW|84|V
+Park Ji-sung|Zuid-Korea|1981|PSV|2005|RW,LW,CM|84|FT
+Dennis Rommedahl|Denemarken|1978|PSV|2003|RW|82|PP
+Andy van der Meijde|Nederland|1979|Ajax|2003|RW|82|
+Theo Walcott|Engeland|1989|Arsenal|2013|RW,ST|82|PP
+Cristiano Ronaldo|Portugal|1985|Real Madrid|2014|LW,ST|97|KKZZF
+Ronaldinho|Brazilië|1980|Barcelona|2005|LW,AM|95|DDEE
+Rivaldo|Brazilië|1972|Barcelona|1999|LW,AM|94|KKE
+Francisco Gento|Spanje|1933|Real Madrid|1960|LW|93|PPP
+Pavel Nedvěd|Tsjechië|1972|Juventus|2003|LW,CM|93|KF
+Neymar|Brazilië|1992|Barcelona|2015|LW,ST|93|DDf
+Oleg Blochin|Sovjet-Unie|1952|Dynamo Kiev|1975|LW,ST|93|PP
+Dragan Džajić|Joegoslavië|1946|Rode Ster Belgrado|1968|LW|92|V
+Rob Rensenbrink|Nederland|1947|Anderlecht|1976|LW,ST|92|Df
+Franck Ribéry|Frankrijk|1983|Bayern München|2013|LW|92|DD
+Roberto Rivelino|Brazilië|1946|Corinthians|1970|LW,AM|92|KKp
+Ryan Giggs|Wales|1973|Manchester United|1999|LW,CM|91|PD
+José Macia Pepe|Brazilië|1935|Santos|1962|LW|91|KK
+Zoltán Czibor|Hongarije|1929|Honvéd|1954|LW|91|P
+Eden Hazard|België|1991|Chelsea|2015|LW|91|DD
+Sadio Mané|Senegal|1992|Liverpool|2019|LW,RW|91|PZ
+Vinícius Júnior|Brazilië|2000|Real Madrid|2024|LW|91|PDD
+John Barnes|Engeland|1963|Liverpool|1988|LW|90|D
+Piet Keizer|Nederland|1943|Ajax|1971|LW|90|Dp
+Coen Moulijn|Nederland|1937|Feyenoord|1965|LW|90|Df
+Paulo Futre|Portugal|1966|FC Porto|1987|LW|90|DD
+Chvitsja Kvaratschelia|Georgië|2001|Paris Saint-Germain|2025|LW|90|D
+Marc Overmars|Nederland|1973|Arsenal|1998|LW,RW|89|PPf
+Robert Pirès|Frankrijk|1973|Arsenal|2002|LW,AM|89|Z
+Mário Zagallo|Brazilië|1931|Botafogo|1962|LW|89|TI
+Mario Corso|Italië|1941|Inter|1964|LW,AM|89|Vp
+Roberto Donadoni|Italië|1963|AC Milan|1989|LW,RW|89|D
+John Robertson|Schotland|1953|Nottingham Forest|1979|LW|89|VVpp
+Marco Reus|Duitsland|1989|Borussia Dortmund|2014|LW,AM|89|KP
+Son Heung-min|Zuid-Korea|1992|Tottenham Hotspur|2022|LW,ST|89|KZ
+Dries Mertens|België|1987|Napoli|2017|LW,ST|88|ZDf
+Cliff Jones|Wales|1935|Tottenham Hotspur|1961|LW,RW|88|P
+Éder Aleixo|Brazilië|1957|Atlético Mineiro|1982|LW|88|KKK
+Leonel Sánchez|Chili|1936|Universidad de Chile|1962|LW|88|K
+Félix Loustau|Argentinië|1922|River Plate|1947|LW|88|
+Alexis Sánchez|Chili|1988|Arsenal|2017|LW,RW,ST|88|F
+Franky Vercauteren|België|1956|Anderlecht|1983|LW|87|V
+Philippe Coutinho|Brazilië|1992|Liverpool|2017|LW,AM|87|Kf
+Harry Kewell|Australië|1978|Leeds United|2000|LW,ST|86|
+Eddie Gray|Schotland|1948|Leeds United|1970|LW|86|D
+Bobby Lennox|Schotland|1943|Celtic|1967|LW,ST|86|P
+Leonardo Araújo|Brazilië|1969|AC Milan|1999|LW,AM,LB|86|E
+Vicente Rodríguez|Spanje|1981|Valencia|2004|LW|86|P
+Fran González|Spanje|1969|Deportivo La Coruña|1999|LW,CM|86|V
+Bernd Hölzenbein|Duitsland|1946|Eintracht Frankfurt|1974|LW,ST|86|
+Lothar Emmerich|Duitsland|1941|Borussia Dortmund|1966|LW,ST|86|KK
+Ivan Perišić|Kroatië|1989|Inter|2018|LW,LWB|86|F
+Damien Duff|Ierland|1979|Chelsea|2005|LW,RW|85|D
+Joe Cole|Engeland|1981|Chelsea|2006|LW,AM|85|E
+Robinho|Brazilië|1984|Real Madrid|2007|LW,ST|85|DDf
+Simão Sabrosa|Portugal|1979|Benfica|2005|LW,RW|85|
+Lukas Podolski|Duitsland|1985|1. FC Köln|2012|LW,ST|85|KK
+Florent Malouda|Frankrijk|1980|Chelsea|2010|LW|85|F
+Arda Turan|Turkije|1987|Atlético Madrid|2014|LW,AM|85|Ep
+Denílson|Brazilië|1977|São Paulo|1997|LW|84|DDz
+José Antonio Reyes|Spanje|1983|Arsenal|2004|LW,ST|84|
+Didier Six|Frankrijk|1954|VfB Stuttgart|1982|LW|84|P
+Kevin Sheedy|Ierland|1959|Everton|1987|LW,CM|84|V
+Ezequiel Lavezzi|Argentinië|1985|Napoli|2011|LW,ST|84|P
+Yannick Carrasco|België|1993|Atlético Madrid|2016|LW,LWB|84|D
+Bryan Roy|Nederland|1970|Nottingham Forest|1995|LW,ST|83|P
+Boudewijn Zenden|Nederland|1976|Barcelona|2000|LW,RW|82|P
+Ryan Babel|Nederland|1986|Liverpool|2008|LW,ST|82|P
+Morten Gamst Pedersen|Noorwegen|1981|Blackburn Rovers|2006|LW|82|K
+Pelé|Brazilië|1940|Santos|1962|ST,AM|98|DEP
+Johan Cruijff|Nederland|1947|Ajax|1972|ST,AM,LW|97|DVEIP
+Ronaldo Nazário|Brazilië|1976|Barcelona|1997|ST|97|PPDD
+Alfredo Di Stéfano|Argentinië|1926|Real Madrid|1957|ST,AM|97|VI
+Marco van Basten|Nederland|1964|AC Milan|1989|ST|96|EK
+Gerd Müller|Duitsland|1945|Bayern München|1972|ST|96|ZZv
+Eusébio|Portugal|1942|Benfica|1965|ST|96|KKP
+Ferenc Puskás|Hongarije|1927|Honvéd|1954|ST,AM|96|KKp
+Romário|Brazilië|1966|Barcelona|1994|ST|95|ZZDf
+Thierry Henry|Frankrijk|1977|Arsenal|2004|ST,LW|95|PPD
+Karl-Heinz Rummenigge|Duitsland|1955|Bayern München|1980|ST,RW|94|PD
+Christo Stoitsjkov|Bulgarije|1966|Barcelona|1994|ST,LW|94|KP
+Giuseppe Meazza|Italië|1910|Inter|1934|ST,AM|94|D
+Sándor Kocsis|Hongarije|1929|Honvéd|1954|ST|94|Z
+Robert Lewandowski|Polen|1988|Bayern München|2020|ST|94|ZF
+Kylian Mbappé|Frankrijk|1998|Paris Saint-Germain|2022|ST,LW|94|PPP
+Dennis Bergkamp|Nederland|1969|Arsenal|1998|ST,AM|93|EEVf
+Luis Suárez|Uruguay|1987|Barcelona|2016|ST|93|D
+George Weah|Liberia|1966|AC Milan|1995|ST|93|PF
+Denis Law|Schotland|1940|Manchester United|1964|ST|93|
+Mario Kempes|Argentinië|1954|Valencia|1978|ST,AM|93|K
+Omar Sívori|Argentinië|1935|Juventus|1961|ST,AM|93|Df
+Gigi Riva|Italië|1944|Cagliari|1970|ST,LW|93|KK
+Gunnar Nordahl|Zweden|1921|AC Milan|1950|ST|93|FF
+Matthias Sindelar|Oostenrijk|1903|Austria Wien|1934|ST,AM|93|Dff
+Erling Haaland|Noorwegen|2000|Manchester City|2023|ST|93|PFZv
+Harry Kane|Engeland|1993|Bayern München|2025|ST,AM|93|VKp
+Alessandro Del Piero|Italië|1974|Juventus|1998|ST,AM,LW|92|E
+Andrij Sjevtsjenko|Oekraïne|1976|AC Milan|2004|ST|92|P
+Gabriel Batistuta|Argentinië|1969|Fiorentina|1998|ST|92|KKF
+Raúl|Spanje|1977|Real Madrid|2001|ST,AM|92|If
+Samuel Eto'o|Kameroen|1981|Barcelona|2006|ST,RW|92|PP
+Karim Benzema|Frankrijk|1987|Real Madrid|2022|ST|92|VE
+Kenny Dalglish|Schotland|1951|Liverpool|1983|ST,AM|92|VI
+Jimmy Greaves|Engeland|1940|Tottenham Hotspur|1963|ST|92|Zf
+Just Fontaine|Frankrijk|1933|Stade de Reims|1958|ST|92|Z
+Uwe Seeler|Duitsland|1936|Hamburger SV|1960|ST|92|F
+Tostão|Brazilië|1947|Cruzeiro|1970|ST,AM|92|I
+Hugo Sánchez|Mexico|1958|Real Madrid|1990|ST|92|Z
+Dixie Dean|Engeland|1907|Everton|1928|ST|92|F
+John Charles|Wales|1931|Juventus|1958|ST,CB|92|FF
+Didier Drogba|Ivoorkust|1978|Chelsea|2010|ST|91|FF
+Zlatan Ibrahimović|Zweden|1981|Paris Saint-Germain|2013|ST|91|EF
+Wayne Rooney|Engeland|1985|Manchester United|2010|ST,AM|91|KF
+Alan Shearer|Engeland|1970|Newcastle United|1997|ST|91|KF
+Ian Rush|Wales|1961|Liverpool|1984|ST|91|Z
+Kevin Keegan|Engeland|1951|Hamburger SV|1979|ST,AM|91|P
+Éric Cantona|Frankrijk|1966|Manchester United|1996|ST,AM|91|E
+Jean-Pierre Papin|Frankrijk|1963|Olympique Marseille|1991|ST|91|K
+Ruud van Nistelrooij|Nederland|1976|Manchester United|2003|ST|91|ZZ
+Jürgen Klinsmann|Duitsland|1964|Inter|1990|ST|91|P
+Silvio Piola|Italië|1913|Lazio|1938|ST|91|F
+Paolo Rossi|Italië|1956|Juventus|1982|ST|91|Zf
+Christian Vieri|Italië|1973|Inter|2002|ST|91|FF
+Careca|Brazilië|1960|Napoli|1988|ST|91|P
+Leônidas|Brazilië|1913|Flamengo|1938|ST|91|
+Ademir de Menezes|Brazilië|1922|Vasco da Gama|1950|ST|91|P
+Sergio Agüero|Argentinië|1988|Manchester City|2014|ST|91|DZ
+Alberto Spencer|Ecuador|1937|Peñarol|1966|ST|91|F
+Telmo Zarra|Spanje|1921|Athletic Club|1951|ST|91|F
+Flórián Albert|Hongarije|1941|Ferencváros|1967|ST,AM|91|E
+Bebeto|Brazilië|1964|Deportivo La Coruña|1993|ST|90|Ef
+Vavá|Brazilië|1934|Vasco da Gama|1958|ST|90|F
+David Villa|Spanje|1981|Valencia|2010|ST,LW|90|Z
+Fernando Torres|Spanje|1984|Liverpool|2008|ST|90|P
+Michael Owen|Engeland|1979|Liverpool|2001|ST|90|PPf
+Gary Lineker|Engeland|1960|Everton|1986|ST|90|ZZ
+Antoine Griezmann|Frankrijk|1991|Atlético Madrid|2018|ST,AM,RW|90|V
+Robin van Persie|Nederland|1983|Arsenal|2012|ST|90|KE
+Ove Kindvall|Zweden|1943|Feyenoord|1970|ST|90|P
+Abe Lenstra|Nederland|1920|Heerenveen|1950|ST,AM|90|D
+Faas Wilkes|Nederland|1923|Valencia|1955|ST,AM|90|DD
+Jupp Heynckes|Duitsland|1945|Borussia Mönchengladbach|1974|ST,LW|90|Z
+Gianluca Vialli|Italië|1964|Sampdoria|1991|ST|90|F
+Radamel Falcao|Colombia|1986|Atlético Madrid|2012|ST|90|Z
+Edinson Cavani|Uruguay|1987|Napoli|2013|ST|90|F
+Arsenio Erico|Paraguay|1915|Independiente|1938|ST|90|
+Preben Elkjær|Denemarken|1957|Hellas Verona|1985|ST|90|FP
+Henrik Larsson|Zweden|1971|Celtic|2001|ST|90|I
+Davor Šuker|Kroatië|1968|Real Madrid|1998|ST|90|Ep
+Emilio Butragueño|Spanje|1963|Real Madrid|1987|ST|90|Df
+Igor Belanov|Sovjet-Unie|1960|Dynamo Kiev|1986|ST|90|PP
+Edoeard Streltsov|Sovjet-Unie|1937|Torpedo Moskou|1957|ST|90|F
+Paul Van Himst|België|1943|Anderlecht|1966|ST,AM|90|E
+Tommy Lawton|Engeland|1919|Everton|1939|ST|90|F
+Hernán Crespo|Argentinië|1975|Parma|2000|ST|89|Z
+Patrick Kluivert|Nederland|1976|Barcelona|2000|ST|89|E
+Willy van der Kuijlen|Nederland|1946|PSV|1975|ST,AM|89|KK
+David Trezeguet|Frankrijk|1977|Juventus|2002|ST|89|ZZp
+Miroslav Klose|Duitsland|1978|Werder Bremen|2006|ST|89|Z
+Rudi Völler|Duitsland|1960|AS Roma|1991|ST|89|
+Roberto Mancini|Italië|1964|Sampdoria|1991|ST,AM|89|V
+Filippo Inzaghi|Italië|1973|AC Milan|2003|ST|89|ZZZdf
+Adriano|Brazilië|1982|Inter|2005|ST|89|KKF
+Diego Forlán|Uruguay|1979|Atlético Madrid|2010|ST|89|K
+Carlos Tévez|Argentinië|1984|Juventus|2015|ST,AM|89|F
+Gonzalo Higuaín|Argentinië|1987|Napoli|2016|ST|89|K
+Georgi Asparoechov|Bulgarije|1943|Levski Sofia|1966|ST|89|F
+Włodzimierz Lubański|Polen|1947|Górnik Zabrze|1970|ST|89|
+Rabah Madjer|Algerije|1958|FC Porto|1987|ST,RW|89|D
+Pierre-Emerick Aubameyang|Gabon|1989|Borussia Dortmund|2017|ST,LW|89|PP
+Roy Makaay|Nederland|1975|Deportivo La Coruña|2003|ST|88|Z
+Geoff Hurst|Engeland|1941|West Ham United|1966|ST|88|F
+Roberto Boninsegna|Italië|1943|Inter|1971|ST|88|
+Gianfranco Zola|Italië|1966|Chelsea|1997|ST,AM|88|Eff
+Giuseppe Signori|Italië|1968|Lazio|1993|ST,LW|88|K
+Luca Toni|Italië|1977|Fiorentina|2006|ST|88|Fp
+Fernando Gomes|Portugal|1956|FC Porto|1985|ST|88|Z
+Diego Milito|Argentinië|1979|Inter|2010|ST|88|
+Iván Zamorano|Chili|1967|Real Madrid|1995|ST|88|F
+Ferenc Bene|Hongarije|1944|Újpest|1966|ST,RW|88|P
+Predrag Mijatović|Joegoslavië|1969|Real Madrid|1998|ST,LW|88|
+Dimitar Berbatov|Bulgarije|1981|Tottenham Hotspur|2007|ST|88|EEp
+Hans Krankl|Oostenrijk|1953|Barcelona|1979|ST|88|Z
+Santillana|Spanje|1952|Real Madrid|1984|ST|88|F
+Quini|Spanje|1949|Barcelona|1981|ST|88|Z
+Fernando Morientes|Spanje|1976|Real Madrid|2002|ST|88|F
+Cha Bum-kun|Zuid-Korea|1953|Bayer Leverkusen|1986|ST,RW|88|PF
+Nat Lofthouse|Engeland|1925|Bolton Wanderers|1953|ST|88|F
+Romelu Lukaku|België|1993|Inter|2021|ST|88|FF
+Victor Osimhen|Nigeria|1998|Napoli|2023|ST|88|PF
+Jimmy Floyd Hasselbaink|Nederland|1972|Chelsea|2001|ST|87|KK
+Klaas-Jan Huntelaar|Nederland|1983|Schalke 04|2012|ST|87|ZZ
+Mario Gómez|Duitsland|1985|Bayern München|2012|ST|87|F
+Alessandro Altobelli|Italië|1955|Inter|1982|ST|87|
+Antonio Di Natale|Italië|1977|Udinese|2010|ST|87|Z
+Giovane Élber|Brazilië|1972|Bayern München|2001|ST|87|
+Leopoldo Luque|Argentinië|1949|River Plate|1978|ST|87|
+Jorge Valdano|Argentinië|1955|Real Madrid|1986|ST,LW|87|I
+Marcelo Salas|Chili|1974|Lazio|2000|ST|87|
+Hakan Şükür|Turkije|1971|Galatasaray|2000|ST|87|F
+Roger Milla|Kameroen|1952|Montpellier|1989|ST|87|I
+Frédéric Kanouté|Mali|1977|Sevilla|2007|ST|87|F
+Jamie Vardy|Engeland|1987|Leicester City|2016|ST|87|PP
+Robbie Fowler|Engeland|1975|Liverpool|1996|ST|87|Z
+Andy Cole|Engeland|1971|Manchester United|1999|ST|87|P
+Dwight Yorke|Trinidad en Tobago|1971|Manchester United|1999|ST|87|
+Ian Wright|Engeland|1963|Arsenal|1994|ST|87|P
+Peter Beardsley|Engeland|1961|Liverpool|1988|ST,AM|87|V
+Mark Hughes|Wales|1963|Manchester United|1991|ST|87|FK
+Luc Nilis|België|1967|PSV|1997|ST,AM|87|K
+Ruud Geels|Nederland|1948|Ajax|1976|ST|86|Z
+Nicolas Anelka|Frankrijk|1979|Arsenal|1999|ST|86|P
+Oliver Bierhoff|Duitsland|1968|Udinese|1998|ST|86|FFp
+Vincenzo Montella|Italië|1974|AS Roma|2001|ST|86|Zf
+Luís Fabiano|Brazilië|1980|Sevilla|2008|ST|86|
+Mário Jardel|Brazilië|1973|FC Porto|1999|ST|86|ZZp
+Pauleta|Portugal|1973|Paris Saint-Germain|2006|ST|86|Z
+Faustino Asprilla|Colombia|1969|Parma|1995|ST,LW|86|PD
+Ole Gunnar Solskjær|Noorwegen|1973|Manchester United|1999|ST,RW|86|Z
+Mario Mandžukić|Kroatië|1986|Bayern München|2013|ST,LW|86|FF
+Stéphane Chapuisat|Zwitserland|1969|Borussia Dortmund|1995|ST|86|
+Tony Yeboah|Ghana|1966|Eintracht Frankfurt|1993|ST|86|K
+Emmanuel Adebayor|Togo|1984|Arsenal|2008|ST|86|F
+Robbie Keane|Ierland|1980|Tottenham Hotspur|2008|ST,AM|86|
+Ally McCoist|Schotland|1962|Rangers|1992|ST|86|Z
+Pierre van Hooijdonk|Nederland|1969|Feyenoord|2002|ST|85|KKp
+Karl-Heinz Riedle|Duitsland|1965|Borussia Dortmund|1997|ST|85|F
+Salvatore Schillaci|Italië|1964|Juventus|1990|ST|85|Z
+Fabrizio Ravanelli|Italië|1968|Juventus|1996|ST|85|
+Álvaro Recoba|Uruguay|1976|Inter|2001|ST,AM|85|KKp
+Jon Dahl Tomasson|Denemarken|1976|Feyenoord|2002|ST,AM|85|I
+Eiður Guðjohnsen|IJsland|1978|Chelsea|2005|ST,AM|85|E
+Jan Koller|Tsjechië|1973|Borussia Dortmund|2002|ST|85|FFFpp
+Nihat Kahveci|Turkije|1979|Real Sociedad|2003|ST|85|P
+Rashidi Yekini|Nigeria|1963|Vitória Setúbal|1994|ST|85|F
+Nwankwo Kanu|Nigeria|1976|Arsenal|2000|ST,AM|85|Ep
+Teddy Sheringham|Engeland|1966|Manchester United|2001|ST,AM|85|Ip
+Wim Kieft|Nederland|1962|PSV|1988|ST|84|
+Mario Balotelli|Italië|1990|Manchester City|2012|ST|84|K
+Nuno Gomes|Portugal|1976|Benfica|2000|ST|84|
+Cuauhtémoc Blanco|Mexico|1973|América|2005|ST,AM|84|Vp
+Martin Dahlin|Zweden|1968|Borussia Mönchengladbach|1995|ST|84|
+Alexander Frei|Zwitserland|1979|Stade Rennes|2005|ST|84|
+Toni Polster|Oostenrijk|1964|1. FC Köln|1995|ST|84|Z
+Asamoah Gyan|Ghana|1985|Stade Rennes|2010|ST|84|P
+Ali Daei|Iran|1969|Hertha BSC|1999|ST|84|F
+Tore André Flo|Noorwegen|1973|Chelsea|1998|ST|83|F
+Milan Baroš|Tsjechië|1981|Liverpool|2004|ST|83|P
+Javier Hernández|Mexico|1988|Manchester United|2011|ST|83|Z
+Yakubu|Nigeria|1982|Everton|2008|ST|83|F
+Patrick M'Boma|Kameroen|1970|Parma|2000|ST|83|K
+Roque Santa Cruz|Paraguay|1981|Blackburn Rovers|2008|ST|82|F
+Angelos Charisteas|Griekenland|1980|Werder Bremen|2004|ST|82|F
