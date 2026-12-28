@@ -1,10 +1,10 @@
 // Echte database als die er is, anders een kunstmatige testset (alleen voor tests, nooit in het spel).
 import fs from 'node:fs';
-import { buildDb } from '../js/core/players.js';
+import { buildDb, ERAS } from '../js/core/players.js';
 import { WEIGHTS, ATTRS } from '../js/core/positions.js';
-// ERA=altijd draait dezelfde tests op de legendes.
-export const era = process.env.ERA === 'altijd' ? 'altijd' : 'nu';
-const f = new URL(era === 'nu' ? '../data/players.json' : '../data/legends.json', import.meta.url);
+// ERA=altijd of ERA=eredivisie draait dezelfde tests op die vijver.
+export const era = Object.hasOwn(ERAS, process.env.ERA ?? '') ? process.env.ERA : 'nu';
+const f = new URL(`../data/${ERAS[era].file}.json`, import.meta.url);
 export const real = fs.existsSync(f) && !process.env.FIXTURE;
 function fake() {
   let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;

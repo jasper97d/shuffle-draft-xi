@@ -71,7 +71,7 @@ test('database: rating volgt uit eigenschappen', { skip: !real }, () => {
     assert(Math.abs(weightedRating(p, p.pos[0]) - p.ovr) < 1.01, `${p.name} ${p.ovr} ${weightedRating(p, p.pos[0])}`);
     assert(p.pos.every(x => POS_NAMES[x]) && p.name && p.club && p.nat && (p.peak ? p.height === null : p.height > 150) && p.age >= 15 && p.age < 47, JSON.stringify(p));
   }
-  assert(db.list.filter(p => p.pos[0] === 'GK').length >= 60); assert.equal(new Set(rows.map(r => r.id)).size, rows.length);
+  assert(db.list.filter(p => p.pos[0] === 'GK').length >= 40); assert.equal(new Set(rows.map(r => r.id)).size, rows.length);
 });
 
 test('assistent: adviezen zijn geldig en verbeteren de verwachting, media voorspellen alle acht teams', () => {

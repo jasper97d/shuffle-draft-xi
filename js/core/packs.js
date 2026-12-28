@@ -27,8 +27,25 @@ function draw(cands, chosen, rng) {
   return best;
 }
 
+// Heeft een vijver te weinig spelers met een verplichte positie als hoofdpositie, dan houden we precies genoeg spelers apart die er ook
+// echt spelen, uit posities met overschot. Zonder tekort (nu, all time) verandert er niets.
+const keyOf = p => REQUIRED.find(r => r.accept.includes(p.pos[0]));
+function reserveScarce(db, count, rng) {
+  const main = r => db.list.filter(p => r.accept.includes(p.pos[0])).length, held = new Map();
+  for (const r of REQUIRED) {
+    const short = BASE[r.key] * count - main(r); if (short <= 0) continue;
+    const roomy = p => main(keyOf(p)) - BASE[keyOf(p).key] * count > 8;
+    const c = rng.shuffle(db.list.filter(p => !held.has(p.id) && !r.accept.includes(p.pos[0]) && p.pos.some(x => r.accept.includes(x)) && roomy(p)));
+    if (c.length < short) throw new Error('Te weinig spelers voor ' + r.key);
+    c.slice(0, short).forEach(p => held.set(p.id, r.key));
+  }
+  return held;
+}
+
 export function generateSets({ db, count, rng }) {
-  const used = new Set();
+  const used = new Set(), held = reserveScarce(db, count, rng);
+  // De vrije plek mag geen speler opmaken die latere sets nog nodig hebben voor een verplichte positie.
+  const spare = left => { const ok = new Map(REQUIRED.map(r => [r.key, db.list.filter(p => !used.has(p.id) && !held.has(p.id) && r.accept.includes(p.pos[0])).length > BASE[r.key] * left])); return p => ok.get(keyOf(p).key); };
   const take = (tier, chosen, ok) => {
     for (const t of [tier, tier + 1, tier - 1, tier + 2, tier - 2, tier + 3, tier - 3]) {
       const c = (db.tiers[t] || []).filter(p => !used.has(p.id) && ok(p));
@@ -37,12 +54,12 @@ export function generateSets({ db, count, rng }) {
     throw new Error('Database te klein voor zoveel sets');
   };
   const plans = []; while (plans.length < count) plans.push(...rng.shuffle(PLANS));
-  return plans.slice(0, count).map(plan => {
+  return plans.slice(0, count).map((plan, at) => {
     const tiers = rng.shuffle(plan.flatMap((n, t) => Array(n).fill(t))), out = [];
-    const kinds = REQUIRED.flatMap(r => Array(BASE[r.key]).fill(r.accept));
+    const kinds = REQUIRED.flatMap(r => Array(BASE[r.key]).fill(r));
     // Op hoofdpositie invullen, zodat elke positie echt vertegenwoordigd is; nevenposities zijn bonus.
-    kinds.forEach((acc, i) => out.push(take(tiers[i], out, p => acc.includes(p.pos[0]))));
-    while (out.length < PACK_SIZE) out.push(take(tiers[out.length], out, p => LINE_OF[p.pos[0]] !== 'GK'));
+    kinds.forEach((r, i) => out.push(take(tiers[i], out, p => (held.has(p.id) ? held.get(p.id) === r.key : r.accept.includes(p.pos[0])))));
+    while (out.length < PACK_SIZE) { const free = spare(count - 1 - at); out.push(take(tiers[out.length], out, p => LINE_OF[p.pos[0]] !== 'GK' && !held.has(p.id) && free(p))); }
     return rng.shuffle(out).map(p => p.id);
   });
 }

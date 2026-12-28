@@ -56,7 +56,9 @@ export function aiPick(st, db, m) {
   const gaps = missing(squad).length, slack = st.rounds - squad.length - gaps;
   // Ruim op tijd gaten vullen: de AI weet niet wat er nog in latere sets over is.
   const before = missing(squad).length, tight = slack <= 1 || gaps > 0 && st.round > 5;
-  const strict = list => { const l = list.filter(p => mayPick(squad, p, st.rounds)); if (!tight || !gaps) return l;
+  const strict = list => { let l = list.filter(p => mayPick(squad, p, st.rounds)); if (!tight || !gaps) return l;
+    // Kleine vijver, weinig reserve: bewaar de laatste vrije keuzes en vul een gat zodra het kan.
+    if (db.small && slack <= 2) { const f = l.filter(p => missing([...squad, p]).length < before); if (f.length) l = f; }
     const safe = l.filter(p => canFinish(st, db, m, [...squad, p])); if (safe.length) return safe;
     return l.filter(p => missing([...squad, p]).length < before); };
   const loose = list => list.filter(p => mayPick(squad, p, st.rounds));

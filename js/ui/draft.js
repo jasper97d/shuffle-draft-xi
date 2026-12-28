@@ -10,7 +10,7 @@ const SORT = { ovr: ['Rating', (a, b) => b.ovr - a.ovr], gain: ['Winst voor mijn
 const needText = l => { const c = {}; l.forEach(s => { c[s.key] = (c[s.key] || 0) + 1; }); return Object.entries(c); };
 const NEED_LABEL = { 'CM/DM': 'CM of DM', MID: 'middenvelder' };
 
-export function gainOf(squad, p, f) { return Math.max(0, bestFor([...squad, p], f, { repl: 70 }).total - bestFor(squad, f, { repl: 70 }).total) / 11; }
+export function gainOf(squad, p, f) { const repl = 70 + Math.min(0, p.shift); return Math.max(0, bestFor([...squad, p], f, { repl }).total - bestFor(squad, f, { repl }).total) / 11; }
 
 export function squadPanel(st, db, m, ui) {
   const sq = squadOf(st, db, m), f = m === 0 ? ui.formation : bestForm(sq, st.managers[m].prefer), b = bestFor(sq, f, { repl: 40 });
@@ -49,7 +49,7 @@ export function draftView(st, db, ui) {
     <div class="cols"><section class="deck"><div class="tools">
         <div class="filters" role="group" aria-label="Filter op positie">${[['all', 'Alle'], ['need', 'Vult een gat'], ['GK', 'Keepers'], ['DEF', 'Verdediging'], ['MID', 'Middenveld'], ['ATT', 'Aanval']].map(([k, n]) => `<button id="flt-${k}" data-act="filter" data-k="${k}" aria-pressed="${f === k}">${n}</button>`).join('')}
         <select id="posfilter" aria-label="Precieze positie"><option value="all">Positie</option>${['RB', 'LB', 'CB', 'RWB', 'LWB', 'DM', 'CM', 'AM', 'RW', 'LW', 'ST'].map(x => `<option ${f === x ? 'selected' : ''}>${x}</option>`).join('')}</select></div>
-        <div class="right"><label class="sort">Sorteer <select id="sort">${Object.entries(SORT).filter(([k]) => k !== 'pot' || db.era === 'nu').map(([k, [n]]) => `<option value="${k}" ${ui.sort === k ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+        <div class="right"><label class="sort">Sorteer <select id="sort">${Object.entries(SORT).filter(([k]) => k !== 'pot' || db.era !== 'altijd').map(([k, [n]]) => `<option value="${k}" ${ui.sort === k ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
         <label class="chk"><input type="checkbox" id="hidetaken" ${ui.hideTaken ? 'checked' : ''}> Verberg gekozen</label></div></div>
       <div class="cards ${ui.deal ? 'deal' : ''}">${list.map((p, i) => {
         const o = own.get(p.id), taken = o !== undefined, blocked = !taken && !mayPick(mine, p, st.rounds);

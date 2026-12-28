@@ -46,12 +46,14 @@ stand en dezelfde keuzes geven altijd hetzelfde vervolg. Dat is ook de basis voo
 - Een AI laat altijd minstens een kandidaat staan voor elk gat dat de speler nog heeft, in elke set die de speler nog krijgt.
 - Zijn er evenveel gaten als resterende keuzes, dan mag alleen nog een gat worden gevuld. AI's plannen hun gaten vooruit met `canFinish()`.
 
-## Twee vijvers
+## Drie vijvers
 
-`data/players.json` (spelers van nu) en `data/legends.json` (all time). `settings.era` in de spelstand bepaalt welke hoort bij het spel.
+`data/players.json` (spelers van nu), `data/eredivisie.json` (alle 18 clubs) en `data/legends.json` (all time). `settings.era` in de spelstand bepaalt welke hoort bij het spel.
 De legendes staan leesbaar in `tools/legends.txt`: pas daar een rating, topjaar of speler aan en draai `node tools/build_legends.mjs`.
 Keuze en ratings zijn eigen oordeel. Geboortejaren, landen en (vanaf 2013) clubs zijn vergeleken met WK-selecties en Transfermarkt.
-Tests op de legendes: `ERA=altijd npm test`.
+De Eredivisie heeft dezelfde bron en ratings als de spelers van nu, maar zonder ondergrens; alleen wie niet speelde en onder de 68 zit, valt af.
+Er zijn te weinig linksbacks voor 18 sets. De generator houdt daarom verdedigers en middenvelders apart die daar ook echt speelden.
+Tests per vijver: `ERA=altijd npm test` en `ERA=eredivisie npm test`.
 
 ## Database
 

@@ -11,7 +11,7 @@ const SPOT = { GK: [15, 38], RB: [26, 29], LB: [4, 29], CB: [15, 31], RWB: [26, 
 const miniPitch = pos => `<svg class="mini" viewBox="-1 -1 32 44" role="img" aria-label="Inzetbaar als ${pos.join(', ')}"><path d="M0 0h30v42H0zM0 21h30M9 0v5h12V0M9 42v-5h12v5" /><circle cx="15" cy="21" r="4"/>${pos.map((p, i) => `<circle class="dot ${LINE_OF[p]}" cx="${SPOT[p][0]}" cy="${SPOT[p][1]}" r="${i ? 2.4 : 3.6}"/>`).join('')}</svg>`;
 export const mainStats = p => Object.entries(WEIGHTS[p.pos[0]]).sort((a, b) => b[1] - a[1]).slice(0, p.pos[0] === 'GK' ? 4 : 6).map(([k]) => k);
 const lvl = v => (v >= 85 ? 'hi' : v >= 75 ? 'ok' : v >= 60 ? '' : 'lo');
-export const statCell = (p, k) => `<span class="st ${lvl(p.at[k])}" title="${ATTR_NAMES[k]}"><b>${p.at[k]}</b>${ATTR_SHORT[k]}</span>`;
+export const statCell = (p, k) => `<span class="st ${lvl(p.at[k] - Math.min(0, p.shift))}" title="${ATTR_NAMES[k]}"><b>${p.at[k]}</b>${ATTR_SHORT[k]}</span>`;
 
 export function card(p, o = {}) {
   const tier = p.elite ? 'elite' : '';

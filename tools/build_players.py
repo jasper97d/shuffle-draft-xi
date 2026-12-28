@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bouwt data/players.json uit transfermarkt-datasets (CC0, github.com/dcaribou/transfermarkt-datasets).
+"""Bouwt data/players.json en data/eredivisie.json uit transfermarkt-datasets (CC0, github.com/dcaribou/transfermarkt-datasets).
 
 Gebruik:  python3 tools/build_players.py <map met players/clubs/appearances/game_lineups .csv.gz> [--report]
 
@@ -117,10 +117,11 @@ def main():
 
     # Fysieke kenmerken volgen leeftijd en lengte; het verschil met de rating wordt vooral in de vaardigheden verwerkt.
     give = np.array([.3, 1, 1, 1, 1, .5, 1, 1, 1, 1])
-    rows = []
+    rows, nl = [], []
     for (_, r), h in zip(P.iterrows(), hz):
         lg = r.current_club_domestic_competition_id
-        if r.ovr < (MIN_NL if lg == 'NL1' else MIN_TOP if lg in TOP_LEAGUES else MIN_REST): continue
+        skip = r.ovr < (MIN_NL if lg == 'NL1' else MIN_TOP if lg in TOP_LEAGUES else MIN_REST)
+        if skip and lg != 'NL1': continue
         # Profiel is een mix van de posities waarop iemand echt speelt; de hoofdpositie weegt minstens 55%.
         mix = {k: v for k, v in r['share'].items() if k in SHAPE and (k == 'GK') == (r.main == 'GK')}
         t = sum(mix.values()); s = SHAPE[r.main] * (.55 if t else 1)
@@ -145,11 +146,14 @@ def main():
             'id': int(r.player_id), 'n': r['name'].strip(), 'b': str(r.date_of_birth)[:10], 'nat': NAT.get(r.country_of_citizenship, r.country_of_citizenship),
             'club': club_name(club[r.current_club_id]), 'lg': LEAGUES[code][0], 'h': int(r.height_in_cm), 'p': r.pos, 'o': int(r.ovr), 'pot': int(r.pot), 's': x.tolist()}
         if known[r.name]: rec['f'] = [int(r.m1), int(r.g1), int(r.a1)]
-        rows.append(rec)
-    rows.sort(key=lambda q: (-q['o'], q['id']))
+        if not skip: rows.append(rec)
+        # Eredivisie-vijver: volledige selecties zonder ondergrens, behalve wie niet speelde en ook geen bekende kracht is.
+        if lg == 'NL1' and (r.ovr >= 68 or r.m1 > 0): nl.append(rec)
     (ROOT / 'data').mkdir(exist_ok=True)
-    (ROOT / 'data/players.json').write_text('[\n' + ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in rows) + '\n]\n')
-    print(len(rows), 'spelers')
+    for name, part in (('players', rows), ('eredivisie', nl)):
+        part.sort(key=lambda q: (-q['o'], q['id']))
+        (ROOT / f'data/{name}.json').write_text('[\n' + ',\n'.join(json.dumps(q, ensure_ascii=False, separators=(',', ':')) for q in part) + '\n]\n')
+    print(len(rows), 'spelers,', len(nl), 'Eredivisie')
     if '--report' in sys.argv:
         D = pd.DataFrame(rows); D['m'] = D.p.str[0]
         print(D.lg.value_counts().to_string()); print(D.m.value_counts().to_dict()); print(pd.Series([y for q in D.p for y in q]).value_counts().to_dict())
